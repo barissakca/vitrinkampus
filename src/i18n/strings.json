@@ -1,0 +1,4272 @@
+{
+  "Tüm İlanlar": [
+    "All listings",
+    "Alle Anzeigen",
+    "Toutes les annonces",
+    "Todos los anuncios",
+    "Все объявления",
+    "すべての商品",
+    "全部商品"
+  ],
+  "Satılık": [
+    "For sale",
+    "Verkauf",
+    "À vendre",
+    "En venta",
+    "Продажа",
+    "販売",
+    "出售"
+  ],
+  "Kiralık": [
+    "For rent",
+    "Miete",
+    "À louer",
+    "En alquiler",
+    "Аренда",
+    "レンタル",
+    "出租"
+  ],
+  "/ gün": [
+    "/ day",
+    "/ Tag",
+    "/ jour",
+    "/ día",
+    "/ день",
+    "/ 日",
+    "/ 天"
+  ],
+  "Favorilerden çıkar": [
+    "Remove from favorites",
+    "Aus Favoriten entfernen",
+    "Retirer des favoris",
+    "Quitar de favoritos",
+    "Убрать из избранного",
+    "お気に入りから削除",
+    "取消收藏"
+  ],
+  "Favorilere ekle": [
+    "Add to favorites",
+    "Zu Favoriten hinzufügen",
+    "Ajouter aux favoris",
+    "Añadir a favoritos",
+    "В избранное",
+    "お気に入りに追加",
+    "收藏"
+  ],
+  "Kapat": [
+    "Close",
+    "Schließen",
+    "Fermer",
+    "Cerrar",
+    "Закрыть",
+    "閉じる",
+    "关闭"
+  ],
+  "Satıcı": [
+    "Seller",
+    "Verkäufer",
+    "Vendeur",
+    "Vendedor",
+    "Продавец",
+    "出品者",
+    "卖家"
+  ],
+  "En yeni": [
+    "Newest",
+    "Neueste",
+    "Récentes",
+    "Recientes",
+    "Новые",
+    "新着順",
+    "最新"
+  ],
+  "Tekrar deneyin.": [
+    "Try again.",
+    "Erneut versuchen.",
+    "Réessayez.",
+    "Inténtalo de nuevo.",
+    "Повторите попытку.",
+    "もう一度お試しください。",
+    "请重试。"
+  ],
+  "Artan fiyat": [
+    "Price ↑",
+    "Preis ↑",
+    "Prix ↑",
+    "Precio ↑",
+    "Цена ↑",
+    "価格の安い順",
+    "价格升序"
+  ],
+  "Filtreler": [
+    "Filters",
+    "Filter",
+    "Filtres",
+    "Filtros",
+    "Фильтры",
+    "絞り込み",
+    "筛选"
+  ],
+  "Temizle": [
+    "Clear",
+    "Zurücksetzen",
+    "Effacer",
+    "Limpiar",
+    "Сбросить",
+    "クリア",
+    "重置"
+  ],
+  "İlan tipi": [
+    "Listing type",
+    "Angebotsart",
+    "Type d’annonce",
+    "Tipo de anuncio",
+    "Тип объявления",
+    "出品形式",
+    "交易方式"
+  ],
+  "Tümü": [
+    "All",
+    "Alle",
+    "Tout",
+    "Todo",
+    "Все",
+    "すべて",
+    "全部"
+  ],
+  "Kategori": [
+    "Category",
+    "Kategorie",
+    "Catégorie",
+    "Categoría",
+    "Категория",
+    "カテゴリー",
+    "类别"
+  ],
+  "Fiyat (₺)": [
+    "Price (₺)",
+    "Preis (₺)",
+    "Prix (₺)",
+    "Precio (₺)",
+    "Цена (₺)",
+    "価格 (₺)",
+    "价格 (₺)"
+  ],
+  "En düşük fiyat": [
+    "Minimum price",
+    "Mindestpreis",
+    "Prix minimum",
+    "Precio mínimo",
+    "Минимальная цена",
+    "最低価格",
+    "最低价格"
+  ],
+  "En yüksek fiyat": [
+    "Maximum price",
+    "Höchstpreis",
+    "Prix maximum",
+    "Precio máximo",
+    "Максимальная цена",
+    "最高価格",
+    "最高价格"
+  ],
+  "En az": [
+    "Min",
+    "Min.",
+    "Min.",
+    "Mín.",
+    "От",
+    "最低",
+    "最低"
+  ],
+  "En çok": [
+    "Max",
+    "Max.",
+    "Max.",
+    "Máx.",
+    "До",
+    "最高",
+    "最高"
+  ],
+  "Günlük kira bedeli": [
+    "Daily rent",
+    "Tagesmiete",
+    "Location par jour",
+    "Alquiler diario",
+    "Аренда в день",
+    "1日あたりの料金",
+    "日租金"
+  ],
+  "Satış fiyatı": [
+    "Sale price",
+    "Verkaufspreis",
+    "Prix de vente",
+    "Precio de venta",
+    "Цена продажи",
+    "販売価格",
+    "售价"
+  ],
+  "İki fiyatlı ilanlarda satış fiyatı": [
+    "Sale price if both are listed",
+    "Bei zwei Preisen gilt der Kaufpreis",
+    "Prix de vente si les deux sont indiqués",
+    "Si hay dos precios se usa el de venta",
+    "Если цен две, берётся цена продажи",
+    "両方ある場合は販売価格",
+    "有两种价格时按售价筛选"
+  ],
+  "Kozmetik durum": [
+    "Condition",
+    "Zustand",
+    "État",
+    "Estado",
+    "Состояние",
+    "商品の状態",
+    "成色"
+  ],
+  "Üniversite": [
+    "University",
+    "Universität",
+    "Université",
+    "Universidad",
+    "Университет",
+    "大学",
+    "大学"
+  ],
+  "ilanı göster": [
+    "Show results",
+    "Ergebnisse anzeigen",
+    "Voir les résultats",
+    "Ver resultados",
+    "Показать результаты",
+    "結果を表示",
+    "查看结果"
+  ],
+  "İlanlarda ara": [
+    "Search listings",
+    "Anzeigen suchen",
+    "Rechercher des annonces",
+    "Buscar anuncios",
+    "Искать объявления",
+    "商品を検索",
+    "搜索商品"
+  ],
+  "İlan ara": [
+    "Search",
+    "Suche",
+    "Rechercher",
+    "Buscar",
+    "Поиск",
+    "検索",
+    "搜索"
+  ],
+  "İlan, ürün veya üniversite ara...": [
+    "Search listings, items or universities…",
+    "Anzeige, Artikel oder Uni suchen…",
+    "Annonce, produit ou université…",
+    "Busca anuncios, productos o universidades…",
+    "Товар, объявление или вуз…",
+    "商品名・大学名で検索…",
+    "搜索商品或大学…"
+  ],
+  "Ekibimiz": [
+    "Our team",
+    "Team",
+    "L’équipe",
+    "Equipo",
+    "Команда",
+    "チーム",
+    "团队"
+  ],
+  "Favorilerim": [
+    "Favorites",
+    "Favoriten",
+    "Favoris",
+    "Favoritos",
+    "Избранное",
+    "お気に入り",
+    "收藏"
+  ],
+  "Sepetim": [
+    "Cart",
+    "Warenkorb",
+    "Panier",
+    "Carrito",
+    "Корзина",
+    "カート",
+    "购物车"
+  ],
+  "Mesajlarım": [
+    "Messages",
+    "Nachrichten",
+    "Messages",
+    "Mensajes",
+    "Сообщения",
+    "メッセージ",
+    "消息"
+  ],
+  "Hesabım": [
+    "My account",
+    "Mein Konto",
+    "Mon compte",
+    "Mi cuenta",
+    "Мой профиль",
+    "マイページ",
+    "我的账户"
+  ],
+  "Giriş yap": [
+    "Sign in",
+    "Anmelden",
+    "Connexion",
+    "Entrar",
+    "Войти",
+    "ログイン",
+    "登录"
+  ],
+  "İlan ver": [
+    "Post listing",
+    "Inserieren",
+    "Publier",
+    "Publicar",
+    "Разместить",
+    "出品",
+    "发布"
+  ],
+  "Tekrar dene": [
+    "Retry",
+    "Wiederholen",
+    "Réessayer",
+    "Reintentar",
+    "Повторить",
+    "再試行",
+    "重试"
+  ],
+  "Kampüste al, sat,": [
+    "Buy, sell,",
+    "Kaufen, verkaufen,",
+    "Achète, vends,",
+    "Compra, vende,",
+    "Покупай, продавай,",
+    "学内で売る、買う、",
+    "校园买卖，"
+  ],
+  "kirala.": [
+    "rent on campus.",
+    "mieten.",
+    "loue sur le campus.",
+    "alquila en el campus.",
+    "арендуй.",
+    "借りる。",
+    "轻松租借。"
+  ],
+  "Öğrenci alsın, öğrenci versin, öğrenci kazansın.": [
+    "For students, by students. Make your things go further.",
+    "Auf dem Campus handeln und als Studierende sparen.",
+    "Sur le campus, les bons plans se partagent entre étudiants.",
+    "Un mercado en el campus, de estudiantes para estudiantes.",
+    "Студенческий маркетплейс на территории кампуса.",
+    "学生同士で、使わなくなったものを次の人へ。",
+    "学生之间共享好物，让闲置物品再有用。"
+  ],
+  "Nasıl çalışır?": [
+    "How it works",
+    "So geht’s",
+    "Comment ça marche ?",
+    "¿Cómo funciona?",
+    "Как это работает?",
+    "ご利用ガイド",
+    "使用指南"
+  ],
+  "İlanları filtrele": [
+    "Filter listings",
+    "Anzeigen filtern",
+    "Filtrer les annonces",
+    "Filtrar anuncios",
+    "Фильтр объявлений",
+    "商品を絞り込む",
+    "筛选商品"
+  ],
+  "Ekip": [
+    "Team",
+    "Team",
+    "Équipe",
+    "Equipo",
+    "Команда",
+    "チーム",
+    "团队"
+  ],
+  "Ürün": [
+    "Product",
+    "Artikel",
+    "Produit",
+    "Producto",
+    "Товар",
+    "商品",
+    "商品"
+  ],
+  "Yükleniyor…": [
+    "Loading…",
+    "Lädt…",
+    "Chargement…",
+    "Cargando…",
+    "Загрузка…",
+    "読み込み中…",
+    "加载中…"
+  ],
+  "Bu sayfa artık erişilebilir değil.": [
+    "This page is no longer available.",
+    "Diese Seite ist nicht mehr verfügbar.",
+    "Cette page n’est plus disponible.",
+    "Esta página ya no está disponible.",
+    "Страница недоступна.",
+    "このページは表示できません。",
+    "该页面已不可用。"
+  ],
+  "Önce öğrenci hesabını doğrula.": [
+    "Verify your student account first.",
+    "Bestätige zuerst deinen Studierendenstatus.",
+    "Vérifie d’abord ton statut étudiant.",
+    "Verifica primero tu cuenta de estudiante.",
+    "Сначала подтвердите статус студента.",
+    "学生認証を行ってください。",
+    "请先完成学生认证。"
+  ],
+  "Hesabıma git": [
+    "Go to my account",
+    "Zum Konto",
+    "Mon compte",
+    "Ir a mi cuenta",
+    "Мой профиль",
+    "マイページへ",
+    "前往账户"
+  ],
+  "Vitrine dön": [
+    "Back to marketplace",
+    "Zum Marktplatz",
+    "Retour au marché",
+    "Volver al mercado",
+    "К объявлениям",
+    "一覧に戻る",
+    "返回市场"
+  ],
+  "Satıcının ilanları": [
+    "Seller’s listings",
+    "Angebote",
+    "Articles en vente",
+    "Anuncios del vendedor",
+    "Товары продавца",
+    "出品一覧",
+    "卖家的商品"
+  ],
+  "Arama sonuçları": [
+    "Search results",
+    "Suchergebnisse",
+    "Résultats",
+    "Resultados",
+    "Результаты",
+    "検索結果",
+    "搜索结果"
+  ],
+  "Güncel ilanlar": [
+    "Latest listings",
+    "Neue Anzeigen",
+    "Nouveautés",
+    "Últimos anuncios",
+    "Свежие объявления",
+    "新着商品",
+    "最新发布"
+  ],
+  "Filtrele": [
+    "Filter",
+    "Filtern",
+    "Filtrer",
+    "Filtrar",
+    "Фильтр",
+    "絞り込み",
+    "筛选"
+  ],
+  "Sıralama": [
+    "Sort by",
+    "Sortierung",
+    "Trier",
+    "Ordenar",
+    "Сортировка",
+    "並べ替え",
+    "排序"
+  ],
+  "Azalan fiyat": [
+    "Price ↓",
+    "Preis ↓",
+    "Prix ↓",
+    "Precio ↓",
+    "Цена ↓",
+    "価格の高い順",
+    "价格降序"
+  ],
+  "İlanlar doğrulanmış öğrencilere açık": [
+    "Listings are for verified students.",
+    "Anzeigen sind nur für verifizierte Studierende sichtbar.",
+    "Annonces réservées aux étudiants vérifiés.",
+    "Anuncios para estudiantes verificados.",
+    "Доступ только для подтверждённых студентов.",
+    "認証済みの学生のみ閲覧できます。",
+    "仅通过认证的学生可查看。"
+  ],
+  "Başvurumu görüntüle": [
+    "View application",
+    "Antrag ansehen",
+    "Voir ma demande",
+    "Ver solicitud",
+    "Моя заявка",
+    "申請内容を見る",
+    "查看申请"
+  ],
+  "Üniversite e-postanla giriş yap": [
+    "Sign in with your university email",
+    "Mit Uni-E-Mail anmelden",
+    "Connexion avec l’e-mail universitaire",
+    "Entrar con correo universitario",
+    "Войти с почтой вуза",
+    "大学メールでログイン",
+    "使用大学邮箱登录"
+  ],
+  "Burada henüz bir favorin yok.": [
+    "No favorites yet.",
+    "Noch keine Favoriten.",
+    "Aucun favori pour le moment.",
+    "Aún no hay favoritos.",
+    "Избранное пока пусто.",
+    "お気に入りはまだありません。",
+    "暂无收藏。"
+  ],
+  "Bu seçimle eşleşen ilan yok.": [
+    "No listings match your filters.",
+    "Keine passenden Anzeigen.",
+    "Aucun résultat pour ces filtres.",
+    "No hay anuncios que coincidan.",
+    "Нет подходящих объявлений.",
+    "条件に合う商品がありません。",
+    "没有匹配的商品。"
+  ],
+  "Tüm ilanları göster": [
+    "View all listings",
+    "Alle Anzeigen anzeigen",
+    "Voir toutes les annonces",
+    "Ver todos los anuncios",
+    "Все объявления",
+    "すべての商品を見る",
+    "查看所有商品"
+  ],
+  "Öğrenci hesabını doğrula": [
+    "Verify your account",
+    "Konto bestätigen",
+    "Vérifie ton compte",
+    "Verifica tu cuenta",
+    "Подтвердите аккаунт",
+    "学生認証",
+    "验证账户"
+  ],
+  "Üniversite e-postanı onayla ve öğrenci belgenle başvur.": [
+    "Confirm your university email and upload proof of enrollment.",
+    "Bestätige deine Uni-Mail und lade deinen Studiennachweis hoch.",
+    "Confirme ton e-mail universitaire et joins un justificatif étudiant.",
+    "Confirma tu correo universitario y adjunta tu acreditación.",
+    "Подтвердите почту вуза и загрузите студенческий документ.",
+    "大学メールを認証し、在学証明書を提出します。",
+    "验证大学邮箱并上传学生证明。"
+  ],
+  "İlan ver veya keşfet": [
+    "List or browse",
+    "Inserieren oder stöbern",
+    "Publie ou explore",
+    "Publica o explora",
+    "Размещайте и ищите",
+    "出品・検索",
+    "发布或浏览"
+  ],
+  "Eşyanı sat, günlük kirala ya da iki fiyatı birlikte sun. Mesajla anlaş, teklif ver.": [
+    "Sell, rent or offer both. Discuss prices via messages.",
+    "Verkaufe, vermiete oder biete beides an. Verhandle per Nachricht.",
+    "Vends, loue ou propose les deux. Négocie par message.",
+    "Vende, alquila u ofrece ambas opciones. Negocia por mensaje.",
+    "Продавайте или сдавайте в аренду. Договоритесь о цене в чате.",
+    "販売とレンタルは併用可能です。メッセージで価格を交渉できます。",
+    "可同时出售和出租，也可通过消息议价。"
+  ],
+  "Kampüste buluş": [
+    "Meet on campus",
+    "Auf dem Campus treffen",
+    "Retrouvez-vous sur le campus",
+    "Quedad en el campus",
+    "Встретьтесь в кампусе",
+    "学内で受け渡し",
+    "在校园见面"
+  ],
+  "Ortak bir nokta seç. Alıcı onayladığında simülasyon bakiyesi satıcıya aktarılır.": [
+    "Pick a meeting point. Buyer approval releases the simulated funds.",
+    "Treffpunkt wählen. Nach Bestätigung wird das Demoguthaben gutgeschrieben.",
+    "Choisissez un lieu. La validation de l’acheteur libère le paiement simulé.",
+    "Elige un punto. Al confirmar el comprador se libera el saldo simulado.",
+    "Выберите место встречи. После подтверждения покупателя продавец получит демобаланс.",
+    "受け渡し場所を選び、購入者の承認後に仮想残高が移ります。",
+    "选择见面地点，买方确认后模拟款项转给卖家。"
+  ],
+  "Anladım": [
+    "Got it",
+    "Verstanden",
+    "Compris",
+    "Entendido",
+    "Понятно",
+    "わかりました",
+    "知道了"
+  ],
+  "Tercih sunucuya kaydedilemedi. Çerez ayarlarından tekrar deneyin.": [
+    "Could not save. Retry in cookie settings.",
+    "Bitte in den Cookie-Einstellungen erneut versuchen.",
+    "Réessayez dans les paramètres des cookies.",
+    "Vuelve a intentarlo en ajustes de cookies.",
+    "Повторите в настройках cookie.",
+    "Cookie設定から再試行してください。",
+    "请在 Cookie 设置中重试。"
+  ],
+  "Öğrenciden öğrenciye ikinci el alışveriş ve günlük kiralama.": [
+    "Secondhand sales and daily rentals between students.",
+    "Gebrauchtes kaufen und tageweise mieten.",
+    "Occasion et location à la journée entre étudiants.",
+    "Segunda mano y alquiler diario entre estudiantes.",
+    "Покупки и посуточная аренда между студентами.",
+    "学生同士の中古品売買とレンタル。",
+    "学生间的二手交易和日租。"
+  ],
+  "Yerel demo · Örnek veriler": [
+    "Local demo · Sample data",
+    "Lokale Demo · Beispieldaten",
+    "Démo locale · Données fictives",
+    "Demo local · Datos de ejemplo",
+    "Локальная демоверсия · Примеры",
+    "ローカルデモ・サンプルデータ",
+    "本地演示 · 示例数据"
+  ],
+  "İlanları keşfet": [
+    "Browse listings",
+    "Anzeigen entdecken",
+    "Explorer les annonces",
+    "Ver anuncios",
+    "Смотреть объявления",
+    "商品一覧",
+    "浏览商品"
+  ],
+  "Hakkımızda": [
+    "About us",
+    "Über uns",
+    "À propos",
+    "Sobre nosotros",
+    "О нас",
+    "私たちについて",
+    "关于我们"
+  ],
+  "Yardım": [
+    "Help",
+    "Hilfe",
+    "Aide",
+    "Ayuda",
+    "Помощь",
+    "ヘルプ",
+    "帮助"
+  ],
+  "Sıkça sorulan sorular": [
+    "Frequently asked questions",
+    "Häufige Fragen",
+    "Questions fréquentes",
+    "Preguntas frecuentes",
+    "Частые вопросы",
+    "よくある質問",
+    "常见问题"
+  ],
+  "Hesabım ve siparişlerim": [
+    "Account and orders",
+    "Konto und Bestellungen",
+    "Compte et commandes",
+    "Cuenta y pedidos",
+    "Профиль и заказы",
+    "アカウントと注文",
+    "账户与订单"
+  ],
+  "Gizlilik ve koşullar": [
+    "Privacy and terms",
+    "Datenschutz und Bedingungen",
+    "Confidentialité et conditions",
+    "Privacidad y condiciones",
+    "Данные и условия",
+    "プライバシーと規約",
+    "隐私与条款"
+  ],
+  "Kullanıcı sözleşmesi": [
+    "User agreement",
+    "Nutzungsbedingungen",
+    "Conditions d’utilisation",
+    "Acuerdo de usuario",
+    "Пользовательское соглашение",
+    "利用規約",
+    "用户协议"
+  ],
+  "KVKK aydınlatma metni": [
+    "Privacy notice (KVKK)",
+    "Datenschutzhinweise (KVKK)",
+    "Confidentialité (KVKK)",
+    "Aviso de privacidad (KVKK)",
+    "Обработка данных (KVKK)",
+    "個人情報保護方針（KVKK）",
+    "隐私声明（KVKK）"
+  ],
+  "Çerez politikası": [
+    "Cookie policy",
+    "Cookie-Richtlinie",
+    "Politique de cookies",
+    "Política de cookies",
+    "Политика cookie",
+    "Cookieポリシー",
+    "Cookie 政策"
+  ],
+  "Çerez ayarları": [
+    "Cookie settings",
+    "Cookie-Einstellungen",
+    "Paramètres des cookies",
+    "Ajustes de cookies",
+    "Настройки cookie",
+    "Cookie設定",
+    "Cookie 设置"
+  ],
+  "© 2026 Vitrin. Öğrencilere özel ikinci el platformu.": [
+    "© 2026 Vitrin. A student marketplace for secondhand goods.",
+    "© 2026 Vitrin. Secondhand für Studierende.",
+    "© 2026 Vitrin. La seconde main entre étudiants.",
+    "© 2026 Vitrin. Segunda mano para estudiantes.",
+    "© 2026 Vitrin. Студенческий рынок подержанных вещей.",
+    "© 2026 Vitrin. 学生向けの中古品マーケット。",
+    "© 2026 Vitrin. 学生专属二手平台。"
+  ],
+  "Çerez tercihleri": [
+    "Cookie preferences",
+    "Cookie-Auswahl",
+    "Préférences de cookies",
+    "Preferencias de cookies",
+    "Настройки cookie",
+    "Cookieの設定",
+    "Cookie 偏好设置"
+  ],
+  "Çerez tercihlerin": [
+    "Cookie preferences",
+    "Cookie-Auswahl",
+    "Préférences de cookies",
+    "Preferencias de cookies",
+    "Настройки cookie",
+    "Cookieの設定",
+    "Cookie 偏好设置"
+  ],
+  "Ayrıntılar": [
+    "Details",
+    "Details",
+    "Détails",
+    "Detalles",
+    "Подробнее",
+    "詳細",
+    "详情"
+  ],
+  "Çerezleri reddet": [
+    "Reject cookies",
+    "Cookies ablehnen",
+    "Refuser les cookies",
+    "Rechazar cookies",
+    "Отклонить cookie",
+    "Cookieを拒否",
+    "拒绝 Cookie"
+  ],
+  "Tüm çerezleri kabul et": [
+    "Accept all cookies",
+    "Alle Cookies akzeptieren",
+    "Tout accepter",
+    "Aceptar todas",
+    "Принять все cookie",
+    "すべて許可",
+    "接受全部 Cookie"
+  ],
+  "E-postandaki bağlantıyı onayladıktan sonra giriş yap.": [
+    "Confirm the email link before signing in.",
+    "Vor der Anmeldung E-Mail bestätigen.",
+    "Confirme ton e-mail avant la connexion.",
+    "Confirma tu correo antes de entrar.",
+    "Подтвердите почту перед входом.",
+    "メールのリンクで確認後、ログインしてください。",
+    "请先点击邮件链接完成验证。"
+  ],
+  "Hoş geldin! Hesabını Hesabım bölümünden yönetebilirsin.": [
+    "Welcome! Open My account to manage your profile.",
+    "Willkommen! Verwalte dein Profil unter Mein Konto.",
+    "Bienvenue ! Gère ton profil dans Mon compte.",
+    "¡Bienvenido! Gestiona tu perfil en Mi cuenta.",
+    "Добро пожаловать! Настройки доступны в профиле.",
+    "ようこそ！マイページで設定できます。",
+    "欢迎！请在我的账户管理资料。"
+  ],
+  "Demo hesabı seç": [
+    "Choose a demo account",
+    "Demokonto wählen",
+    "Choisir un compte démo",
+    "Elige una cuenta demo",
+    "Выберите демоаккаунт",
+    "デモアカウントを選択",
+    "选择演示账户"
+  ],
+  "Kurgusal öğrencilerle yerel sunum. Gerçek bilgi veya belge kullanma.": [
+    "Fictional accounts. Never use real personal data or documents.",
+    "Fiktive Konten. Keine echten Daten oder Dokumente verwenden.",
+    "Comptes fictifs. N’utilise aucune donnée ni pièce réelle.",
+    "Cuentas ficticias. No uses datos ni documentos reales.",
+    "Вымышленные аккаунты. Не используйте реальные данные или документы.",
+    "架空のアカウントです。実際の個人情報や書類は使用しないでください。",
+    "仅供演示，请勿使用真实信息或证件。"
+  ],
+  "Deniz K. · Yönetici ve satıcı": [
+    "Deniz K. · Admin and seller",
+    "Deniz K. · Admin und Verkauf",
+    "Deniz K. · Admin et vente",
+    "Deniz K. · Administración y venta",
+    "Deniz K. · Администратор и продавец",
+    "Deniz K. · 管理者・出品者",
+    "Deniz K. · 管理员兼卖家"
+  ],
+  "Ege A. · Bisiklet sahibi": [
+    "Ege A. · Bike owner",
+    "Ege A. · Fahrrad",
+    "Ege A. · Vélo",
+    "Ege A. · Bicicleta",
+    "Ege A. · Велосипед",
+    "Ege A. · 自転車",
+    "Ege A. · 自行车"
+  ],
+  "Ada Y. · Kamera sahibi": [
+    "Ada Y. · Camera owner",
+    "Ada Y. · Kamera",
+    "Ada Y. · Appareil photo",
+    "Ada Y. · Cámara",
+    "Ada Y. · Камера",
+    "Ada Y. · カメラ",
+    "Ada Y. · 相机"
+  ],
+  "Cem U. · Kitap sahibi": [
+    "Cem U. · Book owner",
+    "Cem U. · Bücher",
+    "Cem U. · Livres",
+    "Cem U. · Libros",
+    "Cem U. · Книги",
+    "Cem U. · 本",
+    "Cem U. · 书籍"
+  ],
+  "Yeni öğrenci · Doğrulama bekliyor": [
+    "New student · Pending verification",
+    "Neues Konto · Prüfung offen",
+    "Nouvel étudiant · En attente",
+    "Estudiante nuevo · Pendiente",
+    "Новый студент · На проверке",
+    "新規学生・確認待ち",
+    "新学生 · 待验证"
+  ],
+  "Yalnızca .edu.tr adresi kullanabilirsin.": [
+    "Use a .edu.tr email address.",
+    "Nur .edu.tr-Adressen.",
+    "Utilise une adresse .edu.tr.",
+    "Usa un correo .edu.tr.",
+    "Нужен адрес .edu.tr.",
+    ".edu.trのアドレスが必要です。",
+    "请使用 .edu.tr 邮箱。"
+  ],
+  "Hesap oluştur": [
+    "Create account",
+    "Konto erstellen",
+    "Créer un compte",
+    "Crear cuenta",
+    "Создать аккаунт",
+    "アカウント作成",
+    "创建账户"
+  ],
+  "Vitrin Kampüs üniversite öğrencilerine özel.": [
+    "For university students only.",
+    "Nur für Studierende.",
+    "Réservé aux étudiants.",
+    "Solo para universitarios.",
+    "Только для студентов вузов.",
+    "大学生専用です。",
+    "仅限大学生。"
+  ],
+  "Üniversite e-postası": [
+    "University email",
+    "Uni-E-Mail",
+    "E-mail universitaire",
+    "Correo universitario",
+    "Почта вуза",
+    "大学のメールアドレス",
+    "大学邮箱"
+  ],
+  "Parola": [
+    "Password",
+    "Passwort",
+    "Mot de passe",
+    "Contraseña",
+    "Пароль",
+    "パスワード",
+    "密码"
+  ],
+  "En az 8 karakter": [
+    "At least 8 characters",
+    "Mindestens 8 Zeichen",
+    "8 caractères minimum",
+    "Mínimo 8 caracteres",
+    "Не менее 8 символов",
+    "8文字以上",
+    "至少 8 个字符"
+  ],
+  "Kullanıcı sözleşmesini": [
+    "User agreement",
+    "Nutzungsbedingungen",
+    "Conditions d’utilisation",
+    "Acuerdo de usuario",
+    "Условия использования",
+    "利用規約",
+    "用户协议"
+  ],
+  "kabul ediyorum.": [
+    "— I agree.",
+    "– Ich stimme zu.",
+    "– J’accepte.",
+    "— Acepto.",
+    "— Принимаю.",
+    "に同意します。",
+    "我已阅读并同意。"
+  ],
+  "Kayıt ol": [
+    "Sign up",
+    "Registrieren",
+    "S’inscrire",
+    "Registrarme",
+    "Регистрация",
+    "登録",
+    "注册"
+  ],
+  "Hesabın var mı? Giriş yap": [
+    "Already registered? Sign in",
+    "Schon registriert? Anmelden",
+    "Déjà inscrit ? Connexion",
+    "¿Ya tienes cuenta? Entra",
+    "Уже есть аккаунт? Войти",
+    "登録済みの方はログイン",
+    "已有账户？登录"
+  ],
+  "Yeni misin? Hesap oluştur": [
+    "New here? Create an account",
+    "Neu hier? Konto erstellen",
+    "Nouveau ? Créer un compte",
+    "¿Nuevo? Crea una cuenta",
+    "Впервые здесь? Регистрация",
+    "初めての方は新規登録",
+    "新用户？创建账户"
+  ],
+  "Öğrenci doğrulaması": [
+    "Student verification",
+    "Studiennachweis",
+    "Vérification étudiante",
+    "Verificación estudiantil",
+    "Проверка статуса студента",
+    "学生認証",
+    "学生认证"
+  ],
+  "Yalnızca örnek veri kullan. Demo yöneticileri gönderdiğin bilgileri görebilir.": [
+    "Use sample data only. Demo admins can see it.",
+    "Nur Beispieldaten nutzen. Demo-Admins sehen sie.",
+    "Données fictives uniquement. Les admins peuvent les voir.",
+    "Usa datos ficticios. Los administradores pueden verlos.",
+    "Только вымышленные данные. Их видят администраторы.",
+    "管理者が閲覧できるため架空の情報を使用してください。",
+    "仅使用模拟数据，演示管理员可查看。"
+  ],
+  "Hesabı Doğrula (Demo Modu)": [
+    "Verify account (demo)",
+    "Konto bestätigen (Demo)",
+    "Vérifier le compte (démo)",
+    "Verificar cuenta (demo)",
+    "Подтвердить аккаунт (демо)",
+    "アカウント認証（デモ）",
+    "验证账户（演示）"
+  ],
+  "Başvuru reddedildi. Bilgilerini kontrol edip tekrar gönder.": [
+    "Rejected. Check your details and resubmit.",
+    "Abgelehnt. Angaben prüfen und erneut einreichen.",
+    "Demande refusée. Vérifie et renvoie tes informations.",
+    "Solicitud rechazada. Revisa y reenvía tus datos.",
+    "Отклонено. Проверьте данные и отправьте снова.",
+    "却下されました。内容を確認し再申請してください。",
+    "申请被拒，请核对后重新提交。"
+  ],
+  "Başvuru yönetici onayı bekliyor.": [
+    "Awaiting admin approval.",
+    "Warten auf Freigabe.",
+    "En attente d’approbation.",
+    "Pendiente de aprobación.",
+    "Ожидает одобрения.",
+    "管理者の承認待ちです。",
+    "等待管理员审核。"
+  ],
+  "T.C. kimlik numarası geçersiz.": [
+    "Invalid Turkish ID number.",
+    "Ungültige türkische ID-Nummer.",
+    "Numéro d’identité turc invalide.",
+    "Identificación turca no válida.",
+    "Неверный номер удостоверения Турции.",
+    "トルコの身分証番号が無効です。",
+    "土耳其身份证号码无效。"
+  ],
+  "Öğrenci belgeni yükle.": [
+    "Upload proof of enrollment.",
+    "Studiennachweis hochladen.",
+    "Ajoute un justificatif étudiant.",
+    "Sube tu acreditación estudiantil.",
+    "Загрузите подтверждение обучения.",
+    "在学証明をアップロードしてください。",
+    "请上传在读证明。"
+  ],
+  "Başvurun alındı.": [
+    "Application received.",
+    "Antrag eingegangen.",
+    "Demande reçue.",
+    "Solicitud recibida.",
+    "Заявка получена.",
+    "申請を受け付けました。",
+    "已收到申请。"
+  ],
+  "Ad ve soyad": [
+    "Full name",
+    "Vor- und Nachname",
+    "Nom complet",
+    "Nombre y apellidos",
+    "Имя и фамилия",
+    "氏名",
+    "姓名"
+  ],
+  "T.C. kimlik numarası": [
+    "Turkish ID number",
+    "Türkische ID-Nummer",
+    "N° d’identité turc",
+    "N.º de identidad turco",
+    "Номер удостоверения Турции",
+    "トルコ国民識別番号",
+    "土耳其身份证号"
+  ],
+  "Öğrenci numarası": [
+    "Student number",
+    "Matrikelnummer",
+    "N° étudiant",
+    "N.º de estudiante",
+    "Номер студента",
+    "学籍番号",
+    "学号"
+  ],
+  "Bölüm": [
+    "Department",
+    "Fachbereich",
+    "Département",
+    "Departamento",
+    "Факультет",
+    "学科",
+    "院系"
+  ],
+  "Cep telefonu": [
+    "Mobile phone",
+    "Mobiltelefon",
+    "Téléphone portable",
+    "Teléfono móvil",
+    "Мобильный телефон",
+    "携帯電話",
+    "手机"
+  ],
+  "Öğrenci kartı veya e-Devlet belgesi fotoğrafı": [
+    "Student card or e-Devlet certificate photo",
+    "Foto des Studienausweises oder e-Devlet-Nachweises",
+    "Photo de carte étudiante ou certificat e-Devlet",
+    "Foto de carné universitario o certificado e-Devlet",
+    "Фото студенческого или справки e-Devlet",
+    "学生証またはe-Devlet証明書の写真",
+    "学生证或 e-Devlet 证明照片"
+  ],
+  "Belge yüklendi.": [
+    "Document uploaded.",
+    "Dokument hochgeladen.",
+    "Document envoyé.",
+    "Documento subido.",
+    "Документ загружен.",
+    "書類をアップロードしました。",
+    "文件已上传。"
+  ],
+  "Kimlik bilgilerin ve belgen başvurunu inceleyen yöneticiye gösterilir.": [
+    "The reviewing admin can see your ID details and document.",
+    "Die prüfende Person sieht deine Identitätsdaten und dein Dokument.",
+    "L’administrateur chargé du dossier voit tes données et ton justificatif.",
+    "El administrador que revisa tu solicitud verá los datos y el documento.",
+    "Проверяющий администратор увидит ваши данные и документ.",
+    "審査担当者が本人情報と証明書を確認します。",
+    "审核管理员可查看您的身份信息与证明。"
+  ],
+  "KVKK aydınlatma metnini oku ↗": [
+    "Read privacy notice ↗",
+    "Datenschutz lesen ↗",
+    "Lire la notice KVKK ↗",
+    "Ver aviso de privacidad ↗",
+    "О защите данных ↗",
+    "個人情報の取扱い ↗",
+    "查看隐私声明 ↗"
+  ],
+  "Başvuruyu gönder": [
+    "Submit application",
+    "Antrag senden",
+    "Envoyer la demande",
+    "Enviar solicitud",
+    "Отправить заявку",
+    "申請する",
+    "提交申请"
+  ],
+  "Yönetici paneli": [
+    "Admin panel",
+    "Verwaltung",
+    "Administration",
+    "Administración",
+    "Панель управления",
+    "管理パネル",
+    "管理面板"
+  ],
+  "Hesabın askıya alındı.": [
+    "Your account is suspended.",
+    "Dein Konto ist gesperrt.",
+    "Ton compte est suspendu.",
+    "Tu cuenta está suspendida.",
+    "Аккаунт заблокирован.",
+    "アカウントが停止されています。",
+    "账户已暂停。"
+  ],
+  "Cüzdan · Demo": [
+    "Wallet · Demo",
+    "Guthaben · Demo",
+    "Solde · Démo",
+    "Saldo · Demo",
+    "Кошелёк · Демо",
+    "残高・デモ",
+    "钱包 · 演示"
+  ],
+  "Güven puanı": [
+    "Trust score",
+    "Vertrauenswert",
+    "Indice de confiance",
+    "Confianza",
+    "Рейтинг доверия",
+    "信頼スコア",
+    "信用分"
+  ],
+  "Mesajlar ve teklifler": [
+    "Messages and offers",
+    "Nachrichten und Angebote",
+    "Messages et offres",
+    "Mensajes y ofertas",
+    "Сообщения и предложения",
+    "メッセージとオファー",
+    "消息与报价"
+  ],
+  "Aktif kiralamalar (": [
+    "Active rentals (",
+    "Laufende Mieten (",
+    "Locations actives (",
+    "Alquileres activos (",
+    "Активная аренда (",
+    "レンタル中 (",
+    "租借中 ("
+  ],
+  "İlanlarım (": [
+    "My listings (",
+    "Meine Anzeigen (",
+    "Mes annonces (",
+    "Mis anuncios (",
+    "Мои объявления (",
+    "出品中 (",
+    "我的商品 ("
+  ],
+  "Siparişlerim": [
+    "My orders",
+    "Bestellungen",
+    "Mes commandes",
+    "Mis pedidos",
+    "Мои заказы",
+    "注文履歴",
+    "我的订单"
+  ],
+  "Çıkış yap": [
+    "Sign out",
+    "Abmelden",
+    "Déconnexion",
+    "Cerrar sesión",
+    "Выйти",
+    "ログアウト",
+    "退出登录"
+  ],
+  "Başvurular": [
+    "Applications",
+    "Anträge",
+    "Demandes",
+    "Solicitudes",
+    "Заявки",
+    "申請",
+    "申请"
+  ],
+  "Bekleyen başvuru yok.": [
+    "No pending applications.",
+    "Keine offenen Anträge.",
+    "Aucune demande en attente.",
+    "No hay solicitudes pendientes.",
+    "Нет ожидающих заявок.",
+    "申請はありません。",
+    "暂无申请。"
+  ],
+  "T.C.": [
+    "Turkish ID number",
+    "Türkische ID-Nummer",
+    "N° d’identité turc",
+    "N.º de identidad turco",
+    "Номер удостоверения Турции",
+    "トルコ国民識別番号",
+    "土耳其身份证号"
+  ],
+  "Öğrenci belgesi": [
+    "Proof of enrollment",
+    "Studiennachweis",
+    "Justificatif étudiant",
+    "Acreditación estudiantil",
+    "Справка об обучении",
+    "在学証明書",
+    "在读证明"
+  ],
+  "Onayla": [
+    "Approve",
+    "Genehmigen",
+    "Approuver",
+    "Aprobar",
+    "Одобрить",
+    "承認",
+    "批准"
+  ],
+  "Reddet": [
+    "Reject",
+    "Ablehnen",
+    "Refuser",
+    "Rechazar",
+    "Отклонить",
+    "却下",
+    "拒绝"
+  ],
+  "Ekip kartlarını düzenle": [
+    "Edit team cards",
+    "Team bearbeiten",
+    "Modifier l’équipe",
+    "Editar equipo",
+    "Изменить команду",
+    "チームを編集",
+    "编辑团队"
+  ],
+  "Vitrin Kampüs ekibi": [
+    "Vitrin Kampüs team",
+    "Das Vitrin Kampüs-Team",
+    "L’équipe Vitrin Kampüs",
+    "Equipo de Vitrin Kampüs",
+    "Команда Vitrin Kampüs",
+    "Vitrin Kampüs チーム",
+    "Vitrin Kampüs 团队"
+  ],
+  "Kart kaydedildi.": [
+    "Card saved.",
+    "Gespeichert.",
+    "Fiche enregistrée.",
+    "Ficha guardada.",
+    "Сохранено.",
+    "保存しました。",
+    "已保存。"
+  ],
+  "Ad soyad": [
+    "Full name",
+    "Vor- und Nachname",
+    "Nom complet",
+    "Nombre y apellidos",
+    "Имя и фамилия",
+    "氏名",
+    "姓名"
+  ],
+  "Görev": [
+    "Role",
+    "Aufgabe",
+    "Rôle",
+    "Función",
+    "Роль",
+    "役割",
+    "职责"
+  ],
+  "Kaydet": [
+    "Save",
+    "Speichern",
+    "Enregistrer",
+    "Guardar",
+    "Сохранить",
+    "保存",
+    "保存"
+  ],
+  "İlan fotoğrafı": [
+    "Item photo",
+    "Artikelfoto",
+    "Photo du produit",
+    "Foto del producto",
+    "Фото товара",
+    "商品画像",
+    "商品照片"
+  ],
+  "İkisi Birden": [
+    "Both",
+    "Beides",
+    "Les deux",
+    "Ambos",
+    "Оба варианта",
+    "両方",
+    "两者皆可"
+  ],
+  "Elektronik": [
+    "Electronics",
+    "Elektronik",
+    "Électronique",
+    "Electrónica",
+    "Электроника",
+    "電子機器",
+    "电子产品"
+  ],
+  "Alanlar tahmini olarak dolduruldu. Yayından önce kontrol et.": [
+    "AI estimates added. Review before publishing.",
+    "KI-Vorschläge vor Veröffentlichung prüfen.",
+    "Vérifie les suggestions avant publication.",
+    "Revisa las sugerencias antes de publicar.",
+    "Проверьте подсказки ИИ перед публикацией.",
+    "公開前に推定内容をご確認ください。",
+    "发布前请核对自动填写的信息。"
+  ],
+  "Sadece Kiralık": [
+    "Rent only",
+    "Nur Vermietung",
+    "Location seule",
+    "Solo alquiler",
+    "Только аренда",
+    "レンタルのみ",
+    "仅出租"
+  ],
+  "Sadece Satılık": [
+    "Sale only",
+    "Nur Verkauf",
+    "Vente seule",
+    "Solo venta",
+    "Только продажа",
+    "販売のみ",
+    "仅出售"
+  ],
+  "En az bir fotoğraf gerekli.": [
+    "Add at least one photo.",
+    "Mindestens ein Foto hinzufügen.",
+    "Ajoute au moins une photo.",
+    "Añade al menos una foto.",
+    "Добавьте хотя бы одно фото.",
+    "写真を1枚以上追加してください。",
+    "请至少添加一张照片。"
+  ],
+  "İlanın yayında.": [
+    "Listing published.",
+    "Anzeige veröffentlicht.",
+    "Annonce publiée.",
+    "Anuncio publicado.",
+    "Объявление опубликовано.",
+    "出品しました。",
+    "已发布。"
+  ],
+  "Yeni ilan": [
+    "New listing",
+    "Neue Anzeige",
+    "Nouvelle annonce",
+    "Nuevo anuncio",
+    "Новое объявление",
+    "新規出品",
+    "发布商品"
+  ],
+  "En fazla 8 dosya. MP4 videolar en çok 60 saniye ve 20 MB olabilir. İlk fotoğraf kapak olur.": [
+    "Up to 8 files. MP4 up to 60 seconds and 20 MB. First photo is the cover.",
+    "Bis zu 8 Dateien. MP4 bis 60 Sek. und 20 MB. Erstes Foto als Titelbild.",
+    "8 fichiers maximum. MP4 de 60 s et 20 Mo maximum. Première photo en couverture.",
+    "Hasta 8 archivos. MP4 de hasta 60 s y 20 MB. Primera foto de portada.",
+    "До 8 файлов. MP4 до 60 секунд и 20 МБ. Первое фото — обложка.",
+    "最大8ファイル。MP4は60秒、20MBまで。最初の写真が表紙になります。",
+    "最多 8 个文件。MP4 不超过 60 秒和 20 MB。首图为封面。"
+  ],
+  "İlk 8 dosya eklendi.": [
+    "First 8 files added.",
+    "Erste 8 Dateien hinzugefügt.",
+    "8 premiers fichiers ajoutés.",
+    "Se añadieron los primeros 8 archivos.",
+    "Добавлены первые 8 файлов.",
+    "最初の8件を追加しました。",
+    "已添加前 8 个文件。"
+  ],
+  "Kaldır": [
+    "Remove",
+    "Entfernen",
+    "Retirer",
+    "Quitar",
+    "Убрать",
+    "削除",
+    "移除"
+  ],
+  "Groq ile ilan ve fiyat öner": [
+    "Suggest listing and prices with Groq",
+    "Groq-Vorschlag für Text und Preis",
+    "Suggestions et prix avec Groq",
+    "Sugerir anuncio y precios con Groq",
+    "Текст и цена с Groq",
+    "Groqで説明と価格を提案",
+    "用 Groq 推荐文案和价格"
+  ],
+  "Analiz için sunucuda Groq anahtarı gerekli.": [
+    "Analysis requires a server-side Groq key.",
+    "Für die Analyse ist ein Groq-Schlüssel erforderlich.",
+    "Une clé Groq est nécessaire pour l’analyse.",
+    "El análisis requiere una clave de Groq.",
+    "Для анализа нужен ключ Groq.",
+    "分析にはGroqキーが必要です。",
+    "分析需要服务器上的 Groq 密钥。"
+  ],
+  "İlan başlığı": [
+    "Listing title",
+    "Anzeigentitel",
+    "Titre de l’annonce",
+    "Título del anuncio",
+    "Заголовок",
+    "商品名",
+    "商品标题"
+  ],
+  "Açıklama": [
+    "Description",
+    "Beschreibung",
+    "Description",
+    "Descripción",
+    "Описание",
+    "説明",
+    "描述"
+  ],
+  "İlan türü": [
+    "Listing type",
+    "Angebotsart",
+    "Type d’annonce",
+    "Tipo de anuncio",
+    "Тип объявления",
+    "出品形式",
+    "交易方式"
+  ],
+  "Satış (₺)": [
+    "Sale (₺)",
+    "Verkauf (₺)",
+    "Vente (₺)",
+    "Venta (₺)",
+    "Продажа (₺)",
+    "販売 (₺)",
+    "售价 (₺)"
+  ],
+  "Günlük (₺)": [
+    "Daily (₺)",
+    "Pro Tag (₺)",
+    "Par jour (₺)",
+    "Por día (₺)",
+    "В день (₺)",
+    "1日 (₺)",
+    "每日 (₺)"
+  ],
+  "Depozito notu (isteğe bağlı)": [
+    "Deposit note (optional)",
+    "Kaution (optional)",
+    "Caution (facultatif)",
+    "Depósito (opcional)",
+    "Залог (необязательно)",
+    "保証金の説明（任意）",
+    "押金说明（可选）"
+  ],
+  "İlanı yayınla": [
+    "Publish listing",
+    "Anzeige veröffentlichen",
+    "Publier l’annonce",
+    "Publicar anuncio",
+    "Опубликовать",
+    "出品する",
+    "发布商品"
+  ],
+  "Video": [
+    "Video",
+    "Video",
+    "Vidéo",
+    "Vídeo",
+    "Видео",
+    "動画",
+    "视频"
+  ],
+  "Depozito ·": [
+    "Deposit ·",
+    "Kaution ·",
+    "Caution ·",
+    "Depósito ·",
+    "Залог ·",
+    "保証金 ·",
+    "押金 ·"
+  ],
+  "· Güven": [
+    "· Trust",
+    "· Vertrauen",
+    "· Confiance",
+    "· Confianza",
+    "· Доверие",
+    "· 信頼度",
+    "· 信用分"
+  ],
+  "İlan yayından kaldırılsın mı?": [
+    "Unpublish this listing?",
+    "Anzeige deaktivieren?",
+    "Retirer cette annonce ?",
+    "¿Retirar el anuncio?",
+    "Снять объявление?",
+    "出品を取り下げますか？",
+    "确定下架？"
+  ],
+  "Yayından kaldır": [
+    "Unpublish",
+    "Deaktivieren",
+    "Dépublier",
+    "Retirar anuncio",
+    "Снять с публикации",
+    "出品を取り下げる",
+    "下架"
+  ],
+  "Satın al ·": [
+    "Buy ·",
+    "Kaufen ·",
+    "Acheter ·",
+    "Comprar ·",
+    "Купить ·",
+    "購入 ·",
+    "购买 ·"
+  ],
+  "Kirala ·": [
+    "Rent ·",
+    "Mieten ·",
+    "Louer ·",
+    "Alquilar ·",
+    "Арендовать ·",
+    "レンタル ·",
+    "租借 ·"
+  ],
+  "Mesaj gönder veya teklif ver": [
+    "Message or make an offer",
+    "Nachricht oder Angebot senden",
+    "Message ou offre",
+    "Enviar mensaje u oferta",
+    "Написать или предложить цену",
+    "メッセージ・価格交渉",
+    "发消息或报价"
+  ],
+  "Önceki ay": [
+    "Previous month",
+    "Vormonat",
+    "Mois précédent",
+    "Mes anterior",
+    "Предыдущий месяц",
+    "前月",
+    "上个月"
+  ],
+  "Sonraki ay": [
+    "Next month",
+    "Nächster Monat",
+    "Mois suivant",
+    "Mes siguiente",
+    "Следующий месяц",
+    "翌月",
+    "下个月"
+  ],
+  "Pt Sa Ça Pe Cu Ct Pa": [
+    "Mo Tu We Th Fr Sa Su",
+    "Mo Di Mi Do Fr Sa So",
+    "Lu Ma Me Je Ve Sa Di",
+    "Lu Ma Mi Ju Vi Sá Do",
+    "Пн Вт Ср Чт Пт Сб Вс",
+    "月 火 水 木 金 土 日",
+    "一 二 三 四 五 六 日"
+  ],
+  "Başlangıç gününü seç.": [
+    "Choose the first day.",
+    "Starttag wählen.",
+    "Choisis le premier jour.",
+    "Elige el primer día.",
+    "Выберите первый день.",
+    "開始日を選択。",
+    "选择开始日期。"
+  ],
+  "Bitişi seç. Tek gün için aynı güne dokun.": [
+    "Choose the last day. Tap the same date for one day.",
+    "Endtag wählen. Für einen Tag dasselbe Datum antippen.",
+    "Choisis la fin. Pour un jour, sélectionne la même date.",
+    "Elige el último día. Para un día pulsa la misma fecha.",
+    "Выберите последний день. Для одного дня нажмите ту же дату.",
+    "終了日を選択。1日だけなら同じ日を選びます。",
+    "选择结束日期。只租一天请再选一次同一天。"
+  ],
+  "Dolu günler çizilidir.": [
+    "Booked dates are crossed out.",
+    "Belegte Tage sind durchgestrichen.",
+    "Les dates réservées sont barrées.",
+    "Los días ocupados están tachados.",
+    "Занятые даты зачёркнуты.",
+    "予約済みの日には取り消し線があります。",
+    "已预订的日期带有删除线。"
+  ],
+  "Ödemeyi onayla": [
+    "Confirm payment",
+    "Zahlung bestätigen",
+    "Confirmer le paiement",
+    "Confirmar pago",
+    "Подтвердить оплату",
+    "支払い確認",
+    "确认付款"
+  ],
+  "Kiralama takvimi": [
+    "Rental calendar",
+    "Mietkalender",
+    "Calendrier de location",
+    "Calendario de alquiler",
+    "Календарь аренды",
+    "レンタル日程",
+    "租赁日历"
+  ],
+  "Satın al": [
+    "Buy now",
+    "Jetzt kaufen",
+    "Acheter",
+    "Comprar",
+    "Купить",
+    "購入",
+    "立即购买"
+  ],
+  "Buluşma noktası": [
+    "Meeting point",
+    "Treffpunkt",
+    "Lieu de rendez-vous",
+    "Punto de encuentro",
+    "Место встречи",
+    "待ち合わせ場所",
+    "见面地点"
+  ],
+  "Konum ve saat notu": [
+    "Time and location notes",
+    "Ort und Uhrzeit",
+    "Précisions sur le lieu et l’heure",
+    "Notas de lugar y hora",
+    "Место и время",
+    "場所と時間のメモ",
+    "时间和地点备注"
+  ],
+  "Ödeme yöntemi": [
+    "Payment method",
+    "Zahlungsart",
+    "Mode de paiement",
+    "Forma de pago",
+    "Способ оплаты",
+    "支払い方法",
+    "付款方式"
+  ],
+  "Güvenli Havuz Ödemesi · Kredi/Banka kartı": [
+    "Protected payment · Credit/debit card",
+    "Geschützte Zahlung · Karte",
+    "Paiement protégé · Carte",
+    "Pago protegido · Tarjeta",
+    "Защищённая оплата · Карта",
+    "保護決済・クレジット／デビットカード",
+    "担保支付 · 信用卡或借记卡"
+  ],
+  "Kampüs İçi Güvenli Teslimat & Havale": [
+    "Campus pickup & bank transfer",
+    "Campusübergabe und Überweisung",
+    "Remise sur le campus et virement",
+    "Entrega en el campus y transferencia",
+    "Встреча в кампусе и перевод",
+    "学内受け渡し・銀行振込",
+    "校园交付与转账"
+  ],
+  "Örnek banka kartı · •••• 4242": [
+    "Demo card · •••• 4242",
+    "Demokarte · •••• 4242",
+    "Carte démo · •••• 4242",
+    "Tarjeta demo · •••• 4242",
+    "Демокарта · •••• 4242",
+    "デモカード · •••• 4242",
+    "模拟卡 · •••• 4242"
+  ],
+  "Kampüs içi teslimat · Havale onayı": [
+    "Campus pickup · Transfer confirmation",
+    "Campusübergabe · Überweisung bestätigen",
+    "Remise sur le campus · Confirmation du virement",
+    "Entrega en campus · Confirmar transferencia",
+    "Передача в кампусе · Подтверждение перевода",
+    "学内受け渡し・振込確認",
+    "校园交付 · 转账确认"
+  ],
+  "gün ×": [
+    "days ×",
+    "Tage ×",
+    "jours ×",
+    "días ×",
+    "дн. ×",
+    "日 ×",
+    "天 ×"
+  ],
+  "Ödemeyi tamamla": [
+    "Complete payment",
+    "Zahlung abschließen",
+    "Finaliser le paiement",
+    "Completar pago",
+    "Оплатить",
+    "支払いを完了",
+    "完成付款"
+  ],
+  "Ödemeye geç": [
+    "Checkout",
+    "Zur Kasse",
+    "Passer au paiement",
+    "Ir al pago",
+    "К оплате",
+    "支払いへ",
+    "去结算"
+  ],
+  "Kamera için HTTPS veya localhost gerekli.": [
+    "Camera requires HTTPS or localhost.",
+    "Kamera benötigt HTTPS oder localhost.",
+    "La caméra nécessite HTTPS ou localhost.",
+    "La cámara necesita HTTPS o localhost.",
+    "Камере нужен HTTPS или localhost.",
+    "カメラにはHTTPSまたはlocalhostが必要です。",
+    "摄像头需要 HTTPS 或 localhost。"
+  ],
+  "Kamera iznini kontrol edin veya galeriden yükleyin.": [
+    "Allow camera access or upload from the gallery.",
+    "Kamerazugriff zulassen oder Galerie nutzen.",
+    "Autorise la caméra ou utilise la galerie.",
+    "Permite la cámara o usa la galería.",
+    "Разрешите доступ к камере или выберите фото.",
+    "カメラの使用を許可するか写真を選んでください。",
+    "请允许相机权限或从相册上传。"
+  ],
+  "Çekilen fotoğraf": [
+    "Captured photo",
+    "Aufnahme",
+    "Photo prise",
+    "Foto tomada",
+    "Снимок",
+    "撮影した写真",
+    "所拍照片"
+  ],
+  "Vazgeç": [
+    "Cancel",
+    "Abbrechen",
+    "Annuler",
+    "Cancelar",
+    "Отмена",
+    "キャンセル",
+    "取消"
+  ],
+  "Fotoğrafı yükle": [
+    "Upload photo",
+    "Foto hochladen",
+    "Envoyer la photo",
+    "Subir foto",
+    "Загрузить фото",
+    "写真をアップロード",
+    "上传照片"
+  ],
+  "Çek": [
+    "Capture",
+    "Auslösen",
+    "Prendre",
+    "Capturar",
+    "Снять",
+    "撮影",
+    "拍摄"
+  ],
+  "Galeriden seç": [
+    "From gallery",
+    "Aus Galerie",
+    "Galerie",
+    "Galería",
+    "Из галереи",
+    "写真を選択",
+    "从相册选择"
+  ],
+  "En fazla 8 dosya.": [
+    "Up to 8 files.",
+    "Maximal 8 Dateien.",
+    "8 fichiers maximum.",
+    "Máximo 8 archivos.",
+    "До 8 файлов.",
+    "8件まで。",
+    "最多 8 个文件。"
+  ],
+  "Fotoğraf Çek": [
+    "Take photo",
+    "Foto machen",
+    "Prendre une photo",
+    "Hacer foto",
+    "Сделать фото",
+    "写真を撮る",
+    "拍照"
+  ],
+  "Profilimi düzenle": [
+    "Edit profile",
+    "Profil bearbeiten",
+    "Modifier mon profil",
+    "Editar perfil",
+    "Изменить профиль",
+    "プロフィール編集",
+    "编辑资料"
+  ],
+  "Profil kaydedildi.": [
+    "Profile saved.",
+    "Profil gespeichert.",
+    "Profil enregistré.",
+    "Perfil guardado.",
+    "Профиль сохранён.",
+    "保存しました。",
+    "资料已保存。"
+  ],
+  "Fotoğrafı kaldır": [
+    "Remove photo",
+    "Foto entfernen",
+    "Supprimer la photo",
+    "Quitar foto",
+    "Удалить фото",
+    "写真を削除",
+    "移除照片"
+  ],
+  "Kullanıcı adı": [
+    "Username",
+    "Benutzername",
+    "Nom d’utilisateur",
+    "Usuario",
+    "Имя пользователя",
+    "ユーザー名",
+    "用户名"
+  ],
+  "Hakkımda": [
+    "About me",
+    "Über mich",
+    "À propos de moi",
+    "Sobre mí",
+    "Обо мне",
+    "自己紹介",
+    "个人简介"
+  ],
+  "Profili kaydet": [
+    "Save profile",
+    "Profil speichern",
+    "Enregistrer le profil",
+    "Guardar perfil",
+    "Сохранить профиль",
+    "プロフィールを保存",
+    "保存资料"
+  ],
+  "Satıcı profilimi gör": [
+    "View seller profile",
+    "Verkäuferprofil ansehen",
+    "Voir mon profil vendeur",
+    "Ver mi perfil de vendedor",
+    "Профиль продавца",
+    "出品者ページを見る",
+    "查看卖家主页"
+  ],
+  "Sepetine eklendi.": [
+    "Added to cart.",
+    "Im Warenkorb.",
+    "Ajouté au panier.",
+    "Añadido al carrito.",
+    "Добавлено в корзину.",
+    "カートに追加しました。",
+    "已加入购物车。"
+  ],
+  "Sepete git": [
+    "View cart",
+    "Zum Warenkorb",
+    "Voir le panier",
+    "Ver carrito",
+    "В корзину",
+    "カートを見る",
+    "查看购物车"
+  ],
+  "Sepete ekle": [
+    "Add to cart",
+    "In den Warenkorb",
+    "Ajouter au panier",
+    "Añadir al carrito",
+    "Добавить в корзину",
+    "カートに追加",
+    "加入购物车"
+  ],
+  "Sepetim (": [
+    "Cart (",
+    "Warenkorb (",
+    "Panier (",
+    "Carrito (",
+    "Корзина (",
+    "カート (",
+    "购物车 ("
+  ],
+  "Sepetin boş. Bir ürünün sayfasından sepete ekleyebilirsin.": [
+    "Your cart is empty. Add an item from its page.",
+    "Dein Warenkorb ist leer. Artikel auf der Produktseite hinzufügen.",
+    "Panier vide. Ajoute un article depuis sa page.",
+    "Carrito vacío. Añade un artículo desde su página.",
+    "Корзина пуста. Добавьте товар с его страницы.",
+    "商品ページからカートに追加してください。",
+    "购物车为空，请从商品页面添加。"
+  ],
+  "Her ürün için tarihi ve buluşma noktasını ayrı seç. Sepetteki ürünler ödeme yapılana kadar ayrılmaz.": [
+    "Choose dates and pickup for each item. Only payment reserves it.",
+    "Datum und Ort je Artikel wählen. Reservierung erst bei Zahlung.",
+    "Choisis la date et le lieu par article. Seul le paiement réserve.",
+    "Elige fecha y lugar por artículo. Solo se reserva al pagar.",
+    "Выберите дату и место для каждого товара. Бронь после оплаты.",
+    "商品ごとに日付と場所を選びます。支払い後に予約が確定します。",
+    "逐件选择日期和地点，付款后才会预留。"
+  ],
+  "İlan artık yayında değil": [
+    "Listing unavailable",
+    "Nicht mehr verfügbar",
+    "Annonce indisponible",
+    "Anuncio no disponible",
+    "Объявление недоступно",
+    "掲載終了",
+    "已下架"
+  ],
+  "Sepetten çıkar": [
+    "Remove from cart",
+    "Aus Warenkorb entfernen",
+    "Retirer du panier",
+    "Quitar del carrito",
+    "Убрать из корзины",
+    "カートから削除",
+    "移出购物车"
+  ],
+  "Satış fiyatları toplamı ·": [
+    "Sale total ·",
+    "Kaufsumme ·",
+    "Total des achats ·",
+    "Total de compra ·",
+    "Сумма покупки ·",
+    "購入合計 ·",
+    "购买总额 ·"
+  ],
+  "· Doğrulanmış alışveriş": [
+    "· Verified purchase",
+    "· Verifizierter Kauf",
+    "· Achat vérifié",
+    "· Compra verificada",
+    "· Покупка подтверждена",
+    "· 購入済み",
+    "· 已购"
+  ],
+  "Yorumu sil": [
+    "Delete comment",
+    "Kommentar löschen",
+    "Supprimer le commentaire",
+    "Eliminar comentario",
+    "Удалить комментарий",
+    "コメント削除",
+    "删除评论"
+  ],
+  "Yorum silinsin mi?": [
+    "Delete comment?",
+    "Kommentar löschen?",
+    "Supprimer le commentaire ?",
+    "¿Eliminar comentario?",
+    "Удалить комментарий?",
+    "コメントを削除しますか？",
+    "删除评论？"
+  ],
+  "Satıcının yanıtı": [
+    "Seller’s reply",
+    "Verkäuferantwort",
+    "Réponse du vendeur",
+    "Respuesta del vendedor",
+    "Ответ продавца",
+    "出品者の回答",
+    "卖家回复"
+  ],
+  "Yanıtı düzenle": [
+    "Edit reply",
+    "Antwort bearbeiten",
+    "Modifier la réponse",
+    "Editar respuesta",
+    "Изменить ответ",
+    "回答を編集",
+    "编辑回复"
+  ],
+  "Yanıtla": [
+    "Reply",
+    "Antworten",
+    "Répondre",
+    "Responder",
+    "Ответить",
+    "返信",
+    "回复"
+  ],
+  "Yanıtı kaydet": [
+    "Save reply",
+    "Antwort speichern",
+    "Enregistrer la réponse",
+    "Guardar respuesta",
+    "Сохранить ответ",
+    "回答を保存",
+    "保存回复"
+  ],
+  "Ürün yorumları ve sorular": [
+    "Comments and questions",
+    "Kommentare und Fragen",
+    "Commentaires et questions",
+    "Comentarios y preguntas",
+    "Отзывы и вопросы",
+    "コメント・質問",
+    "评论和提问"
+  ],
+  "Satıcı değerlendirmeleri": [
+    "Seller reviews",
+    "Verkäuferbewertungen",
+    "Avis sur le vendeur",
+    "Valoraciones del vendedor",
+    "Отзывы о продавце",
+    "出品者の評価",
+    "卖家评价"
+  ],
+  "Yorum kaydedildi.": [
+    "Comment saved.",
+    "Kommentar gespeichert.",
+    "Commentaire enregistré.",
+    "Comentario guardado.",
+    "Комментарий сохранён.",
+    "投稿しました。",
+    "评论已保存。"
+  ],
+  "Puanın": [
+    "Your rating",
+    "Deine Bewertung",
+    "Ta note",
+    "Tu puntuación",
+    "Ваша оценка",
+    "評価",
+    "评分"
+  ],
+  "yıldız": [
+    "stars",
+    "Sterne",
+    "étoiles",
+    "estrellas",
+    "★",
+    "つ星",
+    "星"
+  ],
+  "Satıcıya bir soru sor veya ürüne yorum yap…": [
+    "Ask the seller or comment…",
+    "Frage oder Kommentar…",
+    "Question ou commentaire…",
+    "Pregunta o comentario…",
+    "Вопрос или комментарий…",
+    "質問やコメントを入力…",
+    "向卖家提问或评论…"
+  ],
+  "Satıcıyla deneyimini paylaş…": [
+    "Share your experience…",
+    "Erfahrung teilen…",
+    "Partage ton expérience…",
+    "Comparte tu experiencia…",
+    "Поделитесь впечатлениями…",
+    "取引の感想を共有…",
+    "分享您的体验…"
+  ],
+  "Yorumlar üyelere açıktır. İletişim bilgisi yazma.": [
+    "Visible to members. Don’t share contact details.",
+    "Für Mitglieder sichtbar. Keine Kontaktdaten.",
+    "Visible par les membres. Pas de coordonnées.",
+    "Visible para miembros. No publiques datos de contacto.",
+    "Видно участникам. Не указывайте контакты.",
+    "会員に公開されます。連絡先は書かないでください。",
+    "会员可见，请勿分享联系方式。"
+  ],
+  "Güncelle": [
+    "Update",
+    "Aktualisieren",
+    "Mettre à jour",
+    "Actualizar",
+    "Обновить",
+    "更新",
+    "更新"
+  ],
+  "Yayınla": [
+    "Post",
+    "Posten",
+    "Publier",
+    "Publicar",
+    "Опубликовать",
+    "投稿",
+    "发布"
+  ],
+  "Yorum için": [
+    "To comment,",
+    "Zum Kommentieren",
+    "Pour commenter,",
+    "Para comentar,",
+    "Чтобы написать,",
+    "コメントするには",
+    "发表评论请"
+  ],
+  "hesabını doğrula": [
+    "verify your account",
+    "Konto bestätigen",
+    "vérifie ton compte",
+    "verifica tu cuenta",
+    "подтвердите аккаунт",
+    "アカウント認証",
+    "验证账户"
+  ],
+  "giriş yap": [
+    "sign in",
+    "anmelden",
+    "connecte-toi",
+    "inicia sesión",
+    "войдите",
+    "ログイン",
+    "登录"
+  ],
+  "Henüz yorum yok.": [
+    "No comments yet.",
+    "Noch keine Kommentare.",
+    "Aucun commentaire.",
+    "Aún no hay comentarios.",
+    "Пока нет комментариев.",
+    "まだコメントはありません。",
+    "暂无评论。"
+  ],
+  "Ürün detayları": [
+    "Product details",
+    "Artikeldetails",
+    "Détails du produit",
+    "Detalles del producto",
+    "О товаре",
+    "商品詳細",
+    "商品详情"
+  ],
+  "Durum": [
+    "Condition",
+    "Zustand",
+    "État",
+    "Estado",
+    "Состояние",
+    "商品の状態",
+    "成色"
+  ],
+  "Vitrin Kampüs koruması": [
+    "Vitrin Kampüs protection",
+    "Vitrin Kampüs-Schutz",
+    "Protection Vitrin Kampüs",
+    "Protección Vitrin Kampüs",
+    "Защита Vitrin Kampüs",
+    "Vitrin Kampüs 安心取引",
+    "Vitrin Kampüs 交易保障"
+  ],
+  "Alıcı ve satıcı için · Ödeme simülasyonu": [
+    "Buyers and sellers · Simulated payment",
+    "Für beide Seiten · Zahlungssimulation",
+    "Acheteur et vendeur · Paiement simulé",
+    "Para ambas partes · Pago simulado",
+    "Для обеих сторон · Симуляция",
+    "双方が対象・模擬決済",
+    "买卖双方 · 模拟支付"
+  ],
+  "Alıcı onaylayana kadar tutar havuzda bekler.": [
+    "Funds are held until buyer approval.",
+    "Guthaben wird erst nach Bestätigung freigegeben.",
+    "Le solde est bloqué jusqu’à validation de l’acheteur.",
+    "El saldo se retiene hasta que confirme el comprador.",
+    "Средства удерживаются до подтверждения покупателя.",
+    "購入者の承認まで代金を保留します。",
+    "买方确认前款项暂存。"
+  ],
+  "Kiralamalarda teslim ve iade fotoğrafları kayıt altında.": [
+    "Pickup and return photos document rentals.",
+    "Fotos dokumentieren Übergabe und Rückgabe.",
+    "Des photos documentent la remise et le retour.",
+    "Fotos de entrega y devolución en alquileres.",
+    "При аренде сохраняются фото передачи и возврата.",
+    "貸出・返却時の写真を記録します。",
+    "租借时保留交付和归还照片。"
+  ],
+  "İki taraf da onaydan önce itiraz açıp aktarımı durdurabilir.": [
+    "Either party can pause payment by disputing before approval.",
+    "Beide Seiten können vor Bestätigung Einspruch einlegen und die Zahlung stoppen.",
+    "Chaque partie peut bloquer le paiement avant validation en ouvrant un litige.",
+    "Ambas partes pueden pausar el pago antes de confirmar mediante una reclamación.",
+    "До подтверждения любая сторона может приостановить оплату, открыв спор.",
+    "双方とも承認前に異議を申し立て、送金を停止できます。",
+    "确认前双方均可发起申诉并暂停付款。"
+  ],
+  "Teslim ve itiraz süreci": [
+    "Delivery and disputes",
+    "Übergabe und Einsprüche",
+    "Remise et litiges",
+    "Entrega y disputas",
+    "Передача и споры",
+    "受け渡しと異議申立て",
+    "交付与申诉"
+  ],
+  "ilan": [
+    "listings",
+    "Anzeigen",
+    "annonces",
+    "anuncios",
+    "объявл.",
+    "件",
+    "件商品"
+  ],
+  "Güven": [
+    "Trust",
+    "Vertrauen",
+    "Confiance",
+    "Confianza",
+    "Доверие",
+    "信頼度",
+    "信用分"
+  ],
+  "Puan yok": [
+    "No ratings",
+    "Unbewertet",
+    "Aucune note",
+    "Sin valorar",
+    "Нет оценок",
+    "未評価",
+    "暂无评分"
+  ],
+  "Ödeme bekleniyor": [
+    "Awaiting payment",
+    "Zahlung ausstehend",
+    "Paiement en attente",
+    "Pago pendiente",
+    "Ожидает оплаты",
+    "支払い待ち",
+    "待付款"
+  ],
+  "Havuzda güvende": [
+    "Funds held",
+    "Guthaben gesichert",
+    "Fonds bloqués",
+    "Saldo retenido",
+    "Средства удерживаются",
+    "代金保留中",
+    "款项暂存"
+  ],
+  "Teslim edildi": [
+    "Delivered",
+    "Übergeben",
+    "Remis",
+    "Entregado",
+    "Передано",
+    "受け渡し済み",
+    "已交付"
+  ],
+  "Tamamlandı": [
+    "Completed",
+    "Abgeschlossen",
+    "Terminé",
+    "Completado",
+    "Завершено",
+    "完了",
+    "已完成"
+  ],
+  "İptal edildi": [
+    "Canceled",
+    "Storniert",
+    "Annulé",
+    "Cancelado",
+    "Отменено",
+    "キャンセル済み",
+    "已取消"
+  ],
+  "Alıcı": [
+    "Buyer",
+    "Käufer",
+    "Acheteur",
+    "Comprador",
+    "Покупатель",
+    "購入者",
+    "买家"
+  ],
+  "Kart": [
+    "Card",
+    "Karte",
+    "Carte",
+    "Tarjeta",
+    "Карта",
+    "カード",
+    "银行卡"
+  ],
+  "Havale": [
+    "Transfer",
+    "Überweisung",
+    "Virement",
+    "Transferencia",
+    "Перевод",
+    "振込",
+    "转账"
+  ],
+  "(simülasyon)": [
+    "(simulation)",
+    "(Simulation)",
+    "(simulation)",
+    "(simulación)",
+    "(симуляция)",
+    "（シミュレーション）",
+    "（模拟）"
+  ],
+  "İptal": [
+    "Cancel",
+    "Abbrechen",
+    "Annuler",
+    "Cancelar",
+    "Отмена",
+    "キャンセル",
+    "取消"
+  ],
+  "İtiraz ·": [
+    "Dispute ·",
+    "Einspruch ·",
+    "Litige ·",
+    "Reclamación ·",
+    "Спор ·",
+    "異議申立て ·",
+    "申诉 ·"
+  ],
+  "Sonuçlandı": [
+    "Resolved",
+    "Geklärt",
+    "Résolu",
+    "Resuelta",
+    "Решено",
+    "解決済み",
+    "已解决"
+  ],
+  "İncelemede": [
+    "Under review",
+    "In Prüfung",
+    "En cours",
+    "En revisión",
+    "На проверке",
+    "審査中",
+    "审核中"
+  ],
+  "İtiraz aç": [
+    "Open dispute",
+    "Einspruch einlegen",
+    "Ouvrir un litige",
+    "Abrir reclamación",
+    "Открыть спор",
+    "異議を申し立てる",
+    "发起申诉"
+  ],
+  "İnceleme sırasında teslim ve ödeme durur. Kişisel bilgi paylaşma.": [
+    "Delivery and payment pause during review. Avoid personal data.",
+    "Übergabe und Zahlung pausieren. Keine persönlichen Angaben.",
+    "Livraison et paiement en pause. Évite les données personnelles.",
+    "Se pausan entrega y pago. No compartas datos personales.",
+    "Передача и оплата приостановятся. Не сообщайте личные данные.",
+    "審査中は受け渡しと支払いを停止します。個人情報は記載しないでください。",
+    "审核期间暂停交付和付款。请勿分享个人信息。"
+  ],
+  "Sorunu anlat": [
+    "Describe the issue",
+    "Problem beschreiben",
+    "Décris le problème",
+    "Describe el problema",
+    "Опишите проблему",
+    "問題の内容",
+    "描述问题"
+  ],
+  "İncelemeye gönder": [
+    "Submit for review",
+    "Zur Prüfung senden",
+    "Envoyer pour examen",
+    "Enviar a revisión",
+    "Отправить на проверку",
+    "審査を依頼",
+    "提交审核"
+  ],
+  "İade": [
+    "Return",
+    "Rückgabe",
+    "Retour",
+    "Devolución",
+    "Возврат",
+    "返却",
+    "归还"
+  ],
+  "Teslim": [
+    "Handover",
+    "Übergabe",
+    "Remise",
+    "Entrega",
+    "Передача",
+    "受け渡し",
+    "交付"
+  ],
+  "fotoğrafı": [
+    "photo",
+    "Foto",
+    "photo",
+    "foto",
+    "фото",
+    "写真",
+    "照片"
+  ],
+  "yüklendi": [
+    "uploaded",
+    "hochgeladen",
+    "envoyée",
+    "subida",
+    "загружено",
+    "送信済み",
+    "已上传"
+  ],
+  "İadeyi kaydet": [
+    "Record return",
+    "Rückgabe speichern",
+    "Enregistrer le retour",
+    "Registrar devolución",
+    "Оформить возврат",
+    "返却を記録",
+    "记录归还"
+  ],
+  "Teslim ettim": [
+    "Confirm handover",
+    "Übergabe bestätigen",
+    "Confirmer la remise",
+    "Confirmar entrega",
+    "Подтвердить передачу",
+    "受け渡しを確認",
+    "确认交付"
+  ],
+  "AI gözlemi ·": [
+    "AI notes ·",
+    "KI-Hinweis ·",
+    "Analyse IA ·",
+    "Análisis IA ·",
+    "Анализ ИИ ·",
+    "AI所見 ·",
+    "AI 分析 ·"
+  ],
+  "Fotoğrafları Groq ile karşılaştır": [
+    "Compare photos with Groq",
+    "Fotos mit Groq vergleichen",
+    "Comparer avec Groq",
+    "Comparar fotos con Groq",
+    "Сравнить фото с Groq",
+    "Groqで写真比較",
+    "使用 Groq 对比照片"
+  ],
+  "Hasar analizi için Groq anahtarı gerekli": [
+    "Damage analysis requires a Groq key",
+    "Schadensanalyse benötigt Groq-Schlüssel",
+    "Clé Groq requise pour l’analyse",
+    "Se necesita clave de Groq",
+    "Для анализа нужен ключ Groq",
+    "損傷分析にはGroqキーが必要です",
+    "分析损坏需要 Groq 密钥"
+  ],
+  "Onayla ve ücreti aktar": [
+    "Confirm and release funds",
+    "Bestätigen und freigeben",
+    "Confirmer et débloquer",
+    "Confirmar y liberar pago",
+    "Подтвердить и перечислить",
+    "承認して送金",
+    "确认并放款"
+  ],
+  "Puan ver": [
+    "Rate",
+    "Bewerten",
+    "Noter",
+    "Valorar",
+    "Оценить",
+    "評価する",
+    "评分"
+  ],
+  "Henüz sipariş yok.": [
+    "No orders yet.",
+    "Noch keine Bestellungen.",
+    "Aucune commande.",
+    "Aún no hay pedidos.",
+    "Заказов пока нет.",
+    "まだ注文はありません。",
+    "暂无订单。"
+  ],
+  "Bir sohbet seç.": ["Select a conversation.","Wähle einen Chat.","Choisis une conversation.","Elige una conversación.","Выберите чат.","チャットを選んでください。","请选择会话。"],
+  "Bu konuşmayı yalnızca sen ve satıcı görebilirsiniz.": ["Only you and the seller can see this conversation.","Nur du und der Verkäufer können diesen Chat sehen.","Seuls le vendeur et toi pouvez voir cette conversation.","Solo tú y el vendedor podéis ver esta conversación.","Только вы и продавец видите эту переписку.","この会話はあなたと出品者にのみ表示されます。","仅你和卖家可查看此对话。"],
+  "Görüldü": [
+    "Seen",
+    "Gesehen",
+    "Vu",
+    "Visto",
+    "Прочитано",
+    "既読",
+    "已读"
+  ],
+  "Gönderildi": [
+    "Sent",
+    "Gesendet",
+    "Envoyé",
+    "Enviado",
+    "Отправлено",
+    "送信済み",
+    "已发送"
+  ],
+  "Yeni mesaj": [
+    "New message",
+    "Neue Nachricht",
+    "Nouveau message",
+    "Nuevo mensaje",
+    "Новое сообщение",
+    "新着メッセージ",
+    "新消息"
+  ],
+  "okunmamış mesaj": [
+    "unread",
+    "ungelesen",
+    "non lus",
+    "sin leer",
+    "не прочитано",
+    "件の未読",
+    "条未读消息"
+  ],
+  "Ad": [
+    "First name",
+    "Vorname",
+    "Prénom",
+    "Nombre",
+    "Имя",
+    "名",
+    "名"
+  ],
+  "Soyad": [
+    "Last name",
+    "Nachname",
+    "Nom",
+    "Apellido",
+    "Фамилия",
+    "姓",
+    "姓"
+  ],
+  "İlanlarım": [
+    "My listings",
+    "Meine Anzeigen",
+    "Mes annonces",
+    "Mis anuncios",
+    "Мои объявления",
+    "出品一覧",
+    "我的发布"
+  ],
+  "Vitrinim": [
+    "My storefront",
+    "Mein Schaufenster",
+    "Ma vitrine",
+    "Mi escaparate",
+    "Моя витрина",
+    "マイショップ",
+    "我的橱窗"
+  ],
+  "Profil fotoğrafı": [
+    "Profile photo",
+    "Profilfoto",
+    "Photo de profil",
+    "Foto de perfil",
+    "Фото профиля",
+    "プロフィール写真",
+    "头像"
+  ],
+  "3–24 karakter. İngilizce harf, sayı ve alt çizgi kullan. Profilinde adın ve soyadının baş harfi görünür.": [
+    "3–24 letters (A–Z), digits or underscores. Only your first name and last initial are public.",
+    "3–24 Zeichen (A–Z, Ziffern oder _). Nur Vorname und Nachnamensinitiale sind öffentlich.",
+    "3 à 24 caractères (A–Z, chiffres ou _). Seuls le prénom et l’initiale du nom sont publics.",
+    "3–24 caracteres (A–Z, cifras o _). Solo se muestran tu nombre y la inicial de tu apellido.",
+    "3–24 символа (A–Z, цифры или _). В профиле видны имя и первая буква фамилии.",
+    "英数字と _ の3〜24文字。名前と姓の頭文字のみ公開されます。",
+    "3–24 位英文字母、数字或下划线。仅显示名字和姓氏首字母。"
+  ],
+  "Satıldı": [
+    "Sold",
+    "Verkauft",
+    "Vendu",
+    "Vendido",
+    "Продано",
+    "売り切れ",
+    "已售出"
+  ],
+  "Gizlendi": [
+    "Hidden",
+    "Ausgeblendet",
+    "Masqué",
+    "Oculto",
+    "Скрыто",
+    "非表示",
+    "已隐藏"
+  ],
+  "Yayında değil": [
+    "Offline",
+    "Pausiert",
+    "Hors ligne",
+    "Pausado",
+    "Снято",
+    "公開停止中",
+    "已下架"
+  ],
+  "İlanı yönet": [
+    "Manage listing",
+    "Anzeige verwalten",
+    "Gérer l’annonce",
+    "Gestionar anuncio",
+    "Управление объявлением",
+    "出品管理",
+    "管理商品"
+  ],
+  "İlanı düzenle": [
+    "Edit listing",
+    "Anzeige bearbeiten",
+    "Modifier l’annonce",
+    "Editar anuncio",
+    "Изменить объявление",
+    "出品を編集",
+    "编辑商品"
+  ],
+  "Yeniden yayınla": [
+    "Relist",
+    "Erneut veröffentlichen",
+    "Republier",
+    "Volver a publicar",
+    "Опубликовать снова",
+    "再出品",
+    "重新上架"
+  ],
+  "Satıldı olarak işaretle": [
+    "Mark as sold",
+    "Als verkauft markieren",
+    "Marquer comme vendu",
+    "Marcar como vendido",
+    "Отметить как проданное",
+    "売り切れにする",
+    "标记为已售"
+  ],
+  "İlanı sil": [
+    "Delete listing",
+    "Anzeige löschen",
+    "Supprimer l’annonce",
+    "Eliminar anuncio",
+    "Удалить объявление",
+    "出品を削除",
+    "删除商品"
+  ],
+  "İlan silinsin mi?": [
+    "Delete listing?",
+    "Anzeige löschen?",
+    "Supprimer cette annonce ?",
+    "¿Eliminar el anuncio?",
+    "Удалить объявление?",
+    "出品を削除しますか？",
+    "删除此商品？"
+  ],
+  "Kapak fotoğrafı": [
+    "Cover photo",
+    "Titelbild",
+    "Photo de couverture",
+    "Foto de portada",
+    "Обложка",
+    "カバー写真",
+    "封面照片"
+  ],
+  "Bu ürünü satın aldı": [
+    "Bought this item",
+    "Artikel gekauft",
+    "A acheté cet article",
+    "Compró este producto",
+    "Купил этот товар",
+    "この商品を購入",
+    "已购买此商品"
+  ],
+  "Bu ürünü kiraladı": [
+    "Rented this item",
+    "Artikel gemietet",
+    "A loué cet article",
+    "Alquiló este producto",
+    "Арендовал этот товар",
+    "この商品をレンタル",
+    "已租用此商品"
+  ],
+  "Bu satıcıdan ürün satın aldı": [
+    "Bought from this seller",
+    "Hier gekauft",
+    "A acheté à ce vendeur",
+    "Compró a este vendedor",
+    "Покупал у этого продавца",
+    "この出品者から購入",
+    "曾向此卖家购买"
+  ],
+  "Bu satıcıdan ürün kiraladı": [
+    "Rented from this seller",
+    "Hier gemietet",
+    "A loué à ce vendeur",
+    "Alquiló a este vendedor",
+    "Брал в аренду у продавца",
+    "この出品者からレンタル",
+    "曾向此卖家租用"
+  ],
+  "Sipariş özeti": [
+    "Order summary",
+    "Bestellübersicht",
+    "Récapitulatif",
+    "Resumen del pedido",
+    "Сводка заказа",
+    "注文内容",
+    "订单摘要"
+  ],
+  "Seçili ürün": [
+    "Selected items",
+    "Ausgewählte Artikel",
+    "Articles sélectionnés",
+    "Productos seleccionados",
+    "Выбрано товаров",
+    "選択した商品",
+    "已选商品"
+  ],
+  "Ürün seç": [
+    "Select an item",
+    "Artikel auswählen",
+    "Choisir un article",
+    "Selecciona un producto",
+    "Выберите товар",
+    "商品を選択",
+    "选择商品"
+  ],
+  "Ödeme tamamlandı": [
+    "Payment complete",
+    "Zahlung abgeschlossen",
+    "Paiement effectué",
+    "Pago completado",
+    "Оплата выполнена",
+    "支払い完了",
+    "支付成功"
+  ],
+  "Toplu ödeme": [
+    "Combined payment",
+    "Sammelzahlung",
+    "Paiement groupé",
+    "Pago conjunto",
+    "Общий платёж",
+    "一括払い",
+    "合并支付"
+  ],
+  "Toplam": [
+    "Total",
+    "Gesamt",
+    "Total",
+    "Total",
+    "Итого",
+    "合計",
+    "总计"
+  ],
+  "Her kiralık ürün için tarih seç.": [
+    "Choose dates for each rental.",
+    "Wähle für jeden Mietartikel die Daten aus.",
+    "Choisis les dates de chaque location.",
+    "Elige fechas para cada alquiler.",
+    "Выберите даты для каждого товара.",
+    "各レンタルの日付を選択してください。",
+    "请选择每件租品的日期。"
+  ],
+  "E-postanı doğrula": [
+    "Verify your email",
+    "E-Mail bestätigen",
+    "Confirme ton adresse e-mail",
+    "Verifica tu correo",
+    "Подтвердите почту",
+    "メールアドレスの確認",
+    "验证邮箱"
+  ],
+  "E-postana gelen 6 haneli kodu gir. Kayıtlı değilsen önce hesap oluştur.": [
+    "Enter the six-digit code from your email. New here? Create an account first.",
+    "Gib den sechsstelligen Code aus deiner E-Mail ein. Registriere dich zuerst, falls du neu bist.",
+    "Saisis le code à six chiffres reçu par e-mail. Si tu es nouveau, crée un compte.",
+    "Introduce el código de seis dígitos de tu correo. Si eres nuevo, crea una cuenta.",
+    "Введите шестизначный код из письма. Если вы ещё не зарегистрированы, создайте аккаунт.",
+    "メールの6桁のコードを入力してください。初めての方はアカウントを作成してください。",
+    "请输入邮件中的六位验证码。新用户请先注册。"
+  ],
+  "Doğrulama kodu": [
+    "Verification code",
+    "Bestätigungscode",
+    "Code de vérification",
+    "Código de verificación",
+    "Код подтверждения",
+    "確認コード",
+    "验证码"
+  ],
+  "Doğrula": [
+    "Verify",
+    "Bestätigen",
+    "Vérifier",
+    "Verificar",
+    "Подтвердить",
+    "確認する",
+    "验证"
+  ],
+  "Kodu tekrar gönder": [
+    "Resend code",
+    "Code erneut senden",
+    "Renvoyer le code",
+    "Reenviar código",
+    "Отправить код повторно",
+    "コードを再送",
+    "重新发送验证码"
+  ],
+  "E-postayı değiştir": [
+    "Change email",
+    "E-Mail ändern",
+    "Changer d’adresse e-mail",
+    "Cambiar correo",
+    "Изменить адрес",
+    "メールアドレスを変更",
+    "更换邮箱"
+  ],
+  "Doğrulama kodu gönder": [
+    "Send verification code",
+    "Bestätigungscode senden",
+    "Envoyer le code",
+    "Enviar código",
+    "Отправить код",
+    "確認コードを送信",
+    "发送验证码"
+  ],
+  "Kod geçersiz veya süresi doldu.": [
+    "Invalid or expired code.",
+    "Code ungültig oder abgelaufen.",
+    "Code invalide ou expiré.",
+    "Código no válido o caducado.",
+    "Код неверен или истёк.",
+    "コードが無効か期限切れです。",
+    "验证码无效或已过期。"
+  ],
+  "Üniversite e-posta sunucusu doğrulanamadı.": [
+    "Could not verify the university mail server.",
+    "Der Hochschul-Mailserver konnte nicht überprüft werden.",
+    "Serveur de messagerie universitaire non vérifié.",
+    "No se pudo verificar el servidor universitario.",
+    "Сервер университетской почты не подтверждён.",
+    "大学のメールサーバーを確認できませんでした。",
+    "无法验证学校邮件服务器。"
+  ],
+  "Kod gönderilemedi. Biraz sonra tekrar deneyin.": [
+    "Could not send the code. Try again later.",
+    "Code konnte nicht gesendet werden. Versuche es später erneut.",
+    "Envoi impossible. Réessaie plus tard.",
+    "No se pudo enviar el código. Inténtalo más tarde.",
+    "Код не отправлен. Повторите позже.",
+    "送信できませんでした。後でもう一度お試しください。",
+    "发送失败，请稍后再试。"
+  ],
+  "Fiyat değişti. Sepeti yenileyin.": [
+    "Price changed. Refresh your cart.",
+    "Preis geändert. Warenkorb aktualisieren.",
+    "Prix modifié. Actualise le panier.",
+    "Precio actualizado. Recarga la cesta.",
+    "Цена изменилась. Обновите корзину.",
+    "価格が変わりました。カートを更新してください。",
+    "价格已更改，请刷新购物车。"
+  ],
+  "Sepet değişti. Sayfayı yenileyin.": [
+    "Cart changed. Refresh the page.",
+    "Warenkorb geändert. Seite aktualisieren.",
+    "Panier modifié. Actualise la page.",
+    "La cesta cambió. Actualiza la página.",
+    "Корзина изменилась. Обновите страницу.",
+    "カートが変更されました。再読み込みしてください。",
+    "购物车已更改，请刷新页面。"
+  ],
+  "Alt kategori": ["Subcategory","Unterkategorie","Sous-catégorie","Subcategoría","Подкатегория","サブカテゴリー","子分类"],
+  "Alt kategori seçilen kategoriye ait değil.":["Subcategory does not match.","Unterkategorie passt nicht.","Sous-catégorie incompatible.","Subcategoría incorrecta.","Подкатегория не соответствует категории.","サブカテゴリーが一致しません。","子分类不匹配。"],
+  "Mesajlar": [
+    "Messages",
+    "Nachrichten",
+    "Messages",
+    "Mensajes",
+    "Сообщения",
+    "メッセージ",
+    "消息"
+  ],
+  "Bir ilandan mesaj veya fiyat teklifi gönderebilirsin.": [
+    "Send a message or offer from a listing.",
+    "Nachricht oder Angebot in einer Anzeige senden.",
+    "Envoie un message ou une offre depuis une annonce.",
+    "Envía mensajes u ofertas desde un anuncio.",
+    "Откройте объявление, чтобы написать или предложить цену.",
+    "商品ページからメッセージやオファーを送れます。",
+    "可从商品页发送消息或报价。"
+  ],
+  "Günlük": [
+    "Daily",
+    "Tagesmiete",
+    "Location",
+    "Alquiler",
+    "Аренда",
+    "日額",
+    "日租"
+  ],
+  "Satış": [
+    "Sale",
+    "Verkauf",
+    "Vente",
+    "Venta",
+    "Продажа",
+    "購入",
+    "购买"
+  ],
+  "teklifi ·": [
+    "offer ·",
+    "Angebot ·",
+    "offre ·",
+    "oferta ·",
+    "предложение ·",
+    "オファー ·",
+    "报价 ·"
+  ],
+  "Kabul edildi": [
+    "Accepted",
+    "Angenommen",
+    "Acceptée",
+    "Aceptada",
+    "Принято",
+    "承諾済み",
+    "已接受"
+  ],
+  "Reddedildi": [
+    "Rejected",
+    "Abgelehnt",
+    "Refusée",
+    "Rechazada",
+    "Отклонено",
+    "却下済み",
+    "已拒绝"
+  ],
+  "Kullanıldı": [
+    "Used",
+    "Eingelöst",
+    "Utilisée",
+    "Usada",
+    "Использовано",
+    "使用済み",
+    "已使用"
+  ],
+  "Kabul": [
+    "Accept",
+    "Annehmen",
+    "Accepter",
+    "Aceptar",
+    "Принять",
+    "承諾",
+    "接受"
+  ],
+  "Ret": [
+    "Reject",
+    "Ablehnen",
+    "Refuser",
+    "Rechazar",
+    "Отклонить",
+    "却下",
+    "拒绝"
+  ],
+  "Teklifle devam et": [
+    "Use offer",
+    "Angebot nutzen",
+    "Utiliser l’offre",
+    "Usar oferta",
+    "Использовать предложение",
+    "この条件で進む",
+    "使用报价"
+  ],
+  "Mesaj türü": [
+    "Message type",
+    "Nachrichtentyp",
+    "Type de message",
+    "Tipo de mensaje",
+    "Тип сообщения",
+    "メッセージ種別",
+    "消息类型"
+  ],
+  "Mesaj": [
+    "Message",
+    "Nachricht",
+    "Message",
+    "Mensaje",
+    "Сообщение",
+    "メッセージ",
+    "消息"
+  ],
+  "Satış teklifi": [
+    "Purchase offer",
+    "Kaufangebot",
+    "Offre d’achat",
+    "Oferta de compra",
+    "Цена покупки",
+    "購入オファー",
+    "购买报价"
+  ],
+  "Günlük kira teklifi": [
+    "Daily rental offer",
+    "Tagesmietangebot",
+    "Offre de location par jour",
+    "Oferta de alquiler diario",
+    "Ставка аренды в день",
+    "日額オファー",
+    "日租报价"
+  ],
+  "Teklif (₺)": [
+    "Offer (₺)",
+    "Angebot (₺)",
+    "Offre (₺)",
+    "Oferta (₺)",
+    "Цена (₺)",
+    "希望額 (₺)",
+    "报价 (₺)"
+  ],
+  "Mesajını yaz...": [
+    "Write a message…",
+    "Nachricht schreiben…",
+    "Écris un message…",
+    "Escribe un mensaje…",
+    "Напишите сообщение…",
+    "メッセージを入力…",
+    "输入消息…"
+  ],
+  "Gönder": [
+    "Send",
+    "Senden",
+    "Envoyer",
+    "Enviar",
+    "Отправить",
+    "送信",
+    "发送"
+  ],
+  "İlan kapalı.": [
+    "Listing closed.",
+    "Anzeige geschlossen.",
+    "Annonce fermée.",
+    "Anuncio cerrado.",
+    "Объявление закрыто.",
+    "掲載終了。",
+    "已下架。"
+  ],
+  "Kitle": [
+    "Audience",
+    "Besucher",
+    "Audience",
+    "Audiencia",
+    "Аудитория",
+    "アクセス",
+    "访客"
+  ],
+  "Üyeler": [
+    "Members",
+    "Mitglieder",
+    "Membres",
+    "Miembros",
+    "Участники",
+    "会員",
+    "会员"
+  ],
+  "İlanlar": [
+    "Listings",
+    "Anzeigen",
+    "Annonces",
+    "Anuncios",
+    "Объявления",
+    "出品",
+    "商品"
+  ],
+  "İtirazlar": [
+    "Disputes",
+    "Einsprüche",
+    "Litiges",
+    "Disputas",
+    "Споры",
+    "異議申立て",
+    "申诉"
+  ],
+  "Kayıtlar": [
+    "Activity log",
+    "Protokoll",
+    "Journal",
+    "Registro",
+    "Журнал",
+    "操作履歴",
+    "日志"
+  ],
+  "Hesabı askıya al": [
+    "Suspend account",
+    "Konto sperren",
+    "Suspendre le compte",
+    "Suspender cuenta",
+    "Заблокировать",
+    "アカウント停止",
+    "暂停账户"
+  ],
+  "Hesabı aç": [
+    "Restore account",
+    "Konto entsperren",
+    "Réactiver le compte",
+    "Reactivar cuenta",
+    "Разблокировать",
+    "利用再開",
+    "恢复账户"
+  ],
+  "İlanı gizle": [
+    "Hide listing",
+    "Anzeige ausblenden",
+    "Masquer l’annonce",
+    "Ocultar anuncio",
+    "Скрыть объявление",
+    "非表示",
+    "隐藏商品"
+  ],
+  "İlanı göster": [
+    "Show listing",
+    "Anzeige einblenden",
+    "Afficher l’annonce",
+    "Mostrar anuncio",
+    "Показать объявление",
+    "再表示",
+    "显示商品"
+  ],
+  "İşlemi iptal et": [
+    "Cancel transaction",
+    "Vorgang abbrechen",
+    "Annuler la transaction",
+    "Cancelar operación",
+    "Отменить сделку",
+    "取引中止",
+    "取消交易"
+  ],
+  "İşleme devam et": [
+    "Resume transaction",
+    "Vorgang fortsetzen",
+    "Reprendre la transaction",
+    "Reanudar operación",
+    "Продолжить сделку",
+    "取引再開",
+    "继续交易"
+  ],
+  "işlemi uygulansın mı?": [
+    "— Confirm?",
+    "– Bestätigen ?",
+    "— Confirmer ?",
+    "¿Confirmar?",
+    "— Подтвердить?",
+    "よろしいですか？",
+    "确认吗？"
+  ],
+  "İşlem kaydedildi.": [
+    "Action recorded.",
+    "Aktion gespeichert.",
+    "Action enregistrée.",
+    "Acción registrada.",
+    "Действие записано.",
+    "操作を記録しました。",
+    "操作已记录。"
+  ],
+  "İşlem gerekçesi": [
+    "Reason for action",
+    "Begründung",
+    "Motif",
+    "Motivo",
+    "Причина",
+    "操作理由",
+    "操作原因"
+  ],
+  "Son 30 gün": [
+    "Last 30 days",
+    "Letzte 30 Tage",
+    "30 derniers jours",
+    "Últimos 30 días",
+    "Последние 30 дней",
+    "過去30日間",
+    "过去 30 天"
+  ],
+  "Ölçüme izin veren tarayıcılardaki ziyaretler. Bir öğrenci birden fazla cihaz kullanabilir.": [
+    "Only consenting browsers. One student may use multiple devices.",
+    "Nur mit Einwilligung. Eine Person kann mehrere Geräte nutzen.",
+    "Navigateurs ayant accepté la mesure. Un étudiant peut avoir plusieurs appareils.",
+    "Solo navegadores con permiso. Un estudiante puede usar varios dispositivos.",
+    "Только при согласии. У одного студента может быть несколько устройств.",
+    "同意したブラウザのみ。1人が複数端末を使う場合があります。",
+    "仅统计已同意的浏览器。一名学生可能使用多台设备。"
+  ],
+  "Tekil tarayıcı": [
+    "Unique browsers",
+    "Einzelne Browser",
+    "Navigateurs uniques",
+    "Navegadores únicos",
+    "Уникальные браузеры",
+    "ブラウザ数",
+    "独立浏览器"
+  ],
+  "Görüntüleme": [
+    "Views",
+    "Aufrufe",
+    "Vues",
+    "Visitas",
+    "Просмотры",
+    "閲覧数",
+    "浏览量"
+  ],
+  "Mobil görüntüleme": [
+    "Mobile views",
+    "Mobile Aufrufe",
+    "Vues mobiles",
+    "Visitas móviles",
+    "С мобильных",
+    "モバイル閲覧",
+    "移动端浏览量"
+  ],
+  "İstatistikleri yenile": [
+    "Refresh statistics",
+    "Statistik aktualisieren",
+    "Actualiser les statistiques",
+    "Actualizar estadísticas",
+    "Обновить статистику",
+    "統計を更新",
+    "刷新统计"
+  ],
+  "Ad, başlık veya e-posta ara": [
+    "Search name, title or email",
+    "Name, Titel oder E-Mail suchen",
+    "Chercher nom, titre ou e-mail",
+    "Buscar nombre, título o correo",
+    "Поиск по имени, названию или почте",
+    "名前、タイトル、メールで検索",
+    "搜索姓名、标题或邮箱"
+  ],
+  "Askıda": [
+    "Suspended",
+    "Gesperrt",
+    "Suspendu",
+    "Suspendida",
+    "Заблокирован",
+    "停止中",
+    "已暂停"
+  ],
+  "Doğrulandı": [
+    "Verified",
+    "Verifiziert",
+    "Vérifié",
+    "Verificado",
+    "Подтверждено",
+    "認証済み",
+    "已验证"
+  ],
+  "Bekliyor": [
+    "Pending",
+    "Ausstehend",
+    "En attente",
+    "Pendiente",
+    "Ожидание",
+    "保留中",
+    "待审核"
+  ],
+  "Katılım": [
+    "Joined",
+    "Beitritt",
+    "Inscription",
+    "Registro",
+    "Регистрация",
+    "登録日",
+    "加入日期"
+  ],
+  "Profili aç ↗": [
+    "View profile ↗",
+    "Profil anzeigen ↗",
+    "Voir le profil ↗",
+    "Ver perfil ↗",
+    "Профиль ↗",
+    "プロフィール ↗",
+    "查看资料 ↗"
+  ],
+  "Kapalı": [
+    "Closed",
+    "Geschlossen",
+    "Fermée",
+    "Cerrado",
+    "Закрыто",
+    "終了",
+    "已关闭"
+  ],
+  "Gizli": [
+    "Hidden",
+    "Ausgeblendet",
+    "Masquée",
+    "Oculto",
+    "Скрыто",
+    "非表示",
+    "已隐藏"
+  ],
+  "Yayında": [
+    "Published",
+    "Online",
+    "Publiée",
+    "Publicado",
+    "Опубликовано",
+    "公開中",
+    "已发布"
+  ],
+  "İlanı aç ↗": [
+    "View listing ↗",
+    "Anzeige öffnen ↗",
+    "Voir l’annonce ↗",
+    "Ver anuncio ↗",
+    "Открыть объявление ↗",
+    "商品を見る ↗",
+    "查看商品 ↗"
+  ],
+  "Açık itiraz yok.": [
+    "No open disputes.",
+    "Keine offenen Einsprüche.",
+    "Aucun litige ouvert.",
+    "No hay disputas abiertas.",
+    "Открытых споров нет.",
+    "未解決の申立てはありません。",
+    "没有待处理申诉。"
+  ],
+  "· Satıcı": [
+    "· Seller",
+    "· Verkäufer",
+    "· Vendeur",
+    "· Vendedor",
+    "· Продавец",
+    "· 出品者",
+    "· 卖家"
+  ],
+  "Taraf olduğunuz işlemi başka bir yönetici incelemeli.": [
+    "Another admin must review your own transaction.",
+    "Eigene Vorgänge müssen andere Admins prüfen.",
+    "Un autre administrateur doit examiner ta transaction.",
+    "Otro administrador debe revisar tu operación.",
+    "Вашу сделку должен проверить другой администратор.",
+    "当事者の場合は別の管理者が審査します。",
+    "本人参与的交易须由其他管理员审核。"
+  ],
+  "Henüz işlem kaydı yok.": [
+    "No actions recorded.",
+    "Keine Einträge.",
+    "Aucune action enregistrée.",
+    "Sin acciones registradas.",
+    "Журнал пуст.",
+    "操作履歴なし。",
+    "暂无记录。"
+  ],
+  "Üç öğrenciden bütün kampüse": [
+    "Three students, one campus",
+    "Drei Studierende, ein Campus",
+    "Trois étudiants, un campus",
+    "Tres estudiantes, un campus",
+    "Три студента, один кампус",
+    "3人の学生からキャンパスへ",
+    "从三名学生到整个校园"
+  ],
+  "Bir sınav için hesap makinesi almak gerekir mi?": [
+    "Buy a calculator for one exam?",
+    "Für eine Prüfung einen Taschenrechner kaufen?",
+    "Acheter une calculatrice pour un seul examen ?",
+    "¿Comprar una calculadora para un examen?",
+    "Покупать калькулятор ради одного экзамена?",
+    "試験のためだけに電卓を買う？",
+    "为一场考试买计算器吗？"
+  ],
+  "Ders kitapları": [
+    "Textbooks",
+    "Lehrbücher",
+    "Manuels",
+    "Libros de texto",
+    "Учебники",
+    "教科書",
+    "教材"
+  ],
+  "Ekipman": [
+    "Equipment",
+    "Ausrüstung",
+    "Matériel",
+    "Equipo",
+    "Оборудование",
+    "機材",
+    "设备"
+  ],
+  "Kampüste teslim": [
+    "Campus pickup",
+    "Campusübergabe",
+    "Remise sur le campus",
+    "Entrega en el campus",
+    "Встреча в кампусе",
+    "学内受け渡し",
+    "校园交付"
+  ],
+  "Öğrencinin bütçesini ve zamanını düşündük": [
+    "Saving students time and money",
+    "Zeit und Geld sparen",
+    "Gagner du temps et économiser",
+    "Ahorrar tiempo y dinero",
+    "Экономия времени и денег",
+    "学生の時間と予算を大切に",
+    "节省时间和开支"
+  ],
+  "Ekibimizle tanış": [
+    "Meet our team",
+    "Unser Team",
+    "Découvrir l’équipe",
+    "Conoce al equipo",
+    "Наша команда",
+    "チーム紹介",
+    "认识团队"
+  ],
+  "SSS": [
+    "FAQ",
+    "FAQ",
+    "FAQ",
+    "Preguntas",
+    "Вопросы",
+    "よくある質問",
+    "常见问题"
+  ],
+  "Sorularda ara…": [
+    "Search questions…",
+    "Fragen suchen…",
+    "Rechercher une question…",
+    "Buscar preguntas…",
+    "Поиск вопросов…",
+    "質問を検索…",
+    "搜索问题…"
+  ],
+  "Bu aramayla eşleşen soru yok.": [
+    "No matching questions.",
+    "Keine passenden Fragen.",
+    "Aucune question trouvée.",
+    "Sin preguntas coincidentes.",
+    "Вопросов не найдено.",
+    "該当する質問はありません。",
+    "未找到相关问题。"
+  ],
+  "Çerezler": [
+    "Cookies",
+    "Cookies",
+    "Cookies",
+    "Cookies",
+    "Cookie",
+    "Cookie",
+    "Cookie"
+  ],
+  "13 Aralık 2026 · Sürüm 2": [
+    "13 December 2026 · Version 2",
+    "13. Dezember 2026 · Version 2",
+    "13 décembre 2026 · Version 2",
+    "13 de diciembre de 2026 · Versión 2",
+    "13 декабря 2026 · Версия 2",
+    "2026年12月13日 · 第2版",
+    "2026年12月13日 · 第2版"
+  ],
+  "İşletmeci ve veri sorumlusu ·": [
+    "Operator and data controller ·",
+    "Betreiber und Verantwortlicher ·",
+    "Responsable du traitement ·",
+    "Responsable del tratamiento ·",
+    "Оператор данных ·",
+    "運営・データ管理者 ·",
+    "运营方及数据控制者 ·"
+  ],
+  "Başvuru ve iletişim ·": [
+    "Contact and requests ·",
+    "Kontakt und Anträge ·",
+    "Contact et demandes ·",
+    "Contacto y solicitudes ·",
+    "Контакты и запросы ·",
+    "申請・連絡先 ·",
+    "联系与申请 ·"
+  ],
+  "Sözleşme": [
+    "Terms",
+    "Bedingungen",
+    "Conditions",
+    "Condiciones",
+    "Условия",
+    "規約",
+    "条款"
+  ],
+  "Dil": [
+    "Language",
+    "Sprache",
+    "Langue",
+    "Idioma",
+    "Язык",
+    "言語",
+    "语言"
+  ],
+  "Koyu mod": [
+    "Dark mode",
+    "Dunkelmodus",
+    "Mode sombre",
+    "Modo oscuro",
+    "Тёмная тема",
+    "ダークモード",
+    "深色模式"
+  ],
+  "Açık mod": [
+    "Light mode",
+    "Heller Modus",
+    "Mode clair",
+    "Modo claro",
+    "Светлая тема",
+    "ライトモード",
+    "浅色模式"
+  ],
+  "Kitap": [
+    "Books",
+    "Bücher",
+    "Livres",
+    "Libros",
+    "Книги",
+    "本",
+    "书籍"
+  ],
+  "Ulaşım": [
+    "Transport",
+    "Mobilität",
+    "Transport",
+    "Transporte",
+    "Транспорт",
+    "乗り物",
+    "交通工具"
+  ],
+  "Müzik": [
+    "Music",
+    "Musik",
+    "Musique",
+    "Música",
+    "Музыка",
+    "音楽",
+    "音乐"
+  ],
+  "Ev & Yaşam": [
+    "Home & living",
+    "Wohnen",
+    "Maison",
+    "Hogar",
+    "Для дома",
+    "生活用品",
+    "家居"
+  ],
+  "Spor & Kamp": [
+    "Sports & camping",
+    "Sport & Camping",
+    "Sport et camping",
+    "Deporte y camping",
+    "Спорт и туризм",
+    "スポーツ・キャンプ",
+    "运动与露营"
+  ],
+  "Giyim": [
+    "Clothing",
+    "Kleidung",
+    "Vêtements",
+    "Ropa",
+    "Одежда",
+    "ファッション",
+    "服装"
+  ],
+  "Diğer": [
+    "Other",
+    "Sonstiges",
+    "Autres",
+    "Otros",
+    "Прочее",
+    "その他",
+    "其他"
+  ],
+  "Marka": [
+    "Brand",
+    "Marke",
+    "Marque",
+    "Marca",
+    "Бренд",
+    "ブランド",
+    "品牌"
+  ],
+  "Model": [
+    "Model",
+    "Modell",
+    "Modèle",
+    "Modelo",
+    "Модель",
+    "モデル",
+    "型号"
+  ],
+  "Ürün türü": [
+    "Product type",
+    "Produktart",
+    "Type de produit",
+    "Tipo de producto",
+    "Тип товара",
+    "商品タイプ",
+    "商品类型"
+  ],
+  "Renk": [
+    "Color",
+    "Farbe",
+    "Couleur",
+    "Color",
+    "Цвет",
+    "色",
+    "颜色"
+  ],
+  "Beden / ölçü": [
+    "Size",
+    "Größe",
+    "Taille",
+    "Talla o tamaño",
+    "Размер",
+    "サイズ",
+    "尺寸"
+  ],
+  "Yeni": [
+    "New",
+    "Neu",
+    "Neuf",
+    "Nuevo",
+    "Новое",
+    "新品",
+    "全新"
+  ],
+  "Az kullanılmış": [
+    "Like new",
+    "Wie neu",
+    "Comme neuf",
+    "Como nuevo",
+    "Как новое",
+    "未使用に近い",
+    "几乎全新"
+  ],
+  "İyi": [
+    "Good",
+    "Gut",
+    "Bon état",
+    "Bueno",
+    "Хорошее",
+    "良好",
+    "良好"
+  ],
+  "Kullanılmış": [
+    "Used",
+    "Gebraucht",
+    "Usagé",
+    "Usado",
+    "Б/у",
+    "使用感あり",
+    "有使用痕迹"
+  ],
+  "Kusurlu": [
+    "Damaged",
+    "Mit Mängeln",
+    "Avec défauts",
+    "Con defectos",
+    "С дефектами",
+    "傷や汚れあり",
+    "有瑕疵"
+  ],
+  "Belirtilmedi": [
+    "Not specified",
+    "Keine Angabe",
+    "Non précisé",
+    "Sin especificar",
+    "Не указано",
+    "未指定",
+    "未注明"
+  ],
+  "Merkez Kütüphane Önü": [
+    "Main library entrance",
+    "Vor der Zentralbibliothek",
+    "Entrée de la bibliothèque centrale",
+    "Entrada de la biblioteca central",
+    "У главной библиотеки",
+    "中央図書館前",
+    "中央图书馆门口"
+  ],
+  "Yemekhane Girişi": [
+    "Cafeteria entrance",
+    "Mensa-Eingang",
+    "Entrée de la cafétéria",
+    "Entrada del comedor",
+    "Вход в столовую",
+    "学食入口",
+    "食堂入口"
+  ],
+  "Öğrenci Merkezi": [
+    "Student center",
+    "Studierendenzentrum",
+    "Maison des étudiants",
+    "Centro estudiantil",
+    "Студенческий центр",
+    "学生センター",
+    "学生活动中心"
+  ],
+  "gerekli": [
+    "required",
+    "erforderlich",
+    "obligatoire",
+    "obligatoria",
+    "требуется",
+    "必須",
+    "必填"
+  ],
+  "Türkçe tam metin": [
+    "Full text in Turkish",
+    "Volltext auf Türkisch",
+    "Texte intégral en turc",
+    "Texto completo en turco",
+    "Полный текст на турецком",
+    "トルコ語の全文",
+    "土耳其语全文"
+  ],
+  "Özet": [
+    "Summary",
+    "Kurzfassung",
+    "Résumé",
+    "Resumen",
+    "Краткое содержание",
+    "概要",
+    "摘要"
+  ],
+  "İlan detayları": [
+    "Listing details",
+    "Anzeigendetails",
+    "Détails de l’annonce",
+    "Detalles del anuncio",
+    "Объявление",
+    "商品詳細",
+    "商品详情"
+  ],
+  "Satıcı profili": [
+    "Seller profile",
+    "Verkäuferprofil",
+    "Profil vendeur",
+    "Perfil del vendedor",
+    "Профиль продавца",
+    "出品者プロフィール",
+    "卖家主页"
+  ],
+  "Öğrenciden öğrenciye": [
+    "Student to student",
+    "Von Studierenden für Studierende",
+    "Entre étudiants",
+    "Entre estudiantes",
+    "От студента студенту",
+    "学生から学生へ",
+    "学生互助"
+  ],
+  "İşlem tamamlanamadı. Lütfen bilgileri kontrol edip tekrar deneyin.": [
+    "Please check your details and try again.",
+    "Bitte Angaben prüfen und erneut versuchen.",
+    "Vérifiez les informations et réessayez.",
+    "Revisa los datos e inténtalo de nuevo.",
+    "Проверьте данные и повторите попытку.",
+    "内容を確認してもう一度お試しください。",
+    "请核对信息后重试。"
+  ],
+  "Oturum için gerekli çerezleri kullanıyoruz. İzin verirsen sayfa ve cihaz türüne göre ziyaretleri ölçeriz.": [
+    "We use essential session cookies. With your permission we count visits by page and device type.",
+    "Wir nutzen notwendige Sitzungscookies. Mit Zustimmung zählen wir Besuche nach Seite und Gerätetyp.",
+    "Nous utilisons des cookies de session essentiels. Avec votre accord, nous comptons les visites par page et appareil.",
+    "Usamos cookies de sesión necesarias. Con tu permiso contamos visitas por página y dispositivo.",
+    "Мы используем необходимые cookie сеанса. С вашего согласия считаем посещения по страницам и типам устройств.",
+    "セッションに必要なCookieを使用します。同意があればページ別・端末別に訪問数を集計します。",
+    "我们使用必要的会话 Cookie。经您同意后，我们将按页面和设备类型统计访问量。"
+  ],
+  "Bir dönem kullandığın kitabı başka bir öğrenciye satabilir, bir günlük çekim için kamera kiralayabilirsin. Amacımız öğrencilerin kampüste güvenle buluşmasını ve eşyaların daha uzun süre kullanılmasını sağlamak.": [
+    "Sell your textbooks or rent a camera for a day. We help students meet safely and keep items in use.",
+    "Verkaufe Lehrbücher oder miete eine Kamera für einen Tag. Wir fördern sichere Treffen und längere Nutzung.",
+    "Revends tes livres ou loue un appareil photo à la journée. Notre but est de faciliter les rencontres sûres et le réemploi.",
+    "Vende tus libros o alquila una cámara por un día. Facilitamos encuentros seguros y una segunda vida para tus cosas.",
+    "Продайте учебники или арендуйте камеру на день. Мы помогаем студентам безопасно встречаться и дольше пользоваться вещами.",
+    "教科書の販売やカメラの短期レンタルで、学生同士が安心して出会い、ものを長く使えることを目指します。",
+    "转卖教材，或租一天相机。我们希望学生能安全见面，让物品继续发挥价值。"
+  ],
+  "Simülasyon · Gerçek kart bilgisi veya para transferi gerekmez. Onaylanan tutar teslim sonrası alıcı onayına kadar havuzda tutulur.": [
+    "Simulation only. No real card or transfer. Funds are held until the buyer confirms delivery.",
+    "Simulation ohne echte Zahlung. Das Guthaben bleibt bis zur Empfangsbestätigung gesperrt.",
+    "Simulation sans paiement réel. Le montant reste bloqué jusqu’à confirmation de l’acheteur.",
+    "Simulación sin dinero real. El saldo se retiene hasta que el comprador confirme la entrega.",
+    "Симуляция без реальных платежей. Средства удерживаются до подтверждения покупателя.",
+    "模擬決済のためカード情報や送金は不要です。購入者が確認するまで仮想代金を保留します。",
+    "模拟支付，无需真实卡号或转账。买家确认收货前款项暂存。"
+  ],
+  "3–24 karakter. İngilizce harf, sayı ve alt çizgi kullan. Ad ve soyad öğrenci doğrulamasında alınır. Profilinde adın ve soyadının baş harfi görünür.": [
+    "3–24 letters (A–Z), digits or underscores. Your verified first name and last initial are visible.",
+    "3–24 Buchstaben (A–Z), Ziffern oder Unterstriche. Vorname und Nachnamensinitiale sind sichtbar.",
+    "3 à 24 lettres (A–Z), chiffres ou tirets bas. Ton prénom et l’initiale de ton nom sont visibles.",
+    "3–24 letras (A–Z), números o guiones bajos. Se ven tu nombre y la inicial del apellido.",
+    "3–24 латинские буквы, цифры или _. Видны имя и первая буква фамилии.",
+    "英数字と下線で3～24文字。認証した名前と姓の頭文字が表示されます。",
+    "3–24 位英文字母、数字或下划线。展示认证名字及姓氏首字母。"
+  ],
+  "Bir ders projesi için bir araya geldik. Başlangıç noktamız, her dönem yeniden karşılaştığımız küçük bir sorundu.": [
+    "A recurring problem brought the three of us together for a class project.",
+    "Ein Problem, das jedes Semester auftauchte, brachte uns für ein Studienprojekt zusammen.",
+    "Un souci qui revenait chaque semestre nous a réunis pour un projet de cours.",
+    "Un problema que se repetía cada semestre nos unió en un proyecto de clase.",
+    "Мы объединились для учебного проекта из-за знакомой каждому семестру проблемы.",
+    "毎学期繰り返す小さな悩みが、授業のプロジェクトで私たちを結びつけました。",
+    "我们因一个每学期都会遇到的问题而走到一起，开始了这项课程项目。"
+  ],
+  "Sınav haftasında bilimsel hesap makinesi arayan bir arkadaşımızı düşün. Aynı binada, geçen yıl o dersi bitirmiş bir öğrencinin çekmecesinde tam da aradığı model duruyor. İkisinin birbirinden haberi yok.": [
+    "One student needs a scientific calculator. Another has the right one sitting unused in a drawer in the same building. They’ve never met.",
+    "Jemand braucht einen wissenschaftlichen Taschenrechner. Im selben Gebäude liegt genau dieses Modell ungenutzt in einer Schublade. Die beiden kennen sich nicht.",
+    "Une étudiante cherche une calculatrice scientifique. Dans le même bâtiment, un autre étudiant a le bon modèle dans son tiroir. Ils ne se connaissent pas.",
+    "Alguien necesita una calculadora científica. En el mismo edificio otro estudiante tiene el modelo exacto en un cajón. No se conocen.",
+    "Одному студенту нужен научный калькулятор. У другого в том же здании нужная модель лежит без дела. Они не знакомы.",
+    "試験前に関数電卓を探している学生がいます。同じ建物の別の学生の引き出しには、使っていない同じ型の電卓があります。二人はまだ知り合いません。",
+    "一名学生急需科学计算器，同楼另一名学生的抽屉里正好有一台闲置的同款计算器，但两人并不认识。"
+  ],
+  "Vitrin Kampüs’ü bu iki öğrenciyi buluşturmak için tasarladık. Bir dönemlik kitabı satın alabilir, bir günlük çekim için kamerayı kiralayabilir veya kullanmadığın bisikleti kendi kampüsünde satışa çıkarabilirsin.": [
+    "Vitrin Kampüs helps them meet. Buy a book for a semester, rent a camera for a day or sell your unused bike on campus.",
+    "Vitrin Kampüs bringt sie zusammen. Hier kannst du Bücher kaufen, Kameras mieten oder dein Fahrrad verkaufen.",
+    "Vitrin Kampüs les met en contact. Achète un manuel, loue un appareil photo ou vends ton vélo sur le campus.",
+    "Vitrin Kampüs los conecta. Compra un libro, alquila una cámara o vende tu bicicleta en el campus.",
+    "Vitrin Kampüs помогает им встретиться. Здесь можно купить учебник, взять камеру на день или продать велосипед.",
+    "Vitrin Kampüsはそんな二人をつなぎます。教科書を買い、カメラを1日借り、乗らない自転車を学内で売れます。",
+    "Vitrin Kampüs 让两人相遇。你可以购买课本、短租相机，或在校内出售闲置的自行车。"
+  ],
+  "Satın alma ile kiralama ücretini aynı ilanda karşılaştırabilmeni, ürünün durumunu önceden sorabilmeni ve ders çıkışında ortak bir noktada buluşabilmeni istedik. Bizim için iyi bir sonuç, bir öğrencinin hesap makinesine zamanında ulaşması ve o makinenin çekmecede beklememesi.": [
+    "Compare both prices, ask about condition and meet after class. The calculator gets used right when it’s needed.",
+    "Vergleiche Preise, frage nach dem Zustand und triff dich nach der Vorlesung. So kommt der Rechner rechtzeitig zum Einsatz.",
+    "Compare les prix, vérifie l’état et retrouve le vendeur après les cours. La calculatrice servira à temps.",
+    "Compara precios, pregunta por el estado y queda después de clase. Así la calculadora llega a tiempo.",
+    "Сравните цены покупки и аренды, уточните состояние и встретьтесь после занятий. Калькулятор найдётся вовремя.",
+    "購入とレンタルを比較し、状態を聞いて授業後に受け取れます。必要なときに電卓を使えます。",
+    "对比买卖和租借价格，询问成色，下课后见面，让计算器及时派上用场。"
+  ],
+  "Ders projesi için hazırlanan taslak. İşletmeci, veri sorumlusu ve resmî başvuru adresi henüz tanımlanmadı. Gerçek kişisel bilgi veya belge girmeyin.": [
+    "Class project draft. The operator, data controller and official contact are not yet specified. Do not enter real personal data or documents.",
+    "Entwurf für ein Studienprojekt. Betreiber, Verantwortlicher und Kontakt stehen noch nicht fest. Keine echten Daten oder Dokumente eingeben.",
+    "Projet étudiant provisoire. Exploitant, responsable des données et contact officiel à définir. Ne fournis aucune donnée ou pièce réelle.",
+    "Borrador de proyecto académico. Faltan el operador, el responsable y el contacto oficial. No introduzcas datos ni documentos reales.",
+    "Учебный проект. Оператор и адрес для обращений ещё не определены. Не вводите реальные данные или документы.",
+    "授業用の草案です。運営者・データ管理者・正式な窓口は未定です。実際の個人情報や書類は入力しないでください。",
+    "课程项目草案。运营方、数据控制者及正式联系方式尚未确定。请勿输入真实个人信息或证件。"
+  ],
+  "Bölüm belirtilmedi": [
+    "Department not specified",
+    "Fachbereich nicht angegeben",
+    "Département non renseigné",
+    "Departamento sin indicar",
+    "Факультет не указан",
+    "学科未登録",
+    "未填写院系"
+  ],
+  "Ekip üyesi 2": [
+    "Team member 2",
+    "Teammitglied 2",
+    "Membre 2",
+    "Miembro 2",
+    "Участник 2",
+    "メンバー2",
+    "成员 2"
+  ],
+  "Ekip üyesi 3": [
+    "Team member 3",
+    "Teammitglied 3",
+    "Membre 3",
+    "Miembro 3",
+    "Участник 3",
+    "メンバー3",
+    "成员 3"
+  ],
+  "Ön-Yüz Yazılım Geliştirme": [
+    "Frontend development",
+    "Frontend-Entwicklung",
+    "Développement front-end",
+    "Desarrollo frontend",
+    "Фронтенд-разработка",
+    "フロントエンド開発",
+    "前端开发"
+  ],
+  "Arka Uç Geliştirme": [
+    "Backend development",
+    "Backend-Entwicklung",
+    "Développement back-end",
+    "Desarrollo backend",
+    "Бэкенд-разработка",
+    "バックエンド開発",
+    "后端开发"
+  ],
+  "Ürün Tasarımı": [
+    "Product design",
+    "Produktdesign",
+    "Design produit",
+    "Diseño de producto",
+    "Дизайн продукта",
+    "プロダクトデザイン",
+    "产品设计"
+  ],
+  "Demo Öğrenci": [
+    "Demo student",
+    "Demokonto",
+    "Étudiant démo",
+    "Estudiante demo",
+    "Демостудент",
+    "デモ学生",
+    "演示学生"
+  ],
+  "Öğrenci": [
+    "Student",
+    "Student",
+    "Étudiant",
+    "Estudiante",
+    "Студент",
+    "学生",
+    "学生"
+  ],
+  "Bu kayıt zaten mevcut.": [
+    "This entry already exists.",
+    "Eintrag bereits vorhanden.",
+    "Cette entrée existe déjà.",
+    "El registro ya existe.",
+    "Такая запись уже есть.",
+    "すでに登録されています。",
+    "记录已存在。"
+  ],
+  "Ürün bu tarihlerde dolu.": [
+    "Already booked for these dates.",
+    "Zeitraum bereits belegt.",
+    "Dates déjà réservées.",
+    "Fechas ya reservadas.",
+    "Эти даты заняты.",
+    "予約済みの日程です。",
+    "这些日期已被预订。"
+  ],
+  "İlan veya tarihler artık uygun değil.": [
+    "Listing or dates no longer available.",
+    "Anzeige oder Zeitraum nicht mehr verfügbar.",
+    "Annonce ou dates indisponibles.",
+    "Anuncio o fechas no disponibles.",
+    "Товар или даты недоступны.",
+    "商品または日程が利用できません。",
+    "商品或日期已不可用。"
+  ],
+  "Giriş bilgilerinizi ve e-posta onayınızı kontrol edin.": [
+    "Check your login and email confirmation.",
+    "Anmeldung und E-Mail-Bestätigung prüfen.",
+    "Vérifie tes identifiants et ton e-mail.",
+    "Revisa el acceso y la confirmación de correo.",
+    "Проверьте данные входа и подтверждение почты.",
+    "ログイン情報とメール認証を確認してください。",
+    "请检查登录信息和邮件验证。"
+  ],
+  "Görsel analizi tamamlanamadı. Model ve kota ayarlarını kontrol edin.": [
+    "Analysis failed. Check the model and quota.",
+    "Analyse fehlgeschlagen. Modell und Kontingent prüfen.",
+    "Échec de l’analyse. Vérifiez le modèle et le quota.",
+    "Falló el análisis. Revisa modelo y cuota.",
+    "Ошибка анализа. Проверьте модель и лимит.",
+    "分析エラー。モデルと上限を確認してください。",
+    "分析失败，请检查模型及额度。"
+  ],
+  "Fotoğraf ve video": [
+    "Photos & video",
+    "Fotos und Video",
+    "Photos et vidéo",
+    "Fotos y vídeo",
+    "Фото и видео",
+    "写真と動画",
+    "照片与视频"
+  ],
+  "Ürün bilgileri": [
+    "Item details",
+    "Produktdetails",
+    "Détails de l’article",
+    "Datos del artículo",
+    "О товаре",
+    "商品情報",
+    "商品信息"
+  ],
+  "Fiyatlandırma": [
+    "Pricing",
+    "Preise",
+    "Tarifs",
+    "Precios",
+    "Цены",
+    "価格設定",
+    "定价"
+  ],
+  "Alanları kontrol edin. Geçersiz bilgi veya dosya.": [
+    "Check the fields and uploaded files.",
+    "Prüfe die Felder und Dateien.",
+    "Vérifie les champs et les fichiers.",
+    "Revisa los campos y los archivos.",
+    "Проверьте поля и файлы.",
+    "入力内容とファイルを確認してください。",
+    "请检查填写内容和文件。"
+  ],
+  "Kapak": [
+    "Cover",
+    "Titelbild",
+    "Couverture",
+    "Portada",
+    "Обложка",
+    "メイン",
+    "封面"
+  ],
+  "Kapak yap": [
+    "Set as cover",
+    "Als Titelbild",
+    "Mettre en couverture",
+    "Usar de portada",
+    "На обложку",
+    "メインにする",
+    "设为封面"
+  ],
+  "Dosyalarını buraya sürükle": [
+    "Drop files here",
+    "Dateien hier ablegen",
+    "Dépose tes fichiers ici",
+    "Arrastra tus archivos aquí",
+    "Перетащите файлы сюда",
+    "ここにファイルをドロップ",
+    "将文件拖到这里"
+  ],
+  "Fotoğraf eklemek için öğrenci hesabınla giriş yap.": [
+    "Sign in with your student account to add photos.",
+    "Melde dich mit deinem Studierendenkonto an, um Fotos hinzuzufügen.",
+    "Connecte-toi avec ton compte étudiant pour ajouter des photos.",
+    "Inicia sesión con tu cuenta de estudiante para añadir fotos.",
+    "Войдите в студенческий аккаунт, чтобы добавить фото.",
+    "写真を追加するには学生アカウントでログインしてください。",
+    "请登录学生账号以添加照片。"
+  ],
+  "Yapay zekâ ile doldur": [
+    "Autofill with AI",
+    "Mit KI ausfüllen",
+    "Remplir avec l’IA",
+    "Completar con IA",
+    "Заполнить с помощью ИИ",
+    "AIで自動入力",
+    "AI 自动填写"
+  ],
+  "Otomatik analiz": [
+    "Automatic analysis",
+    "Automatische Analyse",
+    "Analyse automatique",
+    "Análisis automático",
+    "Автоанализ",
+    "自動分析",
+    "自动分析"
+  ],
+  "Otomatik analiz kapalı": [
+    "Auto-analysis off",
+    "Automatische Analyse aus",
+    "Analyse automatique désactivée",
+    "Análisis automático desactivado",
+    "Автоанализ выключен",
+    "自動分析オフ",
+    "自动分析已关闭"
+  ],
+  "Analiz ediliyor…": [
+    "Analyzing…",
+    "Analyse läuft…",
+    "Analyse en cours…",
+    "Analizando…",
+    "Идёт анализ…",
+    "分析中…",
+    "正在分析…"
+  ],
+  "Ürünü analiz et": [
+    "Analyze item",
+    "Artikel analysieren",
+    "Analyser l’article",
+    "Analizar artículo",
+    "Анализировать товар",
+    "商品を分析",
+    "分析商品"
+  ],
+  "Ürün analizi": [
+    "Item analysis",
+    "Produktanalyse",
+    "Analyse de l’article",
+    "Análisis del artículo",
+    "Анализ товара",
+    "商品分析",
+    "商品分析"
+  ],
+  "Önerileri geri al": [
+    "Undo suggestions",
+    "Vorschläge zurücknehmen",
+    "Annuler les suggestions",
+    "Deshacer sugerencias",
+    "Отменить подсказки",
+    "提案を取り消す",
+    "撤销建议"
+  ],
+  "Örn. Casio fx-82MS bilimsel hesap makinesi": [
+    "e.g. Casio fx-82MS scientific calculator",
+    "z. B. Casio fx-82MS Taschenrechner",
+    "Ex. Calculatrice scientifique Casio fx-82MS",
+    "Ej. Calculadora científica Casio fx-82MS",
+    "Например, калькулятор Casio fx-82MS",
+    "例：カシオ fx-82MS 関数電卓",
+    "例如卡西欧 fx-82MS 科学计算器"
+  ],
+  "Seç": [
+    "Choose",
+    "Auswählen",
+    "Choisir",
+    "Seleccionar",
+    "Выберите",
+    "選択",
+    "请选择"
+  ],
+  "İsteğe bağlı": [
+    "Optional",
+    "Optional",
+    "Facultatif",
+    "Opcional",
+    "Необязательно",
+    "任意",
+    "选填"
+  ],
+  "Kullanım süresi, varsa kusurlar ve kutuya dahil aksesuarlar…": [
+    "How long you’ve used it, any flaws and included accessories…",
+    "Nutzungsdauer, Mängel und mitgeliefertes Zubehör…",
+    "Durée d’utilisation, défauts éventuels et accessoires inclus…",
+    "Tiempo de uso, posibles defectos y accesorios incluidos…",
+    "Срок использования, дефекты и аксессуары в комплекте…",
+    "使用期間、傷や不具合、付属品など…",
+    "使用时长、瑕疵和随附配件等…"
+  ],
+  "Fiyatları ve ürün bilgilerini yayınlamadan önce kontrol et.": [
+    "Check prices and details before publishing.",
+    "Prüfe Preise und Angaben vor der Veröffentlichung.",
+    "Vérifie les prix et les détails avant de publier.",
+    "Revisa los precios y los datos antes de publicar.",
+    "Проверьте цены и описание перед публикацией.",
+    "公開前に価格と商品情報をご確認ください。",
+    "发布前请检查价格和商品信息。"
+  ],
+  "İlan önizlemesi": [
+    "Listing preview",
+    "Anzeigenvorschau",
+    "Aperçu de l’annonce",
+    "Vista previa",
+    "Предпросмотр",
+    "出品プレビュー",
+    "发布预览"
+  ],
+  "Telefonun tam modelini cihaz ayarlarından, kılıfsız gövde rengini gün ışığında kontrol et. Fotoğraftan sürüm ve fiyat tahmini yapılmadı.": [
+    "Check the exact model in the phone settings and the color in daylight with the case off. The model variant and price were left blank.",
+    "Prüfe das genaue Modell in den Einstellungen und die Farbe ohne Hülle bei Tageslicht. Modellvariante und Preis bleiben offen.",
+    "Vérifie le modèle exact dans les réglages et la couleur sans coque à la lumière du jour. La version et le prix restent à renseigner.",
+    "Comprueba el modelo exacto en los ajustes y el color sin funda con luz natural. La versión y el precio quedan en blanco.",
+    "Проверьте модель в настройках, а цвет корпуса без чехла при дневном свете. Версия и цена не определялись по фото.",
+    "設定で機種名を確認し、ケースを外して自然光で本体の色を確認してください。機種と価格は写真から推定していません。",
+    "请在手机设置中核对具体型号，取下保护壳后在日光下查看机身颜色。未根据照片推测版本和价格。"
+  ],
+  "Ürün net seçilemedi. Tek ürünü ve varsa model etiketini gösteren aydınlık bir kapak fotoğrafı dene.": [
+    "The item is unclear. Try a well-lit photo of one item with its model label in view, if available.",
+    "Der Artikel ist nicht eindeutig erkennbar. Nutze ein helles Foto eines einzelnen Artikels, möglichst mit Modellangabe.",
+    "L’article est difficile à identifier. Essaie une photo bien éclairée d’un seul objet avec son étiquette si possible.",
+    "No se distingue bien el artículo. Prueba una foto bien iluminada de un solo artículo con la etiqueta del modelo si la tiene.",
+    "Товар плохо виден. Попробуйте светлое фото одного предмета с маркировкой модели, если она есть.",
+    "商品を判別できません。明るい場所で商品を1点だけ撮影し、可能なら型番も写してください。",
+    "无法辨认商品。请尝试使用光线充足的单件商品照片，尽量拍清型号标签。"
+  ],
+  "Kendin gir": [
+    "Enter manually",
+    "Selbst eintragen",
+    "Saisir",
+    "Introducir",
+    "Указать",
+    "手動入力",
+    "手动输入"
+  ],
+  "Emin olunmayan alanlar boş bırakıldı. Yayınlamadan önce bilgileri kontrol et.": [
+    "Uncertain details were left blank. Check before publishing.",
+    "Unsichere Angaben bleiben leer. Prüfe alles vor der Veröffentlichung.",
+    "Les informations incertaines restent vides. Vérifie avant de publier.",
+    "Los datos dudosos se dejaron en blanco. Revisa antes de publicar.",
+    "Неоднозначные поля оставлены пустыми. Проверьте данные перед публикацией.",
+    "不確かな項目は空欄です。公開前に内容をご確認ください。",
+    "不确定的字段已留空。发布前请核对信息。"
+  ],
+  "Tüm ilan fotoğrafları iki kontrol için Groq’a gönderilir. Videolar gönderilmez.": [
+    "All listing photos go to Groq for two checks. Videos are excluded.",
+    "Alle Anzeigenfotos werden für zwei Prüfungen an Groq gesendet. Videos bleiben ausgeschlossen.",
+    "Toutes les photos sont envoyées à Groq pour deux vérifications. Les vidéos sont exclues.",
+    "Todas las fotos se envían a Groq para dos comprobaciones. Se excluyen los vídeos.",
+    "Все фото объявления отправляются в Groq для двух проверок. Видео не отправляются.",
+    "全ての出品写真を2回の確認のためGroqに送信します。動画は送信しません。",
+    "所有商品照片都会发送至 Groq 进行两次检查，不发送视频。"
+  ],
+  "Fotoğraf ekleyince veya kaldırınca analiz yenilenir.": [
+    "Adding or removing photos triggers a new analysis.",
+    "Bei neuen oder entfernten Fotos startet die Analyse erneut.",
+    "L’ajout ou le retrait de photos relance l’analyse.",
+    "El análisis se repite al añadir o quitar fotos.",
+    "При добавлении и удалении фото анализ повторяется.",
+    "写真を追加・削除すると再分析します。",
+    "增删照片后会重新分析。"
+  ],
+  "Fotoğraf sayısı": [
+    "Photos",
+    "Fotos",
+    "Photos",
+    "Fotos",
+    "Фото",
+    "写真数",
+    "照片数"
+  ],
+  "En popüler kategoriler": [
+    "Most popular categories",
+    "Beliebteste Kategorien",
+    "Catégories les plus populaires",
+    "Categorías más populares",
+    "Популярные категории",
+    "人気カテゴリー",
+    "热门分类"
+  ]
+}

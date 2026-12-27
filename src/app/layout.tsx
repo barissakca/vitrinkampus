@@ -1,0 +1,33 @@
+import "@fontsource-variable/manrope";
+import "./style.css";
+import "./warm.css";
+import "./appearance.css";
+import "./storefront.css";
+import "./cobalt.css";
+import "./discovery.css";
+import { cookies } from "next/headers";
+import { PreferenceProvider } from "@/i18n/Preferences";
+import { languageTag, validLocale } from "@/i18n/locales";
+export const metadata = {
+  title: "Vitrin Kampüs | Öğrenciden öğrenciye",
+  description: "Üniversitelilere özel ikinci el satış ve kiralama pazarı.",
+};
+export default async function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const jar = await cookies();
+  const theme = jar.get("vk-theme")?.value === "dark" ? "dark" : "light",
+    lang = validLocale(jar.get("vk-language")?.value);
+  return (
+    <html lang={languageTag(lang)} data-theme={theme}>
+      <body>
+        <PreferenceProvider initialLang={lang} initialTheme={theme}>
+          {children}
+        </PreferenceProvider>
+      </body>
+    </html>
+  );
+}
+

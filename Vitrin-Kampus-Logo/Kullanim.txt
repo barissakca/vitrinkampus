@@ -1,0 +1,19 @@
+VİTRİN KAMPÜS  /  05
+Kep detaylı V
+
+Her formatta 25 tasarım bulunur.
+• simge — Tek başına V, 2048 × 2048 piksel
+• yatay — Web sitesi, sunum ve belge başlığı, 3200 piksel genişlik
+• dikey — Afiş, kapak ve kartlar, 2048 piksel genişlik
+• profil — Sosyal medya ve uygulama simgeleri, 1024 × 1024 piksel
+
+Açık yüzeylerde acik veya cift-renk, koyu yüzeylerde koyu veya ters sürümlerini kullan. Siyah, beyaz ve turuncu seçenekler tek renklidir.
+
+SVG vektöreldir. Manrope ExtraBold yazısı vektör çizgilerine dönüştürülmüştür. Yazı tipi kurulumu gerekmez.
+PNG ve SVG dosyalarında profil simgeleri dışında arka plan şeffaftır. JPG dosyalarında her tasarıma uygun sabit zemin bulunur.
+
+Ana turuncu #FF571F
+Koyu tema turuncusu #FF804A
+Lacivert #17212B
+Kırık beyaz #FAF9F5
+Koyu zemin #15181D

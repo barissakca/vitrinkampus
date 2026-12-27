@@ -1,0 +1,262 @@
+.mailbox {
+  display: grid;
+  grid-template-columns: minmax(270px, 30%) minmax(0, 1fr);
+  height: clamp(510px, calc(100dvh - 142px), 900px);
+  margin: 24px auto 48px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  --tint: color-mix(in srgb, var(--accent) 11%, var(--paper));
+}
+.mailList {
+  overflow: auto;
+  border-right: 1px solid var(--line);
+}
+.mailList h1,
+.chatHead,
+.chatProduct,
+.mailList a,
+.draft,
+.privateNote {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.mailList h1,
+.chatHead {
+  height: 72px;
+  padding: 0 22px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 800;
+  font-size: 17px;
+}
+.mailList h1 {
+  font-size: 21px;
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  z-index: 1;
+}
+.mailList h1 span {
+  font-size: 13px;
+  border-radius: 20px;
+  background: var(--tint);
+  padding: 2px 9px;
+}
+.mailList a {
+  padding: 18px;
+  border-bottom: 1px solid var(--line);
+  border-left: 3px solid transparent;
+}
+.mailList a:hover,
+.chatProduct:hover {
+  background: var(--surface);
+}
+.mailList a[aria-current] {
+  border-left-color: var(--accent);
+  background: var(--tint);
+}
+.mailList a div,
+.chatProduct div,
+.chatHead b {
+  flex: 1;
+  min-width: 0;
+}
+.mailList :is(b, small, strong),
+.chatProduct b,
+.chatHead b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mailList strong {
+  font-size: 13px;
+  margin: 3px 0;
+  font-weight: 600;
+}
+.mailList time {
+  align-self: flex-start;
+  font-size: 11px;
+}
+.mailList :is(time, small, p),
+.mailIdle p,
+.privateNote,
+.chatLog small {
+  color: var(--gray);
+}
+.mailList p,
+.mailIdle,
+.privateNote {
+  padding: 24px;
+  text-align: center;
+}
+.mailIdle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--surface);
+}
+.mailIdle svg,
+.chatProduct small {
+  color: var(--accent);
+}
+.mailIdle h2 {
+  font-size: 21px;
+  font-weight: 800;
+}
+.conversation {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  min-height: 0;
+  min-width: 0;
+}
+.chatHead a {
+  display: none;
+}
+.chatProduct {
+  padding: 10px 22px;
+  border-bottom: 1px solid var(--line);
+}
+.chatProduct img {
+  width: 45px;
+  height: 45px;
+  border-radius: 9px;
+  object-fit: cover;
+}
+.chatLog {
+  overflow: auto;
+  background: var(--surface);
+  padding: 22px;
+  overscroll-behavior: contain;
+}
+.privateNote {
+  justify-content: center;
+  font-size: 13px;
+}
+.chatLog .bubble {
+  overflow-wrap: anywhere;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-bottom-left-radius: 3px;
+  max-width: min(82%, 560px);
+}
+.chatLog .bubble.own {
+  background: var(--tint);
+  border-color: transparent;
+  border-radius: 14px 14px 3px 14px;
+}
+.chatLog small {
+  text-align: right;
+  font-size: 11px;
+}
+.compose {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 16px;
+  border-top: 1px solid var(--line);
+}
+.compose :is(input, select) {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  height: 46px;
+  min-width: 0;
+  padding: 0 12px;
+  border-radius: 12px;
+}
+.compose select {
+  max-width: 170px;
+}
+.compose input[type="number"] {
+  width: 135px;
+}
+.draft {
+  flex: 1;
+  min-width: min(100%, 240px);
+}
+.draft input {
+  flex: 1;
+}
+.draft .btn {
+  height: 46px;
+  white-space: nowrap;
+}
+@media (max-width: 780px) {
+  .mailbox {
+    display: block;
+    height: calc(100dvh - 145px);
+    min-height: 390px;
+    margin: 12px auto 22px;
+    border-radius: 14px;
+  }
+  .mailList,
+  .conversation {
+    height: 100%;
+  }
+  .mailList {
+    border: 0;
+  }
+  .chatSelected .mailList,
+  .mailIdle,
+  .draft span {
+    display: none;
+  }
+  .chatHead a {
+    display: block;
+  }
+  .chatHead {
+    height: 56px;
+    font-size: 15px;
+  }
+  .chatHead,
+  .chatProduct,
+  .compose,
+  .chatLog {
+    padding: 10px;
+  }
+  .compose,
+  .draft {
+    gap: 7px;
+  }
+  .compose select,
+  .compose input[type="number"] {
+    height: 36px;
+    font-size: 13px;
+    flex: 1;
+    max-width: 100%;
+  }
+  .draft {
+    flex-basis: 100%;
+  }
+  .draft .btn {
+    width: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+  .draft input {
+    font-size: 16px;
+  }
+}
+.receipt {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  vertical-align: middle;
+  margin-left: 8px;
+}
+.receipt.seen {
+  color: #006b70;
+  font-weight: 800;
+}
+[data-theme="dark"] .receipt.seen {
+  color: #6be2ce;
+}
+.mailList a:has(.threadCount) small {
+  color: var(--ink);
+  font-weight: 800;
+}

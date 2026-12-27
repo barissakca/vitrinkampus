@@ -1,0 +1,380 @@
+{
+  "en": [
+    [
+      "What is Vitrin Kampüs?",
+      "A student project for buying, selling and renting secondhand items on campus."
+    ],
+    [
+      "Is secondhand shopping safe?",
+      "Verification and reviews help. Meet in a busy place, test the item and never share passwords or card details."
+    ],
+    [
+      "How do I verify my account?",
+      "Confirm your .edu.tr email, then submit proof of enrollment in My account. Use fictional data only in the demo."
+    ],
+    [
+      "How do I sell an item?",
+      "Post photos, list defects and set a price. Choose sale only or both."
+    ],
+    [
+      "Can I create a listing from a photo?",
+      "When Groq is enabled, opt in to autofill. Check the brand, model, color, description and prices before publishing."
+    ],
+    [
+      "How is rent calculated?",
+      "Both dates count. Select the same date twice for one day. Crossed-out days are booked."
+    ],
+    [
+      "How does handover work?",
+      "Select a meeting point and agree on a time. The seller records handover. Rentals need photos at pickup and return. The buyer confirms last."
+    ],
+    [
+      "How do I pay?",
+      "Both card and transfer are simulated. Never send real money. The buyer’s confirmation releases the demo balance."
+    ],
+    [
+      "What if the item differs from the listing?",
+      "Before final approval, open a dispute in My orders. Funds are paused until an independent admin cancels or resumes the transaction."
+    ],
+    [
+      "How are sellers protected?",
+      "Describe defects and record handover. Use comparable photos for rentals and open a dispute before final confirmation if necessary."
+    ],
+    [
+      "Does my cart reserve items?",
+      "No. Each item has its own pickup and dates. Availability is checked at payment."
+    ],
+    [
+      "How can I review a seller?",
+      "Open the seller’s name and leave or edit a star rating and comment. Ask product questions on the listing."
+    ],
+    [
+      "How do I stop analytics?",
+      "Choose Cookie settings in the footer and reject cookies. Core features still work."
+    ]
+  ],
+  "de": [
+    [
+      "Was ist Vitrin Kampüs?",
+      "Ein Studienprojekt für Kauf, Verkauf und Tagesmiete gebrauchter Artikel auf dem Campus."
+    ],
+    [
+      "Ist Secondhand sicher?",
+      "Verifizierung und Bewertungen helfen. Triff dich an einem belebten Ort, prüfe den Artikel und teile keine Passwörter oder Kartendaten."
+    ],
+    [
+      "Wie bestätige ich mein Konto?",
+      "Bestätige deine .edu.tr-Adresse und reiche unter Mein Konto einen Studiennachweis ein. In der Demo nur Beispieldaten verwenden."
+    ],
+    [
+      "Wie verkaufe ich etwas?",
+      "Fotos, Mängel und Preis angeben. Nur Verkauf oder Beides wählen und die Anzeige veröffentlichen."
+    ],
+    [
+      "Kann ich aus einem Foto eine Anzeige erstellen?",
+      "Bei aktivem Groq kannst du das automatische Ausfüllen einschalten. Marke, Modell, Farbe, Text und Preise vorab prüfen."
+    ],
+    [
+      "Wie wird die Miete berechnet?",
+      "Start- und Endtag zählen mit. Für einen Tag zweimal dasselbe Datum wählen. Durchgestrichene Tage sind belegt."
+    ],
+    [
+      "Wie läuft die Übergabe ab?",
+      "Treffpunkt und Uhrzeit vereinbaren. Die verkaufende Person erfasst die Übergabe. Bei Miete sind Fotos bei Übergabe und Rückgabe nötig. Zuletzt bestätigt die kaufende Person."
+    ],
+    [
+      "Wie bezahle ich?",
+      "Karte und Überweisung sind simuliert. Kein Geld senden. Die Bestätigung gibt das Demoguthaben frei."
+    ],
+    [
+      "Was tun bei Abweichungen von der Anzeige?",
+      "Vor der Bestätigung unter Bestellungen Einspruch einlegen. Bis zur Entscheidung über Abbruch oder Fortsetzung bleibt das Guthaben gesperrt."
+    ],
+    [
+      "Wie bin ich beim Verkauf geschützt?",
+      "Mängel und Übergabe dokumentieren. Bei Vermietung vergleichbare Fotos machen und Probleme vor der Bestätigung melden."
+    ],
+    [
+      "Reserviert der Warenkorb Artikel?",
+      "Nein. Für jeden Artikel gelten eigene Termine. Verfügbarkeit wird bei Zahlung geprüft."
+    ],
+    [
+      "Wie bewerte ich jemanden?",
+      "Verkäuferprofil öffnen und Sterne und Kommentar hinterlassen oder bearbeiten. Produktfragen gehören zur Anzeige."
+    ],
+    [
+      "Wie deaktiviere ich die Statistik?",
+      "Unter Cookie-Einstellungen im Seitenfuß Cookies ablehnen. Die Grundfunktionen bleiben verfügbar."
+    ]
+  ],
+  "fr": [
+    [
+      "Qu’est-ce que Vitrin Kampüs ?",
+      "Un projet étudiant pour acheter, vendre et louer des objets d’occasion sur le campus."
+    ],
+    [
+      "L’occasion est-elle sûre ?",
+      "Consulte les avis, retrouve le vendeur dans un lieu fréquenté et teste l’article. Ne partage ni mot de passe ni coordonnées bancaires."
+    ],
+    [
+      "Comment vérifier mon compte ?",
+      "Confirme ton adresse .edu.tr et dépose un justificatif étudiant dans Mon compte. Utilise uniquement des données fictives en démo."
+    ],
+    [
+      "Comment vendre ?",
+      "Ajoute les photos, les défauts et le prix. Choisis la vente seule ou les deux options et publie."
+    ],
+    [
+      "Puis-je partir d’une photo ?",
+      "Si Groq est configuré, active le remplissage automatique. Vérifie marque, modèle, couleur, description et prix."
+    ],
+    [
+      "Comment calculer le loyer ?",
+      "Les deux dates sont incluses. Pour un jour, sélectionne deux fois la même date. Les jours barrés sont réservés."
+    ],
+    [
+      "Comment se passe la remise ?",
+      "Choisissez un point de rencontre et une heure. Le vendeur enregistre la remise. Pour les locations, photographiez la remise et le retour. L’acheteur confirme en dernier."
+    ],
+    [
+      "Comment payer ?",
+      "Carte et virement sont simulés. N’envoie pas d’argent réel. La confirmation de l’acheteur libère le solde de démo."
+    ],
+    [
+      "Si l’article ne correspond pas ?",
+      "Avant de confirmer, ouvre un litige dans Mes commandes. Le paiement reste bloqué jusqu’à la décision d’un administrateur indépendant."
+    ],
+    [
+      "Comment protéger ma vente ?",
+      "Signale les défauts et enregistre la remise. Prends des photos comparables en location et ouvre un litige avant confirmation si nécessaire."
+    ],
+    [
+      "Le panier réserve-t-il un article ?",
+      "Non. Chaque article a son rendez-vous et ses dates. La disponibilité est vérifiée au paiement."
+    ],
+    [
+      "Comment noter un vendeur ?",
+      "Sur son profil, publie ou modifie ta note et ton commentaire. Pose les questions concernant l’article sur son annonce."
+    ],
+    [
+      "Comment désactiver les statistiques ?",
+      "Refuse les cookies dans les paramètres en bas de page. Les fonctions essentielles restent disponibles."
+    ]
+  ],
+  "es": [
+    [
+      "¿Qué es Vitrin Kampüs?",
+      "Un proyecto estudiantil para comprar, vender y alquilar artículos usados en el campus."
+    ],
+    [
+      "¿Es seguro comprar de segunda mano?",
+      "Consulta las valoraciones, queda en un sitio concurrido y prueba el producto. No compartas contraseñas ni datos bancarios."
+    ],
+    [
+      "¿Cómo verifico mi cuenta?",
+      "Confirma tu correo .edu.tr y adjunta el justificante de estudiante en Mi cuenta. Usa solo datos ficticios en la demo."
+    ],
+    [
+      "¿Cómo vendo?",
+      "Indica fotos, defectos y precio. Elige Solo venta o Ambos y publica."
+    ],
+    [
+      "¿Puedo crear un anuncio desde una foto?",
+      "Si Groq está disponible, activa el autorrelleno. Revisa marca, modelo, color, descripción y precios."
+    ],
+    [
+      "¿Cómo se calcula el alquiler?",
+      "Se incluyen ambos días. Selecciona dos veces la misma fecha para un solo día. Las fechas tachadas están ocupadas."
+    ],
+    [
+      "¿Cómo se hace la entrega?",
+      "Acordad hora y lugar. El vendedor registra la entrega. El alquiler requiere fotos de entrega y devolución. El comprador confirma al final."
+    ],
+    [
+      "¿Cómo pago?",
+      "Tarjeta y transferencia son simulaciones. No envíes dinero real. La confirmación del comprador libera el saldo demo."
+    ],
+    [
+      "¿Y si el artículo no coincide con el anuncio?",
+      "Antes de confirmar abre una reclamación en Mis pedidos. El saldo queda retenido hasta que un administrador independiente decida cancelar o continuar."
+    ],
+    [
+      "¿Qué protección tengo al vender?",
+      "Detalla los defectos y registra la entrega. Si alquilas, toma fotos comparables. Reclama antes de confirmar."
+    ],
+    [
+      "¿El carrito reserva el producto?",
+      "No. Cada artículo tiene sus fechas y lugar. Se comprueba la disponibilidad al pagar."
+    ],
+    [
+      "¿Cómo valoro al vendedor?",
+      "Abre su perfil y deja o modifica tu puntuación y comentario. Las preguntas sobre el producto van en el anuncio."
+    ],
+    [
+      "¿Cómo desactivo las estadísticas?",
+      "Rechaza las cookies desde los ajustes del pie de página. Las funciones básicas seguirán disponibles."
+    ]
+  ],
+  "ru": [
+    [
+      "Что такое Vitrin Kampüs?",
+      "Студенческий проект для покупки, продажи и посуточной аренды вещей в кампусе."
+    ],
+    [
+      "Безопасно ли покупать с рук?",
+      "Проверьте отзывы, встретьтесь в людном месте и осмотрите товар. Не сообщайте пароли и данные карты."
+    ],
+    [
+      "Как подтвердить аккаунт?",
+      "Подтвердите почту .edu.tr и отправьте документ студента в профиле. В демоверсии используйте вымышленные данные."
+    ],
+    [
+      "Как продать вещь?",
+      "Добавьте фото, укажите дефекты и цену. Выберите продажу или оба варианта и опубликуйте."
+    ],
+    [
+      "Можно создать объявление по фото?",
+      "При наличии Groq включите автозаполнение. Проверьте бренд, модель, цвет, описание и цены."
+    ],
+    [
+      "Как считается аренда?",
+      "Включены оба дня. Для одного дня дважды нажмите дату. Занятые даты зачёркнуты."
+    ],
+    [
+      "Как передать товар?",
+      "Согласуйте место и время. Продавец отмечает передачу. При аренде нужны фото передачи и возврата. Покупатель подтверждает последним."
+    ],
+    [
+      "Как заплатить?",
+      "Карта и перевод имитируются. Не отправляйте реальные деньги. После подтверждения покупателя продавец получает демобаланс."
+    ],
+    [
+      "Что делать, если товар отличается от описания?",
+      "До подтверждения откройте спор в разделе заказов. Оплата приостанавливается до решения независимого администратора."
+    ],
+    [
+      "Как защищён продавец?",
+      "Опишите дефекты и отметьте передачу. При аренде делайте фото с одного ракурса. Откройте спор до подтверждения."
+    ],
+    [
+      "Корзина бронирует товар?",
+      "Нет. Для каждой вещи своё место и даты. Доступность проверяется при оплате."
+    ],
+    [
+      "Как оставить отзыв о продавце?",
+      "Откройте профиль продавца, добавьте или измените оценку и отзыв. Вопросы о товаре задавайте в объявлении."
+    ],
+    [
+      "Как отключить аналитику?",
+      "Отклоните cookie в настройках внизу страницы. Основные функции сохранятся."
+    ]
+  ],
+  "ja": [
+    [
+      "Vitrin Kampüsとは？",
+      "学生同士が学内で中古品を売買・レンタルできる授業プロジェクトです。"
+    ],
+    [
+      "中古品の取引は安全ですか？",
+      "評価を確認し、人通りの多い場所で商品を試してください。パスワードやカード情報は教えないでください。"
+    ],
+    [
+      "学生認証の方法は？",
+      ".edu.trのメールを認証し、マイページで在学証明を提出します。デモでは架空の情報だけを使用してください。"
+    ],
+    [
+      "出品方法は？",
+      "写真、傷や不具合、価格を入力し、販売のみまたは両方を選んで出品します。"
+    ],
+    [
+      "写真から出品できますか？",
+      "Groqが有効なら自動入力を選べます。公開前にブランド、モデル、色、説明、価格を確認してください。"
+    ],
+    [
+      "日数の計算方法は？",
+      "開始日と終了日の両方を含みます。1日だけの場合は同じ日を2回選択してください。取り消し線は予約済みです。"
+    ],
+    [
+      "受け渡しの流れは？",
+      "日時と場所を決め、出品者が受け渡しを記録します。レンタルは貸出・返却時に写真が必要です。最後に購入者が承認します。"
+    ],
+    [
+      "支払い方法は？",
+      "カードも振込も模擬決済です。実際の送金はしないでください。承認後にデモ残高が移ります。"
+    ],
+    [
+      "説明と商品が違う場合は？",
+      "承認前に注文履歴から異議を申し立ててください。第三者の管理者が中止か再開を判断するまで支払いを保留します。"
+    ],
+    [
+      "出品者の保護は？",
+      "不具合を明記し、受け渡しを記録します。レンタルでは同じ角度で撮影し、問題は承認前に申し立ててください。"
+    ],
+    [
+      "カートで予約されますか？",
+      "いいえ。商品ごとに日時と場所を選び、決済時に空きを確認します。"
+    ],
+    [
+      "出品者の評価方法は？",
+      "プロフィールから星とコメントを投稿・編集できます。商品の質問は商品ページで行います。"
+    ],
+    [
+      "アクセス解析を停止するには？",
+      "ページ下部のCookie設定から拒否してください。基本機能には影響しません。"
+    ]
+  ],
+  "zh": [
+    [
+      "什么是 Vitrin Kampüs？",
+      "这是一个让大学生在校内买卖和按日租借二手物品的课程项目。"
+    ],
+    [
+      "购买二手物品安全吗？",
+      "请先查看评价，在人多的地方见面并试用商品。切勿透露密码或银行卡信息。"
+    ],
+    [
+      "如何验证账户？",
+      "验证 .edu.tr 邮箱，然后在我的账户中提交在读证明。演示模式下请仅使用虚构信息。"
+    ],
+    [
+      "如何出售商品？",
+      "上传照片，说明瑕疵和价格，选择仅出售或两者皆可并发布。"
+    ],
+    [
+      "能用照片生成商品信息吗？",
+      "启用 Groq 后可以选择自动填写。发布前请检查品牌、型号、颜色、描述和价格。"
+    ],
+    [
+      "如何计算租金？",
+      "含起止两天。只租一天请点击同一日期两次。带删除线的日期已被预订。"
+    ],
+    [
+      "如何交付？",
+      "约好地点和时间，卖家记录交付。租赁需要拍摄交付和归还照片，最后由买方确认。"
+    ],
+    [
+      "如何付款？",
+      "银行卡和转账都是模拟操作。不要转真钱。买家确认后模拟余额转给卖家。"
+    ],
+    [
+      "商品与描述不符怎么办？",
+      "最终确认前，在我的订单中发起申诉。款项暂停，直到独立管理员决定取消或继续。"
+    ],
+    [
+      "如何保障卖家权益？",
+      "写明瑕疵并记录交付。租赁时用相同角度拍照。如有问题，请在最终确认前申诉。"
+    ],
+    [
+      "加入购物车会预留商品吗？",
+      "不会。每件商品单独选择日期与地点，支付时确认是否可用。"
+    ],
+    [
+      "如何评价卖家？",
+      "进入卖家主页，留下或修改评分与评论。请在商品页提出商品问题。"
+    ],
+    [
+      "如何关闭统计？",
+      "在页脚的 Cookie 设置中拒绝即可，基本功能不受影响。"
+    ]
+  ]
+}

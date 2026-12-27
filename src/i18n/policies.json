@@ -1,0 +1,310 @@
+{
+  "en": {
+    "terms": [
+      [
+        "Accounts and listings",
+        "Full access requires a verified student account and university email. Only offer items you may sell or rent. Describe defects and accessories, check AI suggestions and list sale and daily rental prices separately."
+      ],
+      [
+        "Orders and payments",
+        "All payments and balances are simulated. A cart does not reserve an item. Rent includes both dates. Meet in a shared campus space and document the handover and return."
+      ],
+      [
+        "Disputes and conduct",
+        "After simulated payment and before final approval, either party can open one dispute per order. An independent admin pauses and reviews the transaction. Keep private details out of reviews. Violations may lead to moderation or suspension."
+      ]
+    ],
+    "privacy": [
+      [
+        "Account data",
+        "We use account data and student documents to verify membership. Admins review proof of enrollment. Profiles, listings, questions and reviews are visible to other users. Private messages are restricted to participants."
+      ],
+      [
+        "Services and retention",
+        "Supabase supports accounts and storage. Optional image analysis sends all listing photos to Groq. Retention periods and the conditions for any transfers abroad must be confirmed before launch."
+      ],
+      [
+        "Your rights under KVKK",
+        "You can request information, correction or deletion when applicable and object to adverse outcomes based solely on automated analysis. Use the published contact channel once available. Never enter real personal data in the demo."
+      ]
+    ],
+    "cookies": [
+      [
+        "Sign-in and preferences",
+        "vk-demo or Supabase cookies manage sessions. vk-choice remembers acceptance or refusal for 180 days. When you select a theme or language, vk-theme and vk-language remember your choices for one year, independently of analytics."
+      ],
+      [
+        "Optional analytics",
+        "Only after consent, vk-audience stores a random code for 30 days. Its hash helps count visits by day, page type and device class. Admins see totals. We use no advertising cookies."
+      ],
+      [
+        "Changing your mind",
+        "Use cookie settings in the footer. Rejecting stops analytics, removes the cookie and requests deletion of visits linked to the current code."
+      ]
+    ]
+  },
+  "de": {
+    "terms": [
+      [
+        "Konto und Anzeigen",
+        "Für vollen Zugang brauchst du eine bestätigte Hochschuladresse und einen Studiennachweis. Biete nur Artikel an, die du verkaufen oder vermieten darfst. Nenne Mängel und Zubehör, prüfe KI-Vorschläge und trenne Kaufpreis und Tagesmiete."
+      ],
+      [
+        "Bestellungen und Zahlung",
+        "Zahlungen und Guthaben sind simuliert. Der Warenkorb reserviert nichts. Beide Miettage am Anfang und Ende zählen mit. Trefft euch an einem öffentlichen Ort auf dem Campus und dokumentiert Übergabe und Rückgabe."
+      ],
+      [
+        "Konflikte und Verhalten",
+        "Zwischen simulierter Zahlung und letzter Bestätigung kann eine der Parteien einmal pro Bestellung Einspruch einlegen. Der Vorgang ruht bis zur unabhängigen Prüfung. Keine privaten Daten in Bewertungen. Verstöße können zur Sperrung führen."
+      ]
+    ],
+    "privacy": [
+      [
+        "Kontodaten",
+        "Kontodaten und Studiennachweise dienen der Verifizierung durch die Verwaltung. Andere sehen Profile, Anzeigen, Fragen und Bewertungen. Private Nachrichten sind nur für die Gesprächspartner sichtbar."
+      ],
+      [
+        "Dienstleister und Speicherung",
+        "Supabase unterstützt Anmeldung und Speicherung. Die optionale Bildanalyse sendet alle Anzeigenfotos an Groq. Speicherfristen und Bedingungen für Auslandsübermittlungen sind vor dem Start zu klären."
+      ],
+      [
+        "Deine Rechte nach dem KVKK",
+        "Du kannst unter den gesetzlichen Voraussetzungen Auskunft, Berichtigung oder Löschung verlangen und nachteiligen Ergebnissen rein automatisierter Auswertungen widersprechen. Nutze die Kontaktstelle, sobald sie veröffentlicht ist. Keine echten Daten in der Demo eingeben."
+      ]
+    ],
+    "cookies": [
+      [
+        "Anmeldung und Einstellungen",
+        "vk-demo oder Supabase-Cookies verwalten die Sitzung. vk-choice speichert Zustimmung oder Ablehnung 180 Tage. vk-theme und vk-language speichern deine Auswahl ein Jahr lang unabhängig von der Statistik."
+      ],
+      [
+        "Optionale Statistik",
+        "Erst mit Zustimmung speichert vk-audience 30 Tage lang einen Zufallscode. Sein Hash dient dazu, Besuche nach Tag, Seitentyp und Geräteklasse zu zählen. Die Verwaltung sieht Summen. Es gibt keine Werbe-Cookies."
+      ],
+      [
+        "Widerruf",
+        "Über die Cookie-Einstellungen in der Fußzeile kannst du ablehnen. Die Messung endet, das Cookie wird entfernt und die Löschung der mit diesem Code verknüpften Besuche wird angefordert."
+      ]
+    ]
+  },
+  "fr": {
+    "terms": [
+      [
+        "Compte et annonces",
+        "L’accès complet exige une adresse universitaire confirmée et un statut étudiant vérifié. Propose uniquement les articles que tu peux légalement vendre ou louer. Indique les défauts et accessoires, vérifie les suggestions de l’IA et distingue prix de vente et tarif journalier."
+      ],
+      [
+        "Commandes et paiement",
+        "Les paiements et soldes sont simulés. Le panier ne réserve rien. La location comprend le premier et le dernier jour. Retrouve l’autre personne dans un espace commun du campus et documente la remise et le retour."
+      ],
+      [
+        "Litiges et conduite",
+        "Entre le paiement simulé et la validation finale, chaque commande peut faire l’objet d’un seul litige à l’initiative de l’une des parties. L’opération est suspendue pendant l’examen indépendant. Évite les données privées dans les avis. Un manquement peut entraîner une suspension."
+      ]
+    ],
+    "privacy": [
+      [
+        "Données du compte",
+        "L’administration vérifie ton statut avec les données du compte et le justificatif étudiant. Les profils, annonces, questions et avis sont visibles par les autres utilisateurs. Les messages privés sont réservés aux participants."
+      ],
+      [
+        "Prestataires et conservation",
+        "Supabase gère l’authentification et le stockage. L’analyse facultative transmet toutes les photos de l’annonce à Groq. Les durées de conservation et les conditions de transfert à l’étranger restent à valider avant le lancement."
+      ],
+      [
+        "Tes droits au titre de la KVKK",
+        "Tu peux demander des informations, une rectification ou un effacement selon les conditions légales et contester un résultat défavorable fondé uniquement sur une analyse automatisée. Utilise le contact officiel dès sa publication. Ne saisis aucune donnée réelle dans la démo."
+      ]
+    ],
+    "cookies": [
+      [
+        "Connexion et préférences",
+        "vk-demo ou les cookies Supabase gèrent la session. vk-choice conserve ton accord ou ton refus pendant 180 jours. vk-theme et vk-language mémorisent tes choix pendant un an, indépendamment des statistiques."
+      ],
+      [
+        "Statistiques facultatives",
+        "Avec ton accord, vk-audience conserve un code aléatoire pendant 30 jours. Son empreinte sert à compter les visites par jour, type de page et appareil. L’administration consulte les totaux. Aucun cookie publicitaire."
+      ],
+      [
+        "Retrait du consentement",
+        "Modifie tes préférences en bas de page. Le refus arrête la mesure, supprime le cookie et déclenche une demande de suppression des visites liées au code actuel."
+      ]
+    ]
+  },
+  "es": {
+    "terms": [
+      [
+        "Cuenta y anuncios",
+        "El acceso completo requiere un correo universitario confirmado y acreditar que eres estudiante. Publica solo artículos que puedas vender o alquilar. Indica defectos y accesorios, revisa las sugerencias de la IA y distingue el precio de venta del alquiler diario."
+      ],
+      [
+        "Pedidos y pagos",
+        "Los pagos y saldos son simulados. El carrito no reserva artículos. El alquiler incluye el primer y el último día. Quedad en un espacio común del campus y documentad la entrega y la devolución."
+      ],
+      [
+        "Disputas y conducta",
+        "Entre el pago simulado y la confirmación final, cualquiera de las partes puede abrir una única disputa por pedido. La operación queda en pausa durante la revisión independiente. Evita los datos privados en las reseñas. Las infracciones pueden llevar a la suspensión."
+      ]
+    ],
+    "privacy": [
+      [
+        "Datos de la cuenta",
+        "La administración usa los datos de la cuenta y el justificante de estudios para verificar tu condición de estudiante. Los perfiles, anuncios, preguntas y reseñas son visibles para otros usuarios. Solo los participantes ven los mensajes privados."
+      ],
+      [
+        "Proveedores y conservación",
+        "Supabase permite autenticar las cuentas y almacenar datos. El análisis opcional envía todas las fotos del anuncio a Groq. Antes del lanzamiento se deben confirmar los plazos de conservación y las condiciones de las transferencias internacionales."
+      ],
+      [
+        "Tus derechos según la KVKK",
+        "Puedes solicitar información, rectificación o supresión cuando proceda y oponerte a resultados perjudiciales basados únicamente en análisis automatizados. Utiliza el canal oficial cuando se publique. No introduzcas datos reales en la demo."
+      ]
+    ],
+    "cookies": [
+      [
+        "Sesión y preferencias",
+        "vk-demo o las cookies de Supabase gestionan la sesión. vk-choice guarda tu aceptación o rechazo durante 180 días. vk-theme y vk-language recuerdan tus elecciones durante un año, independientemente de las estadísticas."
+      ],
+      [
+        "Estadísticas opcionales",
+        "Solo con tu permiso, vk-audience guarda un código aleatorio durante 30 días. Su huella permite contar visitas por día, tipo de página y dispositivo. La administración ve totales. No hay cookies publicitarias."
+      ],
+      [
+        "Cambiar de opinión",
+        "Usa los ajustes de cookies al pie de la página. El rechazo detiene la medición, elimina la cookie y solicita borrar las visitas asociadas al código actual."
+      ]
+    ]
+  },
+  "ru": {
+    "terms": [
+      [
+        "Аккаунт и объявления",
+        "Для полного доступа нужны подтверждённая университетская почта и проверка статуса студента. Предлагайте только вещи, которые вправе продавать или сдавать. Указывайте дефекты и комплектацию, проверяйте подсказки ИИ и разделяйте цену продажи и аренды за день."
+      ],
+      [
+        "Заказы и оплата",
+        "Платежи и баланс учебные. Корзина не бронирует товар. В стоимость аренды входят первый и последний дни. Встречайтесь в общественном месте на кампусе и фиксируйте передачу и возврат."
+      ],
+      [
+        "Споры и общение",
+        "После имитации оплаты и до окончательного подтверждения любая сторона может открыть спор один раз на заказ. Операция приостанавливается до независимой проверки. Не указывайте личные данные в отзывах. Нарушения могут привести к блокировке."
+      ]
+    ],
+    "privacy": [
+      [
+        "Данные аккаунта",
+        "Администратор проверяет статус студента по данным аккаунта и справке об обучении. Другим пользователям видны профили, объявления, вопросы и отзывы. Личные сообщения видят только участники переписки."
+      ],
+      [
+        "Сервисы и хранение",
+        "Для входа и хранения данных используется Supabase. При выборе анализа изображения все фото объявления отправляются в Groq. До запуска нужно уточнить сроки хранения и условия передачи данных за рубеж."
+      ],
+      [
+        "Ваши права по KVKK",
+        "В предусмотренных законом случаях можно запросить информацию, исправление или удаление данных и оспорить неблагоприятный результат полностью автоматизированного анализа. Обращайтесь по официальным контактам после их публикации. Не вводите реальные данные в демоверсии."
+      ]
+    ],
+    "cookies": [
+      [
+        "Вход и настройки",
+        "Сеанс поддерживают vk-demo или файлы cookie Supabase. vk-choice запоминает согласие или отказ на 180 дней. vk-theme и vk-language сохраняют выбранные тему и язык на год независимо от статистики."
+      ],
+      [
+        "Статистика по выбору",
+        "Только с вашего согласия vk-audience хранит случайный код 30 дней. Его хеш помогает считать посещения по дням, типам страниц и устройств. Администратор видит итоги. Рекламные cookie не используются."
+      ],
+      [
+        "Отзыв согласия",
+        "Измените настройки cookie внизу страницы. Отказ останавливает сбор статистики, удаляет cookie и отправляет запрос на удаление записей, связанных с текущим кодом."
+      ]
+    ]
+  },
+  "ja": {
+    "terms": [
+      [
+        "アカウントと出品",
+        "すべての機能を利用するには大学のメールアドレスと在学状況の確認が必要です。販売や貸し出しの権利がある物だけを出品し、傷や付属品を明記してください。AIの提案を確認し、販売価格と1日分の料金を区別してください。"
+      ],
+      [
+        "注文と支払い",
+        "支払いと残高はシミュレーションです。カートに入れても予約にはなりません。レンタル期間は初日と最終日を含みます。キャンパス内の人目のある場所で会い、受け渡しと返却時の状態を記録してください。"
+      ],
+      [
+        "異議申し立てとマナー",
+        "支払いのシミュレーション後から最終承認まで、どちらの当事者も注文につき合計1回の異議申し立てができます。第三者の管理者による審査中は取引が停止します。レビューに個人情報を書かないでください。違反は利用停止につながる場合があります。"
+      ]
+    ],
+    "privacy": [
+      [
+        "アカウント情報",
+        "管理者はアカウント情報と在学証明書で学生であることを確認します。プロフィール、出品、質問、レビューは他の利用者にも表示されます。個別のメッセージを読めるのは参加者だけです。"
+      ],
+      [
+        "サービスと保管",
+        "認証とデータ保管にはSupabaseを使用します。任意の画像分析ではすべての商品写真をGroqに送信します。保管期間と国外移転の条件は公開前に確認が必要です。"
+      ],
+      [
+        "KVKKに基づく権利",
+        "法令の定めに従い、情報開示、訂正、削除を求めたり、自動分析のみで生じた不利益に異議を申し立てたりできます。公式窓口は公開後にご利用ください。デモに実際の個人情報を入力しないでください。"
+      ]
+    ],
+    "cookies": [
+      [
+        "ログインと設定",
+        "vk-demoまたはSupabaseのCookieでセッションを管理します。vk-choiceは同意または拒否の選択を180日間記憶します。統計の同意に関係なく、vk-themeとvk-languageは選択したテーマと言語を1年間保存します。"
+      ],
+      [
+        "任意の統計",
+        "同意した場合のみvk-audienceがランダムなコードを30日間保存します。そのハッシュを使って日別、ページの種類別、端末別に訪問を集計します。管理者には集計値が表示されます。広告用Cookieは使用しません。"
+      ],
+      [
+        "同意の撤回",
+        "ページ下部のCookie設定で変更できます。拒否すると計測が止まり、Cookieが削除され、現在のコードに関連する訪問記録の削除が依頼されます。"
+      ]
+    ]
+  },
+  "zh": {
+    "terms": [
+      [
+        "账号与发布",
+        "使用全部功能需要验证高校邮箱和学生身份。请仅发布自己有权出售或出租的物品，说明瑕疵与配件，核实 AI 建议，并分别标明售价和日租金。"
+      ],
+      [
+        "订单与付款",
+        "付款和余额均为模拟。加入购物车不会预留商品。租期包含首尾两天。请在校园公共场所见面，并记录交付和归还时的物品状况。"
+      ],
+      [
+        "争议与行为规范",
+        "从模拟付款到最终确认前，双方均可提出争议，每笔订单总计限一次。独立管理员审核期间，交易暂停。请勿在评价中透露个人信息。违规可能导致账号被暂停使用。"
+      ]
+    ],
+    "privacy": [
+      [
+        "账号信息",
+        "管理员通过账号信息和在读证明核实学生身份。其他用户可以查看个人主页、商品、问答与评价。私信仅对会话参与者可见。"
+      ],
+      [
+        "服务与保存",
+        "Supabase 提供身份验证和存储服务。选择图片分析时，所有商品照片会发送给 Groq。正式上线前仍需确认保存期限和跨境传输条件。"
+      ],
+      [
+        "KVKK 规定的权利",
+        "在符合法定条件时，你可以申请查询、更正或删除个人数据，也可以对仅由自动分析产生的不利结果提出异议。请在官方联系方式公布后通过该渠道申请。请勿在演示版中输入真实个人信息。"
+      ]
+    ],
+    "cookies": [
+      [
+        "登录与偏好设置",
+        "vk-demo 或 Supabase 的 Cookie 用于管理会话。vk-choice 将同意或拒绝的选择保存 180 天。无论是否同意统计，vk-theme 和 vk-language 都会将所选主题和语言保存一年。"
+      ],
+      [
+        "可选统计",
+        "只有在你同意后，vk-audience 才会保存一个有效期为 30 天的随机代码。系统使用该代码的哈希值按日期、页面类型和设备类型汇总访问量。管理员可查看汇总数据。我们不使用广告 Cookie。"
+      ],
+      [
+        "撤回同意",
+        "可在页脚的 Cookie 设置中修改选择。拒绝后会停止统计，移除 Cookie，并请求删除与当前代码关联的访问记录。"
+      ]
+    ]
+  }
+}

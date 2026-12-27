@@ -1,0 +1,432 @@
+{
+  "before": [
+    {
+      "ready": 2364.5,
+      "cold": {
+        "visible": 27883.4,
+        "total": 30248.1,
+        "ttfb": 15202,
+        "js": 16197306,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 9159.8
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 9282.2
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 9273.7
+          }
+        ]
+      },
+      "product": {
+        "visible": 5052,
+        "total": 35862,
+        "ttfb": 3404,
+        "js": 16193133,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 108.1
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 146.9
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 138.8
+          }
+        ]
+      },
+      "warm": {
+        "visible": 1848,
+        "total": 38276.2,
+        "ttfb": 137,
+        "js": 16193123,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 178.8
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 185.3
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 175.7
+          }
+        ]
+      },
+      "tests": [
+        {
+          "level": 1,
+          "count": 40,
+          "errors": 0,
+          "p50": 37.7,
+          "p95": 48,
+          "p99": 49.5,
+          "max": 49.5,
+          "rps": 25.6
+        },
+        {
+          "level": 5,
+          "count": 120,
+          "errors": 0,
+          "p50": 149.9,
+          "p95": 213.8,
+          "p99": 226,
+          "max": 226,
+          "rps": 31.8
+        },
+        {
+          "level": 15,
+          "count": 120,
+          "errors": 0,
+          "p50": 439.3,
+          "p95": 545.9,
+          "p99": 603.6,
+          "max": 656.9,
+          "rps": 33.1
+        },
+        {
+          "level": 30,
+          "count": 120,
+          "errors": 0,
+          "p50": 851.1,
+          "p95": 1046.1,
+          "p99": 1146.7,
+          "max": 1171.4,
+          "rps": 33.9
+        }
+      ]
+    },
+    {
+      "ready": 2045.2,
+      "cold": {
+        "visible": 24361.1,
+        "total": 26406.4,
+        "ttfb": 14916,
+        "js": 16197306,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 7076.7
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 7195.6
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 7183.7
+          }
+        ]
+      },
+      "product": {
+        "visible": 4831,
+        "total": 31803.5,
+        "ttfb": 3157,
+        "js": 16193133,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 164.2
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 164
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 153.8
+          }
+        ]
+      },
+      "warm": {
+        "visible": 1873.3,
+        "total": 34247.2,
+        "ttfb": 137,
+        "js": 16193123,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 88.3
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 132.2
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 125.7
+          }
+        ]
+      },
+      "tests": [
+        {
+          "level": 1,
+          "count": 40,
+          "errors": 0,
+          "p50": 37.2,
+          "p95": 46,
+          "p99": 51.4,
+          "max": 51.4,
+          "rps": 26.3
+        },
+        {
+          "level": 5,
+          "count": 120,
+          "errors": 0,
+          "p50": 163.5,
+          "p95": 217.1,
+          "p99": 228.3,
+          "max": 228.5,
+          "rps": 29.8
+        },
+        {
+          "level": 15,
+          "count": 120,
+          "errors": 0,
+          "p50": 462.6,
+          "p95": 534.2,
+          "p99": 574.9,
+          "max": 587.9,
+          "rps": 32.1
+        },
+        {
+          "level": 30,
+          "count": 120,
+          "errors": 0,
+          "p50": 931,
+          "p95": 983.5,
+          "p99": 1085.5,
+          "max": 1189.5,
+          "rps": 32
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "ready": 1535.8,
+      "cold": {
+        "visible": 19624.6,
+        "total": 21160.5,
+        "ttfb": 13239,
+        "js": 15784195,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 3989
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 3987.6
+          }
+        ]
+      },
+      "product": {
+        "visible": 4123.2,
+        "total": 25843.4,
+        "ttfb": 2603,
+        "js": 15780022,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 60.7
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 75.4
+          }
+        ]
+      },
+      "warm": {
+        "visible": 1956.9,
+        "total": 28367,
+        "ttfb": 205,
+        "js": 15780012,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 50.9
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 65.1
+          }
+        ]
+      },
+      "tests": [
+        {
+          "level": 1,
+          "count": 40,
+          "errors": 0,
+          "p50": 31,
+          "p95": 41.6,
+          "p99": 48.2,
+          "max": 48.2,
+          "rps": 30.3
+        },
+        {
+          "level": 5,
+          "count": 120,
+          "errors": 0,
+          "p50": 116.8,
+          "p95": 159.2,
+          "p99": 160.7,
+          "max": 160.8,
+          "rps": 41.6
+        },
+        {
+          "level": 15,
+          "count": 120,
+          "errors": 0,
+          "p50": 314,
+          "p95": 379.5,
+          "p99": 430.9,
+          "max": 432.4,
+          "rps": 47
+        },
+        {
+          "level": 30,
+          "count": 120,
+          "errors": 0,
+          "p50": 627.5,
+          "p95": 751.5,
+          "p99": 753.4,
+          "max": 823.9,
+          "rps": 46
+        }
+      ]
+    },
+    {
+      "ready": 3451.8,
+      "cold": {
+        "visible": 26843.4,
+        "total": 30295.5,
+        "ttfb": 21054,
+        "js": 15784195,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 3350.3
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 3350.7
+          }
+        ]
+      },
+      "product": {
+        "visible": 4538,
+        "total": 35398.7,
+        "ttfb": 2935,
+        "js": 15780022,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 90.8
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 89.1
+          }
+        ]
+      },
+      "warm": {
+        "visible": 1876.3,
+        "total": 37838.7,
+        "ttfb": 156,
+        "js": 15780012,
+        "calls": [
+          {
+            "path": "/api/preferences",
+            "status": 200,
+            "ms": 70
+          },
+          {
+            "path": "/api/market",
+            "status": 200,
+            "ms": 69.7
+          }
+        ]
+      },
+      "tests": [
+        {
+          "level": 1,
+          "count": 40,
+          "errors": 0,
+          "p50": 45.2,
+          "p95": 73,
+          "p99": 117.3,
+          "max": 117.3,
+          "rps": 20.2
+        },
+        {
+          "level": 5,
+          "count": 120,
+          "errors": 0,
+          "p50": 145.4,
+          "p95": 225.5,
+          "p99": 300.7,
+          "max": 325.2,
+          "rps": 32.5
+        },
+        {
+          "level": 15,
+          "count": 120,
+          "errors": 0,
+          "p50": 393.4,
+          "p95": 511.9,
+          "p99": 651.5,
+          "max": 673,
+          "rps": 36.4
+        },
+        {
+          "level": 30,
+          "count": 120,
+          "errors": 0,
+          "p50": 885,
+          "p95": 936.8,
+          "p99": 949.2,
+          "max": 1019.5,
+          "rps": 35
+        }
+      ]
+    }
+  ]
+}

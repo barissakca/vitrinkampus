@@ -1,0 +1,660 @@
+/* Listing workspace */
+.editor,
+.editorLoading {
+  max-width: 1160px;
+  margin: 28px auto 70px;
+}
+.editor {
+  --soft: color-mix(in srgb, var(--accent) 7%, var(--paper));
+  --hot: #1d4ed8;
+  --good: #087a55;
+  --muted: color-mix(in srgb, var(--ink) 4%, var(--paper));
+}
+[data-theme="dark"] .editor {
+  --hot: #93c5fd;
+  --good: #6ad8af;
+}
+.editorBack,
+.sectionHeading,
+.stepMeter,
+.stepMeter button,
+.editorHead,
+.aiIntro,
+.aiCommands,
+.analysis button,
+.livePreview h2,
+.publishActions button,
+.suggestedPrice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.editorBack {
+  color: var(--gray);
+  font-size: 13px;
+  width: fit-content;
+  gap: 6px;
+}
+.editorBack:hover,
+.publishActions button:not(.btn):hover {
+  color: var(--hot);
+}
+.editorHead {
+  justify-content: space-between;
+  margin: 12px 0 24px;
+  flex-wrap: wrap;
+}
+.editorHead h1 {
+  font-size: clamp(32px, 3.4vw, 42px);
+}
+.stepMeter {
+  gap: 18px;
+}
+.stepMeter button {
+  font-size: 13px;
+  gap: 8px;
+  color: var(--gray);
+}
+.stepMeter span,
+.sectionHeading span,
+.publishActions i {
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.stepMeter span {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.stepMeter button:first-child:not(.ready) span,
+.stepMeter button:hover span {
+  background: var(--ink);
+  color: var(--paper);
+}
+.stepMeter .ready span,
+.publishActions .ready {
+  background: var(--good);
+  border-color: var(--good);
+  color: var(--paper);
+}
+.editorGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(325px, 32%);
+  gap: 28px;
+  align-items: start;
+}
+.editorMain {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+.editorMain > .paper {
+  padding: clamp(20px, 2.3vw, 32px);
+  scroll-margin-top: 22px;
+  gap: 19px;
+}
+.editor fieldset {
+  min-inline-size: 0;
+}
+.editor fieldset:disabled {
+  opacity: 0.7;
+}
+.editor legend {
+  margin-bottom: 7px;
+}
+.sectionHeading {
+  gap: 13px;
+  margin-bottom: 2px;
+}
+.sectionHeading span {
+  font-size: 13px;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+  color: var(--hot);
+  background: var(--soft);
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+}
+.sectionHeading h2 {
+  font-size: 22px;
+  margin: 0;
+}
+.sectionHeading small {
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.editor .uploadZone {
+  align-items: center;
+  text-align: center;
+  gap: 7px;
+  border-radius: 15px;
+  padding: 26px 16px;
+  background: var(--surface);
+  border: 1.5px dashed color-mix(in srgb, var(--gray) 50%, var(--paper));
+}
+.editor .uploadZone.dragging,
+.editor .uploadZone:hover {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.uploadZone > svg {
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.uploadZone strong {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.editor .uploadZone > .row,
+.editor .uploadZone > .btn {
+  margin-top: 11px;
+}
+.editor .uploadZone > .row {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.editor .uploadZone > .row > * {
+  flex: auto;
+}
+.editor :is(.btn, .outline) {
+  white-space: normal;
+  padding: 9px 16px;
+  line-height: 1.4;
+  text-align: center;
+}
+.editor :is(.btn, .outline, .inline) > svg {
+  flex-shrink: 0;
+}
+.editor .uploadZone label.outline {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  cursor: pointer;
+}
+.editor .uploadZone label.outline:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1b1815;
+}
+.editor .uploadZone label.outline:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.editor .inline {
+  white-space: normal;
+  justify-content: flex-start;
+}
+.editor .editorMain {
+  grid-template-columns: minmax(0, 1fr);
+}
+.editor .choiceGrid label,
+.editor .fieldGrid label {
+  min-width: 0;
+}
+.uploadZone :is(video, img) {
+  max-height: 320px;
+  border-radius: 10px;
+}
+.editor .uploadZone + small {
+  margin-top: -9px;
+  line-height: 1.6;
+}
+.editorGallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.editorGallery > div {
+  position: relative;
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  aspect-ratio: 1.1;
+}
+.editorGallery > div:has(> span) {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.editorGallery :is(img, video) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.editorGallery button,
+.editorGallery span {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 2px 6px #0002;
+}
+.editorGallery .removeFile {
+  right: 7px;
+  top: 7px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+.editorGallery .setCover,
+.editorGallery span {
+  bottom: 7px;
+  left: 7px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  font-size: 12px;
+  max-width: 90%;
+}
+.editorGallery span {
+  background: var(--ink);
+  color: var(--paper);
+}
+.editor .aiBox {
+  padding: 18px 20px;
+  background: var(--soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, var(--paper));
+  border-radius: 14px;
+}
+.aiIntro {
+  gap: 13px;
+}
+.aiIntro > svg {
+  flex-shrink: 0;
+  color: var(--hot);
+}
+.aiIntro strong,
+.analysis strong {
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+.editor .aiBox p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+.editor .aiBox .warning {
+  margin-top: 12px;
+}
+.aiCommands {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 13px 0 0 35px;
+}
+.editor .aiCommands .outline {
+  min-height: 36px;
+  padding: 7px 12px;
+  font-size: 13px;
+}
+.editor .autoSwitch {
+  position: relative;
+  flex: none;
+  margin-left: auto;
+  cursor: pointer;
+}
+.editor .autoSwitch input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  padding: 0;
+  height: 100%;
+  cursor: pointer;
+}
+.autoSwitch span {
+  border-radius: 18px;
+  width: 44px;
+  background: #827f78;
+  height: 25px;
+  padding: 4px;
+  pointer-events: none;
+}
+.autoSwitch span:after {
+  display: block;
+  content: "";
+  background: #fff;
+  width: 17px;
+  height: 17px;
+  border-radius: 100%;
+  transition: transform 0.2s;
+}
+.autoSwitch input:checked + span {
+  background: var(--hot);
+}
+.autoSwitch input:checked + span:after {
+  transform: translateX(19px);
+}
+.autoSwitch input:focus-visible + span {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.analysis {
+  margin-top: 15px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+.analysis button {
+  color: var(--hot);
+  margin-top: 9px;
+  font-size: 13px;
+  font-weight: 750;
+}
+.reviewFields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+.reviewFields button {
+  margin: 0;
+  text-align: left;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.reviewFields button:hover {
+  border-color: var(--accent);
+}
+.reviewFields svg {
+  flex: none;
+  color: var(--hot);
+}
+.reviewFields svg:last-child {
+  margin-left: auto;
+}
+.analysis small {
+  display: block;
+  margin-top: 12px;
+}
+.suggestedPrice {
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.suggestedPrice span {
+  background: var(--paper);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.suggestedPrice b {
+  margin-left: 5px;
+}
+.editor .spin {
+  animation: editorSpin 1s linear infinite;
+}
+@keyframes editorSpin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 20px;
+}
+.editor .stack :is(input, textarea, select):not([hidden]) {
+  border-color: var(--line);
+  font-size: 14px;
+}
+.editor .stack label,
+.editor legend {
+  font-weight: 750;
+}
+.editor .stack textarea {
+  line-height: 1.65;
+}
+.editor .stack select {
+  min-height: 45px;
+}
+.editor .choiceGrid {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.editor .choiceGrid label {
+  position: relative;
+  flex: 1 1 90px;
+}
+.editor .choiceGrid input[type="radio"] {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  cursor: pointer;
+}
+.choiceGrid label span {
+  display: grid;
+  place-items: center;
+  min-height: 43px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+  padding: 8px;
+  text-align: center;
+  flex: 1;
+}
+.choiceGrid label:hover span,
+.choiceGrid input:checked + span {
+  border-color: var(--accent);
+  color: var(--hot);
+  background: var(--soft);
+}
+.choiceGrid input:focus-visible + span {
+  outline: 3px solid var(--accent);
+}
+.editor .livePreview {
+  position: sticky;
+  top: 18px;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 8px 30px #4e321307;
+}
+.livePreview h2 {
+  font-size: 17px;
+  letter-spacing: -0.03em;
+  padding: 19px 22px;
+}
+.livePreview h2 svg {
+  color: var(--gray);
+}
+.previewPhoto {
+  isolation: isolate;
+  position: relative;
+  aspect-ratio: 1.6;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(
+        color-mix(in srgb, var(--ink) 11%, transparent) 0.85px,
+        transparent 1px
+      )
+      0 0/14px 14px,
+    var(--muted);
+}
+.previewPhoto > img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cameraSketch {
+  width: 54%;
+  margin-top: 15px;
+}
+.previewPhoto .labels {
+  max-width: 92%;
+  gap: 6px;
+}
+.previewText {
+  padding: 19px 22px;
+  border-bottom: 1px solid var(--line);
+}
+.previewText h3 {
+  font-size: 20px;
+  margin-top: 4px;
+}
+.previewText .price {
+  flex-wrap: wrap;
+}
+.previewText .inline,
+.previewText p {
+  color: var(--gray);
+  font-size: 13px;
+}
+.previewText p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-line;
+  margin-top: 10px;
+}
+.publishActions {
+  padding: 14px 22px 22px;
+}
+.publishActions button {
+  width: 100%;
+}
+.publishActions button:not(.btn) {
+  padding: 7px 0;
+  font-size: 13px;
+  text-align: left;
+}
+.publishActions button:not(.btn) > svg {
+  margin-left: auto;
+  color: var(--gray);
+}
+.publishActions i {
+  border-radius: 50%;
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid var(--line);
+}
+.publishActions .btn {
+  margin-top: 14px;
+  min-height: 48px;
+  font-size: 15px;
+}
+@media (max-height: 820px) and (min-width: 901px) {
+  .previewPhoto {
+    aspect-ratio: 2.1;
+  }
+  .cameraSketch {
+    max-width: 42%;
+  }
+  .livePreview h2,
+  .previewText,
+  .publishActions {
+    padding-block: 12px;
+  }
+  .editor .livePreview {
+    max-height: calc(100dvh - 36px);
+    overflow: auto;
+  }
+}
+@media (max-width: 1000px) {
+  .editorGrid {
+    gap: 17px;
+    grid-template-columns: minmax(0, 1fr) 295px;
+  }
+  .editorGallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .aiCommands {
+    margin-left: 0;
+  }
+}
+@media (max-width: 900px) {
+  .editorGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .editor {
+    max-width: 700px;
+  }
+  .editor .livePreview {
+    position: static;
+  }
+  .previewPhoto {
+    aspect-ratio: 2;
+  }
+  .cameraSketch {
+    max-width: 210px;
+  }
+  .stepMeter {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .editor {
+    margin: 18px auto 36px;
+  }
+  .editorHead {
+    margin: 7px 0 18px;
+  }
+  .editorMain > .paper {
+    padding: 17px;
+    gap: 16px;
+  }
+  .editorMain {
+    gap: 16px;
+  }
+  .sectionHeading h2 {
+    font-size: 19px;
+  }
+  .editor .aiBox {
+    padding: 14px;
+  }
+  .aiIntro {
+    gap: 8px;
+    align-items: start;
+  }
+  .aiIntro > svg {
+    width: 17px;
+  }
+  .aiCommands {
+    margin: 12px 0 0;
+  }
+  .aiCommands .outline {
+    width: 100%;
+  }
+  .aiIntro strong {
+    font-size: 15px;
+  }
+  .editor .uploadZone > .row {
+    gap: 6px;
+  }
+  .editor .uploadZone {
+    padding: 20px 10px;
+  }
+  .editor .uploadZone .outline {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .editorGallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fieldGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .editor .stack :is(input, textarea, select):not([hidden]) {
+    font-size: 16px;
+  }
+  .editor .choiceGrid label {
+    flex-basis: 41%;
+  }
+  .editor .aiBox p {
+    font-size: 12px;
+  }
+  .previewPhoto {
+    aspect-ratio: 1.55;
+  }
+}

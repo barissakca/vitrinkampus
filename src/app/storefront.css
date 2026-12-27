@@ -1,0 +1,435 @@
+.starMeter,
+.pickStars {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  position: relative;
+  flex: none;
+}
+.starMeter > span {
+  position: relative;
+  color: #c4b99f;
+}
+.starMeter > span > span {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: #f09610;
+}
+.starMeter svg {
+  width: var(--star, 17px);
+  height: var(--star, 17px);
+  max-width: none;
+  stroke: currentColor;
+  display: block;
+}
+.starField {
+  min-width: 0;
+}
+.starField legend {
+  margin-bottom: 6px;
+}
+.pickStars {
+  --star: 40px;
+  cursor: pointer;
+}
+.stack .pickStars input[type="radio"] {
+  position: absolute;
+  width: 10%;
+  height: 100%;
+  inset-block: 0;
+  opacity: 0;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.pickStars input:nth-of-type(1) {
+  left: 0;
+}
+.pickStars input:nth-of-type(2) {
+  left: 10%;
+}
+.pickStars input:nth-of-type(3) {
+  left: 20%;
+}
+.pickStars input:nth-of-type(4) {
+  left: 30%;
+}
+.pickStars input:nth-of-type(5) {
+  left: 40%;
+}
+.pickStars input:nth-of-type(6) {
+  left: 50%;
+}
+.pickStars input:nth-of-type(7) {
+  left: 60%;
+}
+.pickStars input:nth-of-type(8) {
+  left: 70%;
+}
+.pickStars input:nth-of-type(9) {
+  left: 80%;
+}
+.pickStars input:nth-of-type(10) {
+  left: 90%;
+}
+.pickStars:has(:focus-visible) {
+  outline: 2px solid var(--accent);
+  border-radius: 8px;
+}
+.starField output {
+  margin-left: 14px;
+  white-space: nowrap;
+}
+.comment > .between,
+.tradeBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tradeBadges span,
+.listingState {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 20px;
+  background: #e2f5ec;
+  color: #126448;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 9px;
+}
+.tradeBadges span {
+  margin-top: 4px;
+}
+.myShop .myBanner.hasCover,
+.sellerHeader.hasCover {
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+.myBanner.hasCover:before {
+  display: none;
+}
+.sellerHeader.hasCover p {
+  color: #f5f3ef;
+}
+.hasCover .sellerStats b {
+  color: #0b1220;
+  background: #fff9;
+}
+.myGrid .myProduct {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.myProduct > a {
+  flex: 1;
+}
+.listingState {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #232429;
+  color: white;
+}
+.listingState.live {
+  background: #e2f5ec;
+  color: #126448;
+}
+.myGrid {
+  align-items: start;
+}
+.manageListing {
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+.manageListing > * {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 11px 14px;
+}
+.manageListing summary {
+  display: list-item;
+  cursor: pointer;
+}
+.manageListing > *:hover,
+.manageListing[open] summary {
+  background: var(--surface);
+}
+.manageListing .deleteListing {
+  color: #cd3a25;
+}
+[data-theme="dark"] .deleteListing {
+  color: #ff9683;
+}
+.coverEditor {
+  margin-top: 20px;
+}
+.coverEditor img {
+  width: 100%;
+  height: 160px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+.basket {
+  max-width: 1120px;
+  margin: 34px auto 80px;
+  min-height: 55vh;
+}
+.basket h1 {
+  font-size: clamp(23px, 3vw, 34px);
+  letter-spacing: -1px;
+  font-weight: 800;
+}
+.basket h1 small,
+.basket small,
+.basket article > div > a {
+  color: var(--gray);
+  font-size: 13px;
+}
+.basketLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 26px;
+  margin-top: 24px;
+  align-items: start;
+}
+.basketItem,
+.basket aside,
+.basketEmpty {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  overflow-wrap: anywhere;
+}
+.basketItem {
+  margin-bottom: 14px;
+}
+.basket article {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.basket article input {
+  accent-color: var(--accent);
+  width: 19px;
+  height: 19px;
+  flex: none;
+  cursor: pointer;
+}
+.basket article > a {
+  flex: none;
+  width: 110px;
+}
+.basket img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.basket h2 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.45px;
+}
+.basketModes,
+.basketTools {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.basketModes button {
+  font-size: 13px;
+  border: 1px solid var(--line);
+  padding: 9px 12px;
+  border-radius: 10px;
+}
+.basketModes [aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
+}
+.basketTools {
+  margin: 0 0 0 auto;
+  align-self: flex-start;
+  color: var(--gray);
+}
+.basketTools button {
+  padding: 5px;
+}
+.basketTools button:hover {
+  color: var(--accent);
+}
+.basket aside,
+.basketEmpty {
+  display: grid;
+  gap: 16px;
+}
+.basket aside p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.basket aside b {
+  white-space: nowrap;
+}
+.basket aside strong {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.basketEmpty {
+  margin-top: 28px;
+  justify-items: center;
+  padding: 60px 18px;
+  text-align: center;
+}
+@media (max-width: 860px) {
+  .basketLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}
+@media (max-width: 600px) {
+  .basket {
+    margin-top: 16px;
+  }
+  .basket article {
+    padding: 14px;
+    display: grid;
+    grid-template-columns: 18px 68px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .basket article > a {
+    width: 68px;
+  }
+  .basket h2 {
+    font-size: 15px;
+  }
+  .basketTools {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .basket .between {
+    flex-wrap: wrap;
+  }
+  .basketModes button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .pickStars {
+    --star: 34px;
+  }
+  .coverEditor .row {
+    flex-wrap: wrap;
+  }
+  .basket aside {
+    padding: 16px;
+  }
+}
+
+.myCategories {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.myCategories button {
+  border: 1px solid var(--line);
+  padding: 7px 15px;
+  background: var(--paper);
+  border-radius: 18px;
+  font-size: 13px;
+}
+.myCategories button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.changeCover {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  padding: 9px;
+  border-radius: 50%;
+  background: #191919bd;
+  color: #fff;
+}
+.changeCover:hover {
+  background: #191919;
+}
+@media (max-width: 780px) {
+  .myIntro h1 {
+    padding-right: 23px;
+  }
+  .changeCover {
+    top: 8px;
+    right: 8px;
+    padding: 7px;
+  }
+}
+
+.delivery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 16px;
+}
+.basket label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.basket select,
+.delivery input {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+  color: var(--ink);
+}
+.rentDates,
+.delivery p {
+  grid-column: 1/-1;
+}
+.rentDates summary {
+  padding: 8px 0;
+  cursor: pointer;
+  color: var(--accent);
+}
+.rentDates .calendar {
+  margin: 8px auto;
+  max-width: 390px;
+}
+.rentDates b {
+  color: var(--emerald-ink);
+}
+.grandTotal {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  font-size: 18px;
+}
+@media (min-width: 861px) {
+  .basket aside {
+    position: sticky;
+    top: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .basketItem {
+    padding: 14px;
+  }
+  .basketItem article {
+    padding: 0;
+  }
+  .delivery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
