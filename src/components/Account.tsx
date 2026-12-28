@@ -627,11 +627,10 @@ export function Team() {
         )}
       </p>
       <div className="teamGrid">
-        {state.team.map((m, i) => {
-          const Icon = [Code2, Server, PenTool][i];
+        {state.team.map((m) => {
           return (
             <article key={m.slot}>
-              <Icon size={34} />
+              <Code2 size={34} />
               <h2>{tr(m.name)}</h2>
               <p>{tr(m.department)}</p>
               <strong>{tr(m.role)}</strong>
@@ -671,6 +670,120 @@ export function Team() {
           );
         })}
       </div>
+
+      <div className="teamShowcase">
+        <article className="techCard techWide">
+          <h2>Proje Tanıtımı — Vitrin Kampüs</h2>
+          <p>
+            Vitrin Kampüs, yalnızca doğrulanmış <code>.edu.tr</code> üniversite
+            e-postalarına sahip öğrencilerin katılabildiği, kampüs içi ikinci el
+            satış ve günlük kiralama pazaryeridir. Öğrenciler ders kitaplarını,
+            elektronik cihazlarını, bisiklet veya kamp ekipmanlarını aynı ilanda
+            hem satılık hem günlük kiralık olarak listeleyebilir; yapay zeka
+            destekli görsel ilan asistanıyla saniyeler içinde ilan oluşturabilir
+            ve kampüs içindeki ortak noktalarda güvenle teslim alabilir.
+          </p>
+          <div className="techBadges">
+            <span>Canlı: vitrinkampus.vercel.app</span>
+            <span>Sadece .edu.tr + 6 Haneli OTP</span>
+            <span>Satış &amp; Günlük Kiralama</span>
+            <span>AI Fotoğraf Analizi &amp; Tutanak</span>
+          </div>
+        </article>
+
+        <article className="techCard">
+          <h3>Yapay Zeka Modelleri &amp; API</h3>
+          <ul>
+            <li>
+              <b>Uygulama İçi AI Analiz Modeli:</b> Groq API üzerinde{" "}
+              <code>qwen/qwen3.8-27b</code> çoklu görsel (Vision) modeli. Yüklenen
+              ürün fotoğraflarından marka, model, renk, kondisyon, ilan açıklaması
+              ve tahmini ikinci el TL satış/kira fiyatını otomatik üretir; ayrıca
+              kiralama teslim ve iade fotoğraflarını kıyaslayarak hasar raporu
+              hazırlar.
+            </li>
+            <li>
+              <b>Kodlama &amp; Geliştirme Sürecinde Kullanılan Modeller:</b>{" "}
+              <b>Gemini Neon</b> ve <b>Astra 6.3</b> — mimari tasarım, ön-yüz
+              bileşenleri, veritabanı şeması/RLS güvenliği, test doğrulama ve
+              canlı dağıtım aşamalarında aktif olarak kullanıldı.
+            </li>
+          </ul>
+        </article>
+
+        <article className="techCard">
+          <h3>Teknoloji Yığını &amp; Veritabanı</h3>
+          <ul>
+            <li>
+              <b>Ön Yüz &amp; Uygulama Çatısı:</b> Next.js 16.5 (App Router),
+              React 19, TypeScript 5.9, Tailwind CSS v4, Lucide Icons, Manrope
+              Variable, 8 dil desteği ve varsayılan koyu tema.
+            </li>
+            <li>
+              <b>Veritabanı &amp; Kimlik Doğrulama:</b> <b>Supabase</b>{" "}
+              (PostgreSQL, Row Level Security, RPC fonksiyonları,{" "}
+              <code>.edu.tr</code> DNS MX + 6 haneli OTP e-posta doğrulama ve
+              özel Storage bucket'ları) + yerel testler için <b>PGlite</b>.
+            </li>
+            <li>
+              <b>Yayın &amp; Sürüm Kontrolü:</b> <b>Vercel</b> (canlı barındırma
+              ve otomatik dağıtım) ve <b>GitHub</b> (<code>barissakca/vitrinkampus</code>).
+            </li>
+          </ul>
+        </article>
+
+        <article className="techCard">
+          <h3>Kullanılan API Anahtarları ve Güvenlik</h3>
+          <ul>
+            <li>
+              <code>GROQ_API_KEY</code> — Groq Vision (<code>qwen/qwen3.8-27b</code>)
+              sunucu tarafı görsel analiz ve hasar tutanağı çağrıları.
+            </li>
+            <li>
+              <code>NEXT_PUBLIC_SUPABASE_URL</code> &amp;{" "}
+              <code>NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY</code> — Supabase proje
+              bağlantısı ve oturum yönetimi.
+            </li>
+            <li>
+              <code>SUPABASE_SERVICE_ROLE_KEY</code> — Yalnızca sunucuda çalışan
+              yetkili RPC ve veritabanı işlemleri.
+            </li>
+            <li>
+              <code>IDENTITY_KEY</code> — HMAC-SHA256 tabanlı OTP oturum
+              imzalama ve şifreleme anahtarı.
+            </li>
+          </ul>
+          <small>
+            Gizli anahtarlar kaynak kodda tutulmaz; yalnızca Vercel Environment
+            Variables ve git-dışı <code>.env.local</code> üzerinden güvenli
+            biçimde yönetilir.
+          </small>
+        </article>
+
+        <article className="techCard">
+          <h3>Bütçe ve Ücret Durumu</h3>
+          <ul>
+            <li>
+              <b>Groq Vision API (qwen/qwen3.8-27b):</b> Ücretsiz (Free Tier —
+              geliştirici hız limitli)
+            </li>
+            <li>
+              <b>Supabase (PostgreSQL, Auth, Storage):</b> Ücretsiz (Free Plan)
+            </li>
+            <li>
+              <b>Vercel (Canlı Yayın, HTTPS &amp; CDN):</b> Ücretsiz (Hobby Plan)
+            </li>
+            <li>
+              <b>SMTP E-posta Gönderimi (Gmail App Password):</b> Ücretsiz
+            </li>
+            <li>
+              <b>GitHub (Kaynak Kod Deposu):</b> Ücretsiz
+            </li>
+          </ul>
+          <p className="techTotal">Toplam Proje Altyapı Maliyeti: 0 TL ($0)</p>
+        </article>
+      </div>
+
       <a href="/" className="btn orange">
         {tr("Vitrine dön")}
       </a>

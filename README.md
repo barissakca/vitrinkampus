@@ -1,88 +1,188 @@
 # Vitrin Kampüs
 
-**Sürüm 4.2** · [Yeni ilan sayfası](http://127.0.0.1:3000/ilan-ver) ayrı bir adres üzerinden açılır. Fotoğraftan otomatik doldurma, iki aşamalı görsel kontrol, telefonlarda model ve renk girişi ve sunucu ayarları için [ilan asistanı rehberine](ILAN-ASISTANI.md) bakın.
+## 1. Proje Özeti
 
-Öğrencilerin kampüste ikinci el ürün satabildiği ve günlük kiralama yapabildiği Next.js uygulaması. Hedef adres `vitrinkampus.barisaliakca.com.tr`. [Üçüncü sürüm raporu](TEMA-DIL.md) tema ve dil ayarlarını, [ikinci sürüm raporu](YENILIKLER.md) pazaryeri ve yönetim ekranlarını anlatır. V1 veritabanında önce migrations/002_market.sql dosyasını çalıştırın. Mevcut V2 ve V3 kurulumlarında mesajların okunma bilgisi için [003_chat.sql](migrations/003_chat.sql) dosyasını uygulayın. Mevcut kurulumlarda kişisel vitrin için [004_profile.sql](migrations/004_profile.sql) dosyasını çalıştırın. Mevcut veritabanlarında 004 sonrasında [005_storefront.sql](migrations/005_storefront.sql) dosyasını uygulayın. Tema ve dil seçenekleri için veritabanı değişikliği gerekmez.
+**Vitrin Kampüs**, yalnızca doğrulanmış `.edu.tr` üniversite e-posta adresine sahip öğrencilerin katılabildiği, kampüs içi ikinci el ürün satış ve günlük kiralama pazaryeridir.
 
-## Yerel sunum
+- **Canlı Web Sitesi:** https://vitrinkampus.vercel.app
+- **Ekip & Teknoloji Tanıtım Sayfası:** https://vitrinkampus.vercel.app/ekip
+- **Kaynak Kod Deposu:** https://github.com/barissakca/vitrinkampus
 
-Node.js 22.18 veya üzeri gerekir. Geliştirme Node.js 24 ile yapıldı. Mevcut çalışma klasöründe bağımlılıklar ve yerel demo ayarı hazır. Yeni kopyada PowerShell ile aşağıdaki komutları çalıştırın.
+### Temel Özellikler
+- **Üniversite E-postası (`.edu.tr`) + 6 Haneli OTP Girişi:** Parolasız doğrulama, DNS MX kaydı denetimi ile sahte alan adlarının engellenmesi ve e-posta ön ekinden otomatik kullanıcı adı ataması.
+- **Satış ve Günlük Kiralama:** Tek bir ilanda hem satış hem günlük kiralama seçeneği, tarih çakışma kontrolü, sepet/toplu ödeme simülasyonu ve kampüs içi serbest/hızlı teslimat noktası seçimi.
+- **Yapay Zeka Destekli İlan Asistanı ve Tutanak Kıyaslama:** Groq Vision (`qwen/qwen3.8-27b`) ile ürün fotoğraflarından marka, model, renk, kondisyon, açıklama ve tahmini TL fiyat önerisi; kiralamalarda teslim ve iade fotoğraflarının yapay zeka ile karşılaştırılması.
+- **Kampüs Keşif & Etkileşim:** Üniversite ve kategori filtreleme, kayıtlı aramalar, fiyat düşüşü takibi, `/araniyor` talep panosu, satıcı-alıcı mesajlaşması ve fiyat teklifi (pazarlık), 8 dil desteği, varsayılan koyu/açık tema ve yeni giriş yapan kullanıcılar için sağ altta interaktif Kampüs Rehberi maskotu.
 
-```powershell
-npm.cmd ci
-if (!(Test-Path .env.local)) {
-  (Get-Content .env.example).Replace('DEMO_MODE=false','DEMO_MODE=true') | Set-Content .env.local
-}
-npm.cmd run dev
-```
+---
 
-[Yerel vitrin](http://127.0.0.1:3000) ve [ekip](http://127.0.0.1:3000/ekip) sayfaları aynı uygulamadadır. `DEMO_MODE=true` yalnızca geliştirmede, Supabase URL'si boşken ve yerel adresle çalışır. Demo PGlite üzerinde PostgreSQL çalıştırır. Auth ve Storage servisleri için yerel taklit tabloları ve bellekte tutulan dosyalar kullanır. Sunucu yeniden başlatıldığında değişiklikler sıfırlanır. Gerçek bilgi veya öğrenci belgesi yüklemeyin.
+## 2. Teknoloji Yığını
 
-1. **Giriş yap** menüsünden **Yeni öğrenci** hesabını seçin. **Hesabım** içinde **Hesabı Doğrula (Demo Modu)** ile devam edin. Yönetici incelemesini denemek için bu düğmeyi kullanmadan örnek başvuru da gönderebilirsiniz.
-2. İkinci bir tarayıcı profilinde **Deniz K.** ile giriş yapın. **Hesabım → Yönetici paneli → Başvurular** sayfasında başvuruları, **Ekibimiz** sayfasında ekip kartlarını yönetin.
-3. Bir kiralama için **Cem U.** ile bisikleti seçin. Tek günlük kiralama için aynı güne iki kez tıklayın. **Ege A.** satıcı hesabından teslim fotoğrafı yükleyip teslimi işaretleyin. Cem ile iade fotoğrafını yükleyip işlemi tamamlayın. Ege'nin cüzdanını kontrol edin.
-4. Pazarlık için ilan içinden teklif gönderin. Satıcının mesaj kutusundan kabul edin. Alıcının mesajındaki **Teklifle devam et** düğmesi kabul edilen fiyatı uygular.
-
-## Toplu ödeme ve üniversite girişi
-
-005 sürümü kurulu bir proje için [006_basket.sql](migrations/006_basket.sql) dosyasını çalıştırın. 006 kuruluysa uygulamayı güncellemeden önce [007_discovery.sql](migrations/007_discovery.sql) dosyasını çalıştırın. Temiz kurulumda schema.sql yeterli. Ödeme simülasyonu seçili ürünlerin hepsini tek veritabanı işleminde onaylar. Tutarlar kuruş cinsinden karşılaştırılır. Satıcı, tarih, buluşma noktası, teslim ve iade takibi her siparişe aittir. Ortak ödeme numarası alıcının siparişlerinde görünür. Gerçek para çekilmez.
-
-Canlı giriş parolasızdır. Kayıtta ve her yeni oturumda .edu.tr e-posta adresi ve tek kullanımlık kod istenir. Sunucu, e-posta alanının MX kaydını kontrol eder. Barındırma ortamında DNS sorgularına izin verin. Bir posta kutusuna erişim aktif öğrencilik kanıtı sayılmaz. Öğrenci belgesi ve yönetici incelemesi devam eder. Önceden açık oturumlar için yeniden kod gerekir.
-
-Yerel örnek hesaplar yalnızca geliştirme modunda, DEMO_MODE=true ve Supabase bağlantısı yokken açıktır. Bu modda kod gönderilmez. Test için ayrı bir Supabase projesi ve size ait posta kutusu kullanın.
-
-Gerçek üniversite adreslerine gönderim için Supabase Auth içindeki SMTP ayarlarını etkinleştirin. Örneğin Resend'de bir gönderici alanını doğrulayın ve [Resend SMTP bilgilerini](https://resend.com/docs/send-with-smtp) Supabase'e girin. SMTP parolasını istemciye veya Git'e eklemeyin. Gönderen adresi doğrulanan alan adında olmalıdır. Sağlayıcıda gönderim ve doğrulama hız sınırlarını ayarlayın. Uygulamanın işlem belleğindeki sınırları sunucular arasında paylaşılmaz.
-
-## Supabase bağlantısı
-
-1. Bu uygulama için ayrılmış **yeni ve boş** bir Supabase projesinde SQL Editor ile [schema.sql](schema.sql) dosyasını bir defa çalıştırın. Dosya tek işlem içerir. Tekrar çalıştırılacak bir güncelleme betiği değildir. Mevcut başka uygulamaların Auth kullanıcılarıyla paylaşmayın. `src/server/local.sql` ve `seed.sql` sadece yerel testler içindir.
-2. Supabase Auth içinde e-posta sağlayıcısını ve **Confirm email** ayarını açın. **Magic link or OTP** ve **Confirm sign up** şablonlarının ikisine de [kod şablonunu](docs/kampus-kod.html) yerleştirin. Kod uzunluğunu 6 hane, geçerliliği 600 saniye, tekrar gönderim aralığını en az 60 saniye yapın. Site URL alanına uygulama adresini girin. [Supabase e-posta kodları](https://supabase.com/docs/guides/auth/auth-email-passwordless) ve [SMTP ayarları](https://supabase.com/docs/guides/auth/auth-smtp) kurulum ayrıntılarını açıklar.
-3. [.env.example](.env.example) değişkenlerini yerel çalışmada `.env.local` içine, dağıtımda sunucunun gizli ortam ayarlarına tanımlayın. `NEXT_PUBLIC_SITE_URL` tarayıcıdaki kökenle birebir aynı olmalı, sonunda eğik çizgi bulunmamalı. Yerelde `http://127.0.0.1:3000`, hedef sunucuda `https://vitrinkampus.barisaliakca.com.tr` kullanın.
-4. `DEMO_MODE=false` yapın. `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` ve `SUPABASE_SERVICE_ROLE_KEY` değerlerini aynı projeden alın. Servis anahtarı yalnızca sunucuda kalır. `IDENTITY_KEY` için 32 rastgele baytı 64 onaltılık karakter halinde üretin. Anahtarı güvenle yedekleyin. Değiştirmeden önce şifreli kayıtları yeni anahtara taşıyın.
-
-```powershell
-node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
-```
-
-5. Groq analizleri için `GROQ_API_KEY` ve hesabın desteklediği çoklu görsel girişli `GROQ_VISION_MODEL` değerini yapılandırın. Varsayılan seçim [Groq görsel model belgesine](https://console.groq.com/docs/vision) göre `qwen/qwen3.8-27b`. Anahtar yokken manuel ilan oluşturma ve tutanak fotoğrafları çalışır.
-6. E-posta doğrulaması tamamlanmış güvenilir ilk yöneticinin kullanıcı UUID'sini Auth ekranından alın. Aşağıdaki örnekteki sıfırlı UUID'yi bu değerle değiştirerek SQL Editor üzerinde çalıştırın. Yöneticinin kendi başvurusuna onay vermesi engellenmiştir. Yönetici ataması otomatik öğrenci doğrulaması sağlamaz. Yönetici için de pazara erişim isteniyorsa ikinci bir güvenilir yönetici ilk başvuruyu incelemelidir.
-
-```sql
-update public.profiles p set admin=true
-from auth.users u
-where p.id=u.id and u.email_confirmed_at is not null
-  and u.id='00000000-0000-0000-0000-000000000000'::uuid
-returning p.id, p.university_domain;
-```
-
-7. Ortamı ayarladıktan sonra `npm run build` ve `npm start` ile Node.js sunucusunu çalıştırın. HTTPS ve alan adı yönlendirmesini yapılandırın. Kamera için HTTPS veya localhost gereklidir. Yüklemeler Next.js sunucusundan geçtiği için sunucu ve ters vekil istek limitlerinin 20 MB dosya ve form ek yükünü karşılaması gerekir.
-
-## Doğrulama
-
-- `npm run check` TypeScript denetimini çalıştırır.
-- `npm test` yeni bir bellek veritabanı kurup SQL davranışını sınar.
-- `npm run test:browser` temiz bir yerel demo ve kurulu Chrome gerektirir. Yalnızca yerel örnek hesaplarla kullanın. Demo verilerini değiştirir. Sonuç görselleri `test-results/` dizinine yazılır. Sonrasında demoyu yeniden başlatın.
-
-## Kod haritası
-
-| Dizin veya dosya | İçerik |
+| Katman | Teknolojiler |
 | --- | --- |
-| `src/app` | Ana sayfa, ekip sayfası, stil ve uygulama simgesi |
-| `src/app/api` | Oturum, pazar, özel medya ve Groq sunucu rotaları |
-| `src/components` | Vitrin, hesap, kamera, takvim, sipariş ve sohbet arayüzleri |
-| `src/lib/common.ts` | E-posta, kimlik kontrolü, tarih, fiyat ve veri tipleri |
-| `src/server` | Supabase istemcisi, kimlik şifreleme, yükleme denetimi ve yerel demo |
-| `schema.sql` | Tablolar, roller, tetikleyici, erişim politikaları ve işlem fonksiyonu |
-| `public` | Bu proje için üretilmiş kapak kolajı ve sekiz ilan görseli |
-| `tests` | PostgreSQL ve Chrome senaryoları |
+| **Ön Yüz & Çatı** | Next.js `16.5.1` (App Router, `--webpack`), React `19.2`, TypeScript `5.9`, Tailwind CSS `v4`, Lucide React, Manrope Variable |
+| **Veritabanı & Depolama** | **Supabase** (PostgreSQL, Row Level Security / RLS, PL/pgSQL RPC fonksiyonları, özel Storage bucket'ları) · Yerel demo/test için **PGlite** |
+| **Kimlik Doğrulama & E-posta** | Supabase Auth (6 haneli Email OTP) + HMAC-SHA256 oturum doğrulama (`vk-otp`) + Custom SMTP (Gmail App Password / Resend) |
+| **Uygulama İçi Yapay Zeka** | **Groq API** (`groq-sdk`) — **`qwen/qwen3.8-27b`** Vision modeli |
+| **Geliştirme Süreci AI Modelleri** | **Gemini Neon** ve **Astra 6.3** |
+| **Doğrulama & Görsel İşleme** | Zod `v4`, Sharp `0.34`, Playwright Core, Node.js yerleşik test runner (`node:test`) |
+| **Barındırma & Sürüm Kontrolü** | **Vercel** (Hobby / Ücretsiz) & **GitHub** |
 
+---
 
-## Kampüste arama ve talepler
+## 3. Gereksinimler
 
-Üniversite filtresinin kaynağı [e-Devlet üniversite dizini](https://www.turkiye.gov.tr/universite-hizmet-listesi) ve eklenen Millî Savunma Üniversitesidir. [Eşleme dosyası](src/lib/universities.ts) e-posta doğrulamasından bağımsızdır. Yeni yerleşke adları ilanlardan gelir. Teslim noktaları sipariş oluşturulurken ve ödeme onaylanırken kontrol edilir.
+- **Node.js:** `>= 22.18.0` (geliştirme ve doğrulama Node.js 24 ile yapıldı)
+- **npm:** `>= 10`
+- **Canlı mod için:** Ücretsiz bir **Supabase** projesi, **Groq API** anahtarı (isteğe bağlı, AI özellikleri için) ve **SMTP** bağlantısı (Gmail Uygulama Şifresi veya Resend)
+- **Yerel demo modu için:** Ek veritabanı kurulumu gerekmez (PGlite bellek içinde çalışır)
 
-Bildirim zili, hesapta kayıtlı kriterlerle eşleşen yeni aktif ilanları, favoriye ekleme veya takibi yeniden açma fiyatının altına inen ürünleri ve açık taleplere verilen önerileri gösterir. Güncel sonuçlar oturum açıkken yenilenir. Okundu kayıtları hesapta tutulur. İlan kapanınca ilgili eşleşme listeden kalkar. Bildirimler için e-posta hizmeti gerekmez.
+---
 
-Aranıyor panosuna /araniyor yolundan erişilir. Hesap başına 20 arama, 5 açık talep, günde 10 yeni talep ve satıcı başına aynı talebe 3 öneri sınırı vardır. Şikâyetler yönetici panelinden gerekçeli olarak sonuçlandırılır.
+## 4. Kurulum Adımları
 
-Yerel sunucu çalışırken Chrome akışını **node tests/discovery-browser.mjs** ile sınayın. Test, canlı demo durumunu yalnızca okur ve senaryolar için ayrı bellek içi veritabanı kullanır.
+```bash
+# 1. Depoyu klonlayın veya zip dosyasını açıp proje klasörüne girin
+cd vitrinkampus
+
+# 2. Bağımlılıkları yükleyin
+npm ci
+# (veya npm install)
+
+# 3. Örnek ortam dosyasını kopyalayın
+cp .env.example .env.local
+```
+
+> **Windows PowerShell için hızlı demo kurulumu:**
+> ```powershell
+> npm.cmd ci
+> (Get-Content .env.example).Replace('DEMO_MODE=false','DEMO_MODE=true') | Set-Content .env.local
+> npm.cmd run dev
+> ```
+
+---
+
+## 5. Ortam Değişkenleri (`.env.example`)
+
+| Değişken | Zorunluluk | Açıklama ve Nereden Alınır? |
+| --- | --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Canlıda zorunlu | Uygulamanın tam adresi (sonda `/` olmadan). Yerelde `http://127.0.0.1:3000`, canlıda `https://vitrinkampus.vercel.app`. |
+| `NEXT_PUBLIC_SUPABASE_URL` | Canlıda zorunlu | Supabase Dashboard → **Project Settings → API → Project URL**. |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Canlıda zorunlu | Supabase Dashboard → **Project Settings → API Keys → Publishable key**. |
+| `SUPABASE_SERVICE_ROLE_KEY` | Canlıda zorunlu | Supabase Dashboard → **Project Settings → API Keys → Secret (`service_role`) key**. Yalnızca sunucuda kalır, istemciye gönderilmez. |
+| `IDENTITY_KEY` | Canlıda zorunlu | 32 rastgele baytın 64 hex karakterlik hali (OTP oturum imzalama ve şifreleme). Üretmek için: `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` |
+| `GROQ_API_KEY` | İsteğe bağlı | [console.groq.com](https://console.groq.com) üzerinden alınan API anahtarı. Boş bırakılırsa manuel ilan oluşturma normal çalışır, AI asistanı gizlenir. |
+| `GROQ_VISION_MODEL` | İsteğe bağlı | Çoklu görsel girişli Groq modeli. Varsayılan: `qwen/qwen3.8-27b`. |
+| `DEMO_MODE` | Geliştirme | `true` yapıldığında ve `NEXT_PUBLIC_SUPABASE_URL` boşken uygulama yerel PGlite veritabanı ve örnek verilerle çalışır. Canlıda mutlaka `false` olmalıdır. |
+| `NEXT_PUBLIC_DATA_CONTROLLER` | İsteğe bağlı | KVKK metninde gösterilecek veri sorumlusu adı. |
+| `NEXT_PUBLIC_PRIVACY_CONTACT` | İsteğe bağlı | KVKK gizlilik iletişim adresi. |
+
+---
+
+## 6. Veritabanı Kurulumu
+
+### A) Yeni Supabase Projesi (Canlı Kurulum)
+1. Supabase üzerinde boş bir proje oluşturun.
+2. **SQL Editor** ekranında kök dizindeki [schema.sql](schema.sql) dosyasını tek seferde çalıştırın. Bu dosya tüm tabloları, `.edu.tr` trigger'ını (`sync_student`), RLS politikalarını, Storage bucket'larını (`student-docs`, `market-media`, `order-proof`) ve RPC fonksiyonlarını (`market`, `discovery`, `pay_basket`, `save_profile`, `inbox_status`) kurar.
+3. Mevcut eski sürümlerden geçiş için `migrations/002_market.sql` – `migrations/007_discovery.sql` dosyaları sırayla uygulanabilir.
+4. **Supabase Auth Ayarları:**
+   - **Authentication → Providers → Email:** `Confirm email` açık, **Email OTP length = `6`**, **Email OTP expiration = `600`** saniye.
+   - **Authentication → Emails → SMTP Settings:** Custom SMTP (örn. Gmail App Password veya Resend) yapılandırın.
+   - **Authentication → Emails → Templates:** **Confirm sign up** ve **Magic link or OTP** şablonlarına [docs/kampus-kod.html](docs/kampus-kod.html) içeriğini kaydedin.
+   - **Authentication → URL Configuration:** `Site URL` alanına uygulama adresinizi (`https://vitrinkampus.vercel.app`) yazın.
+5. *(İsteğe bağlı)* Örnek katalog verileri için `src/server/seed.sql` içindeki örnek satıcı ve 8 örnek ilan referans alınabilir.
+
+### B) Yerel Bellek İçi Demo (PGlite)
+`.env.local` içinde `DEMO_MODE=true` ve `NEXT_PUBLIC_SUPABASE_URL=` (boş) olduğunda sunucu başlarken `schema.sql`, `src/server/local.sql` ve `src/server/seed.sql` dosyalarını otomatik olarak bellek içi PGlite veritabanına yükler.
+
+---
+
+## 7. Çalıştırma (Geliştirme Modu)
+
+```bash
+npm run dev
+```
+
+Uygulama varsayılan olarak **http://127.0.0.1:3000** adresinde açılır. Farklı bir portta çalıştırmak için:
+
+```bash
+npx next dev --webpack --hostname localhost --port 3131
+```
+
+---
+
+## 8. Build / Derleme (Üretim)
+
+```bash
+npm run build
+npm start
+```
+
+> Not: `@electric-sql/pglite` ve `sharp` uyumluluğu için `build` ve `dev` komutları Next.js 16 `--webpack` bayrağıyla yapılandırılmıştır.
+
+---
+
+## 9. Deploy (Vercel Canlı Yayın)
+
+Proje **GitHub → Vercel** otomatik CI/CD hattıyla **https://vitrinkampus.vercel.app** adresinde yayınlanmaktadır:
+
+1. Vercel panelinden `barissakca/vitrinkampus` GitHub deposunu **Import** edin (Framework: Next.js, Root Directory: `./`).
+2. **Settings → Environment Variables** bölümüne `.env.example` tablosundaki üretim değişkenlerini (`DEMO_MODE=false`, `NEXT_PUBLIC_SITE_URL=https://vitrinkampus.vercel.app`, Supabase URL/anahtarları, `IDENTITY_KEY`, `GROQ_API_KEY`, `GROQ_VISION_MODEL=qwen/qwen3.8-27b`) ekleyin.
+3. **Deploy** edin. `main` dalına yapılan her `git push` otomatik olarak yeni üretim sürümünü derleyip yayınlar.
+
+---
+
+## 10. Test ve Doğrulama
+
+```bash
+# TypeScript tip kontrolü
+npm run check
+
+# Birim ve PostgreSQL (PGlite) entegrasyon testleri (32 test)
+npm test
+```
+
+- `npm run check` (`tsc --noEmit`): Tüm TypeScript dosyalarını sıfır hata ile doğrular.
+- `npm test` (`node --test tests/*.test.mjs`): E-posta/MX kontrolü, OTP oturum güvenliği, toplu sepet ödemesi, mesaj gizliliği, AI inceleme kuralları, çoklu dil sözlüğü, ilan taslağı ve profil/vitrin yetkilerini kapsayan **32 otomatik testi** çalıştırır.
+- Ek olarak yerel demo çalışırken Playwright tabanlı uçtan uca tarayıcı testleri (`npm run test:browser`, `npm run test:languages`, `npm run test:editor`) çalıştırılabilir.
+
+---
+
+## 11. YZ Destekli Geliştirme, Kural & Prompt Dosyaları
+
+Projenin geliştirilmesinde **Gemini Neon** ve **Astra 6.3** modelleri birlikte kullanılmıştır. Depoda bulunan YZ kural, prompt ve teknik tasarım belgeleri:
+- [AGENTS.md](AGENTS.md) — Next.js 16 ajan çalışma kuralları
+- [ILAN-ASISTANI.md](ILAN-ASISTANI.md) — Görsel ilan asistanı tasarımı ve halüsinasyon azaltma ilkeleri
+- [src/app/api/ai/route.ts](src/app/api/ai/route.ts) — Groq Vision (`qwen/qwen3.8-27b`) ilan analizi ve teslim/iade hasar tutanağı sistem promptları
+- [TEMA-DIL.md](TEMA-DIL.md), [YENILIKLER.md](YENILIKLER.md), [PERFORMANS.md](PERFORMANS.md), [RAPOR.md](RAPOR.md) — Sürüm, performans ve mimari raporları
+
+---
+
+## 12. Bilinen Sorunlar ve Kısıtlar
+
+- **Ödeme Simülasyonu:** Gerçek banka/sanal POS entegrasyonu yerine akademik proje kapsamında güvenli ödeme havuzu ve bakiye simülasyonu kullanılmaktadır; gerçek para çekilmez.
+- **Bellek İçi Hız Sınırı (Rate Limit):** `src/server/core.ts` içindeki istek sınırlayıcı sunucu belleğinde (`globalThis`) tutulur; çoklu serverless instance arasında paylaşılmaz (kalıcı hız sınırları Supabase Auth katmanında da uygulanır).
+- **SMTP Sağlayıcısı:** Sunum aşamasında ücretsiz Gmail Uygulama Şifresi SMTP kullanılmıştır; yüksek hacimli üretim kullanımında özel alan adı doğrulamalı kurumsal bir SMTP sağlayıcısına (örn. Resend) geçilmesi gerekir.
+- **Groq Ücretsiz Katman Kotası:** Groq API ücretsiz geliştirici katmanında dakika/günlük hız limitleri bulunur; limit aşımında uygulama kullanıcıya dostça uyarı verip manuel ilan girişine izin verir.
+- **Yerel Demo Kalıcılığı:** `DEMO_MODE=true` modunda PGlite ve yüklenen dosyalar bellekte tutulduğundan sunucu yeniden başladığında sıfırlanır.
+
+---
+
+## 13. Bütçe ve Kaynaklar
+
+Projenin tamamı ücretsiz katmanlar kullanılarak **0 TL (\$0)** maliyetle canlıya alınmıştır:
+- **Vercel (Hobby):** Ücretsiz
+- **Supabase (Free Tier — PostgreSQL, Auth, Storage):** Ücretsiz
+- **Groq Vision API (`qwen/qwen3.8-27b` Free Tier):** Ücretsiz
+- **Gmail SMTP (Uygulama Şifresi):** Ücretsiz
+- **GitHub:** Ücretsiz
+
+---
+
+## 14. Ekip ve İş Bölümü
+
+| Ad Soyad | Bölüm / Görev | Sorumluluklar |
+| --- | --- | --- |
+| **Barış Ali AKÇA** | Ön-Yüz Yazılım Geliştirme | Vitrin arayüzü, ana sayfa hero slider, koyu/açık tema ve 8 dil desteği, ilan verme & AI asistan entegrasyonu, Supabase/Vercel canlı dağıtım |
+| **Burak Göktuğ OKSUN** | Ön-Yüz Yazılım Geliştirme | Filtreleme & keşif arayüzleri, kampüste teslim noktası ve aranıyor panosu bileşenleri, kullanıcı deneyimi testleri ve hata ayıklama |
+| **Ahmet Behiç YAĞCI** | Ön-Yüz Yazılım Geliştirme | Hesabım / satıcı vitrini, sepet ve sipariş/kiralama akışı arayüzleri, mesajlaşma ekranı, rehber maskot ve dokümantasyon |
