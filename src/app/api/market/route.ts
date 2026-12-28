@@ -170,7 +170,6 @@ const actions = [
   "finish",
   "rate",
   "identity",
-  "onboarding",
 ] as const;
 const personName = z
   .string()
@@ -304,48 +303,6 @@ export async function POST(req: Request) {
     if (action === "seen")
       return inboxStatus(id, z.array(z.uuid()).min(1).max(100).parse(d.ids));
     if (action === "profile") return rpc(id, action, profile.parse(d));
-    if (action === "onboarding") {
-      const parsed = z
-        .string()
-        .trim()
-        .regex(/^[a-zA-Z0-9_]{3,24}$/)
-        .safeParse(d.nickname);
-      if (!parsed.success)
-        throw new Problem(
-          "Kullanıcı adı 3–24 karakter olmalı; sadece harf, rakam ve alt çizgi (_) kullanabilirsin.",
-        );
-      const nick = parsed.data;
-      if (demo) {
-        try {
-          await (
-            await local()
-          ).query(
-            "update profiles set nickname=$1, display_name=$1, status='verified' where id=$2",
-            [nick, id],
-          );
-        } catch (err: unknown) {
-          if (
-            err &&
-            typeof err === "object" &&
-            "code" in err &&
-            err.code === "23505"
-          )
-            throw new Problem("Bu kullanıcı adı zaten kullanılıyor.");
-          throw err;
-        }
-        return {};
-      }
-      const { error } = await service()
-        .from("profiles")
-        .update({ nickname: nick, display_name: nick, status: "verified" })
-        .eq("id", id);
-      if (error) {
-        if (error.code === "23505")
-          throw new Problem("Bu kullanıcı adı zaten kullanılıyor.");
-        throw new Problem("Kullanıcı adı kaydedilemedi.");
-      }
-      return {};
-    }
     if (action === "identity") {
       const data = identity.parse(d);
       return rpc(id, action, {

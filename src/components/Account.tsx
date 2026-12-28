@@ -22,14 +22,14 @@ import {
   Server,
 } from "lucide-react";
 import { useCampus, request, values, command } from "./context";
-import { fileUrl, edu, validTC, type Application } from "@/lib/common";
+import { fileUrl, edu, type Application } from "@/lib/common";
 import { Avatar, ProfileEditor } from "./Shop";
 import { Media } from "./Media";
 import { Orders } from "./Transactions";
 export function Login() {
   const { t: tr } = useLanguage();
 
-  const { state, run, refresh, close, open, notify, busy } = useCampus(),
+  const { state, run, refresh, close, notify, busy } = useCampus(),
     [signup, setSignup] = useState(false),
     [email, setEmail] = useState(""),
     [waiting, setWaiting] = useState(false),
@@ -49,12 +49,6 @@ export function Login() {
         return;
       }
       await refresh();
-      const fresh = await request("market");
-      if (fresh?.me && fresh.me.status !== "verified") {
-        open("profile");
-        notify(tr("Hoş geldin! Başlamak için kullanıcı adını belirle."));
-        return;
-      }
       close();
       notify(tr("Hoş geldin! Hesabını Hesabım bölümünden yönetebilirsin."));
     });
@@ -186,56 +180,6 @@ export function Login() {
           : tr("Yeni misin? Hesap oluştur")}
       </button>
     </form>
-  );
-}
-function Identity() {
-  const { t: tr } = useLanguage();
-  const { refresh, notify, run, busy } = useCampus();
-  return (
-    <div className="stack">
-      <h3>{tr("Kullanıcı adını belirle")}</h3>
-      <p>
-        {tr(
-          "Vitrin Kampüs'te diğer öğrencilerin göreceği kullanıcı adını seç ve hemen başla.",
-        )}
-      </p>
-      <form
-        className="stack"
-        onSubmit={(e) => {
-          e.preventDefault();
-          const d = values(e.currentTarget);
-          const nick = (d.nickname || "").trim();
-          if (!/^[a-zA-Z0-9_]{3,24}$/.test(nick))
-            return notify(
-              tr(
-                "Kullanıcı adı 3–24 karakter olmalı; sadece harf, rakam ve alt çizgi (_) kullanabilirsin.",
-              ),
-            );
-          run(async () => {
-            await command("onboarding", { nickname: nick });
-            await refresh();
-            notify(tr("Hoş geldin! Hesabın hazır."));
-          });
-        }}
-      >
-        <label>
-          {tr("Kullanıcı adı")}
-          <input
-            autoFocus
-            required
-            name="nickname"
-            minLength={3}
-            maxLength={24}
-            pattern="[a-zA-Z0-9_]{3,24}"
-            placeholder="ornek_ogrenci"
-            autoComplete="username"
-          />
-        </label>
-        <button className="btn orange" disabled={busy}>
-          {tr("Kaydet ve devam et")}
-        </button>
-      </form>
-    </div>
   );
 }
 export function Account() {
@@ -375,8 +319,6 @@ function Showcase() {
         <section className="myContent">
           {me.suspended ? (
             <p className="warning">{tr("Hesabın askıya alındı.")}</p>
-          ) : !verified ? (
-            <Identity />
           ) : tab === "edit" ? (
             <>
               <ProfileEditor done={() => setTab("list")} />

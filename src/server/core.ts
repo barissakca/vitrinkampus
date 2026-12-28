@@ -43,11 +43,17 @@ export async function handle(req: Request, run: () => Promise<unknown>) {
       throw new Problem("Demo yalnızca yerel erişime açık.");
     if (req.method === "POST") {
       const origin = req.headers.get("origin");
+      const reqHost =
+        req.headers.get("x-forwarded-host") || req.headers.get("host");
+      let sameHost = false;
+      try {
+        sameHost = !!origin && !!reqHost && new URL(origin).host === reqHost;
+      } catch {}
       if (
         !origin ||
         (demo
-          ? new URL(origin).host !== req.headers.get("host")
-          : origin !== process.env.NEXT_PUBLIC_SITE_URL)
+          ? !sameHost
+          : origin !== process.env.NEXT_PUBLIC_SITE_URL && !sameHost)
       )
         throw new Problem("Site adresini kontrol edin.");
     }
