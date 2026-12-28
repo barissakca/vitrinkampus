@@ -20,7 +20,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }) {
   const jar = await cookies();
-  const theme = jar.get("vk-theme")?.value === "dark" ? "dark" : "light",
+  const theme = jar.get("vk-theme")?.value === "light" ? "light" : "dark",
     lang = validLocale(jar.get("vk-language")?.value);
   return (
     <html lang={languageTag(lang)} data-theme={theme}>

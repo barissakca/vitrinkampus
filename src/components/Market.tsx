@@ -70,6 +70,50 @@ const icons = [
   Shirt,
   Shapes,
 ];
+const heroSlides = ["/campus.webp", "/campus-2.webp", "/campus-3.webp"];
+
+function HeroMedia() {
+  const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    if (paused) return;
+    const t = setInterval(
+      () => setIndex((i) => (i + 1) % heroSlides.length),
+      4500,
+    );
+    return () => clearInterval(t);
+  }, [paused]);
+  return (
+    <>
+      {heroSlides.map((src, i) => (
+        <img
+          key={src}
+          src={src}
+          alt=""
+          className={i === index ? "heroSlide active" : "heroSlide"}
+          fetchPriority={i === 0 ? "high" : undefined}
+          aria-hidden={i !== index}
+        />
+      ))}
+      <span
+        className="heroDots"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+      >
+        {heroSlides.map((src, i) => (
+          <button
+            key={src}
+            type="button"
+            aria-label={`Slayt ${i + 1}`}
+            aria-current={i === index ? "true" : undefined}
+            onClick={() => setIndex(i)}
+          />
+        ))}
+      </span>
+    </>
+  );
+}
+
 const labels = ["Tüm İlanlar", ...categories];
 const blank: State = {
   comments: [],
@@ -786,7 +830,7 @@ export default function Market({
         )}
         {home && !query && !category && !saved && !filter.product_type && (
           <section className="hero">
-            <img src="/campus.webp" alt="" fetchPriority="high" />
+            <HeroMedia />
             <div>
               <h1>
                 {tr("Kampüste al, sat,")}{" "}
