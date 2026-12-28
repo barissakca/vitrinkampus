@@ -81,7 +81,7 @@ export function PreferenceProvider({
   };
   const toggle = () => {
     const next = theme === "light" ? "dark" : "light";
-    remember("vk-theme", next);
+    remember("vk-theme-v2", next);
     setTheme(next);
   };
   return (
