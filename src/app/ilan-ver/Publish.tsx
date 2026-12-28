@@ -250,8 +250,13 @@ function Editor({ verified, item }: { verified: boolean; item?: Listing }) {
               notes: "",
               course: "",
               campus: "",
-              points: places,
               ...info,
+              points:
+                (info.points || [])
+                  .map((p) => p.trim())
+                  .filter(Boolean).length > 0
+                  ? (info.points || []).map((p) => p.trim()).filter(Boolean)
+                  : [places[0]],
             },
             product_type: type,
             title: data.title.trim(),

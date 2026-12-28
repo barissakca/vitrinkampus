@@ -172,3 +172,91 @@ export function reviewListing(
     rent: priced ? a.rent : null,
   };
 }
+
+const fullGrade = z
+  .union([
+    z.literal(4),
+    z.literal(6),
+    z.literal(8),
+    z.literal(9),
+    z.literal(10),
+    z.string().regex(/^(?:4|6|8|9|10)$/).transform(Number),
+  ])
+  .nullable()
+  .catch(null);
+
+const smartProposal = z.object({
+  kind: z.enum(["phone", "other", "unclear"]).catch("other"),
+  category: text(50),
+  product_type: text(70),
+  brand: text(70),
+  model: text(80),
+  color: text(40),
+  size: text(32),
+  title: text(100),
+  description: text(2000),
+  analysis: text(1500),
+  condition: fullGrade,
+  sale: amount,
+  rent: amount,
+});
+
+const clean = (s: string) => (s && !invalid.test(s) ? s.trim() : "");
+
+export function parseListingObservation(
+  raw: unknown,
+  categories: readonly string[],
+) {
+  const a = smartProposal.parse(raw);
+  const empty = {
+    category: "",
+    product_type: "",
+    brand: "",
+    model: "",
+    color: "",
+    size: "",
+    title: "",
+    description: "",
+    analysis: "",
+    sale: null,
+    rent: null,
+    condition: null,
+  };
+  const brand = clean(a.brand);
+  const model = clean(a.model);
+  const color = clean(a.color);
+  const size = clean(a.size);
+  const isPhone =
+    a.kind === "phone" ||
+    [a.title, a.product_type, a.model].some((s) => phonePattern.test(s));
+  const category = categories.includes(a.category)
+    ? a.category
+    : isPhone
+      ? "Elektronik"
+      : "";
+  const product_type =
+    clean(a.product_type) || (isPhone ? "Cep telefonu" : "");
+  if (a.kind === "unclear" && !brand && !model && !product_type) {
+    return { ...empty, review: "unclear" as const };
+  }
+  const finalCategory = category || "Diğer";
+  const finalType = product_type || clean(a.title) || "Ürün";
+  const builtTitle =
+    clean(a.title) ||
+    [brand, model, finalType].filter(Boolean).join(" ").slice(0, 100);
+  return {
+    review: "item" as const,
+    category: finalCategory,
+    product_type: finalType,
+    brand,
+    model,
+    color,
+    size,
+    condition: a.condition,
+    title: builtTitle.slice(0, 100),
+    description: clean(a.description),
+    analysis: clean(a.analysis),
+    sale: a.sale,
+    rent: a.rent,
+  };
+}

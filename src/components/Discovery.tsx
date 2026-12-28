@@ -239,7 +239,7 @@ export function EditorExtras({
   set: (v: Details) => void;
 }) {
   const { state } = useCampus();
-  const points = info.points || places;
+  const points = info.points ?? [];
   const examples = Array.from(
     new Set(
       state.items
@@ -327,28 +327,44 @@ export function EditorExtras({
             <option key={x}>{x}</option>
           ))}
         </datalist>
-        <small>Ev adresi paylaşma. Buluşabileceğin ortak noktaları seç.</small>
+        <label>
+          Teslimat noktası
+          <input
+            placeholder="Örn. Mühendislik Fakültesi Önü veya aşağıdan seç"
+            maxLength={80}
+            value={points[0] || ""}
+            onChange={(e) =>
+              set({
+                ...info,
+                points: e.target.value ? [e.target.value] : [],
+              })
+            }
+          />
+        </label>
+        <small>
+          Ev adresi paylaşma. Teslimat noktasını kendin yazabilir veya aşağıdan
+          hızlıca seçebilirsin.
+        </small>
         <div className="vkPoints">
-          {places.map((p) => (
-            <button
-              type="button"
-              key={p}
-              aria-pressed={points.includes(p)}
-              onClick={() =>
-                set({
-                  ...info,
-                  points: points.includes(p)
-                    ? points.length === 1
-                      ? points
-                      : points.filter((x) => x !== p)
-                    : [...points, p],
-                })
-              }
-            >
-              {points.includes(p) ? "✓ " : ""}
-              {p}
-            </button>
-          ))}
+          {places.map((p) => {
+            const active = (points[0] || "").trim() === p;
+            return (
+              <button
+                type="button"
+                key={p}
+                aria-pressed={active}
+                onClick={() =>
+                  set({
+                    ...info,
+                    points: [p],
+                  })
+                }
+              >
+                {active ? "✓ " : ""}
+                {p}
+              </button>
+            );
+          })}
         </div>
       </fieldset>
     </>

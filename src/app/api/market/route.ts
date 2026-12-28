@@ -327,7 +327,7 @@ export async function POST(req: Request) {
         d.details = z
           .object({
             campus: campusName,
-            points: z.array(z.enum(places)).min(1).max(3),
+            points: z.array(short.min(2).max(80)).min(1).max(3),
             ...(d.category === "Kitap" ? book : {}),
           })
           .parse(d.details);
