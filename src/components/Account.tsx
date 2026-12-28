@@ -29,7 +29,7 @@ import { Orders } from "./Transactions";
 export function Login() {
   const { t: tr } = useLanguage();
 
-  const { state, run, refresh, close, notify, busy } = useCampus(),
+  const { state, run, refresh, close, open, notify, busy } = useCampus(),
     [signup, setSignup] = useState(false),
     [email, setEmail] = useState(""),
     [waiting, setWaiting] = useState(false),
@@ -49,6 +49,12 @@ export function Login() {
         return;
       }
       await refresh();
+      const fresh = await request("market");
+      if (fresh?.me && fresh.me.status !== "verified") {
+        open("profile");
+        notify(tr("Hoş geldin! Başlamak için kullanıcı adını belirle."));
+        return;
+      }
       close();
       notify(tr("Hoş geldin! Hesabını Hesabım bölümünden yönetebilirsin."));
     });
@@ -184,104 +190,51 @@ export function Login() {
 }
 function Identity() {
   const { t: tr } = useLanguage();
-
-  const { state, refresh, notify, run } = useCampus(),
-    [doc, setDoc] = useState("");
-  const me = state.me!;
+  const { refresh, notify, run, busy } = useCampus();
   return (
     <div className="stack">
-      <h3>{tr("Öğrenci doğrulaması")}</h3>
-      {state.demo && (
-        <>
-          <p className="warning">
-            {tr(
-              "Yalnızca örnek veri kullan. Demo yöneticileri gönderdiğin bilgileri görebilir.",
-            )}
-          </p>
-          <button
-            className="btn dark"
-            onClick={() =>
-              run(async () => {
-                await request("auth", { action: "verify" });
-                await refresh();
-              })
-            }
-          >
-            {tr("Hesabı Doğrula (Demo Modu)")}
-          </button>
-        </>
-      )}
-      {me.status === "rejected" ? (
-        <p>
-          {tr("Başvuru reddedildi. Bilgilerini kontrol edip tekrar gönder.")}
-        </p>
-      ) : (
-        me.submitted && <p>{tr("Başvuru yönetici onayı bekliyor.")}</p>
-      )}
-      {(!me.submitted || me.status === "rejected") && (
-        <form
-          className="stack"
-          onSubmit={(e) => {
-            e.preventDefault();
-            const d = values(e.currentTarget);
-            if (!validTC(d.tc))
-              return notify(tr("T.C. kimlik numarası geçersiz."));
-            if (!doc) return notify(tr("Öğrenci belgeni yükle."));
-            run(async () => {
-              await command("identity", { ...d, document: doc });
-              await refresh();
-              notify(tr("Başvurun alındı."));
-            });
-          }}
-        >
-          <label>
-            {tr("Ad ve soyad")}
-            <input required name="name" maxLength={80} />
-          </label>
-          <label>
-            {tr("T.C. kimlik numarası")}
-            <input
-              required
-              name="tc"
-              inputMode="numeric"
-              pattern="[1-9][0-9]{10}"
-              maxLength={11}
-            />
-          </label>
-          <div className="row">
-            <label>
-              {tr("Öğrenci numarası")}
-              <input required name="student" minLength={3} maxLength={30} />
-            </label>
-            <label>
-              {tr("Bölüm")}
-              <input required name="department" minLength={2} maxLength={100} />
-            </label>
-          </div>
-          <label>
-            {tr("Cep telefonu")}
-            <input
-              name="phone"
-              type="tel"
-              required
-              placeholder="05XXXXXXXXX"
-              pattern="05[0-9]{9}"
-            />
-          </label>
-          <strong>{tr("Öğrenci kartı veya e-Devlet belgesi fotoğrafı")}</strong>
-          <Media bucket="student-docs" onUpload={([p]) => setDoc(p)} />
-          {doc && <p>{tr("Belge yüklendi.")}</p>}
-          <p>
-            {tr(
-              "Kimlik bilgilerin ve belgen başvurunu inceleyen yöneticiye gösterilir.",
-            )}
-          </p>
-          <a href="/kvkk" target="_blank">
-            {tr("KVKK aydınlatma metnini oku ↗")}
-          </a>
-          <button className="btn orange">{tr("Başvuruyu gönder")}</button>
-        </form>
-      )}
+      <h3>{tr("Kullanıcı adını belirle")}</h3>
+      <p>
+        {tr(
+          "Vitrin Kampüs'te diğer öğrencilerin göreceği kullanıcı adını seç ve hemen başla.",
+        )}
+      </p>
+      <form
+        className="stack"
+        onSubmit={(e) => {
+          e.preventDefault();
+          const d = values(e.currentTarget);
+          const nick = (d.nickname || "").trim();
+          if (!/^[a-zA-Z0-9_]{3,24}$/.test(nick))
+            return notify(
+              tr(
+                "Kullanıcı adı 3–24 karakter olmalı; sadece harf, rakam ve alt çizgi (_) kullanabilirsin.",
+              ),
+            );
+          run(async () => {
+            await command("onboarding", { nickname: nick });
+            await refresh();
+            notify(tr("Hoş geldin! Hesabın hazır."));
+          });
+        }}
+      >
+        <label>
+          {tr("Kullanıcı adı")}
+          <input
+            autoFocus
+            required
+            name="nickname"
+            minLength={3}
+            maxLength={24}
+            pattern="[a-zA-Z0-9_]{3,24}"
+            placeholder="ornek_ogrenci"
+            autoComplete="username"
+          />
+        </label>
+        <button className="btn orange" disabled={busy}>
+          {tr("Kaydet ve devam et")}
+        </button>
+      </form>
     </div>
   );
 }
