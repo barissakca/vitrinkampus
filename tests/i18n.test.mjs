@@ -43,7 +43,7 @@ test("Arayüz ve örnek ilan sözlüklerinde eksik çeviri yok", () => {
 
 test("Çevrilen dillerin tümünde SSS ve üç politika özeti var", () => {
   for (const lang of locales.filter((x) => x !== "tr")) {
-    assert.equal(questions[lang].length, 13);
+    assert.equal(questions[lang].length, 12);
     for (const kind of ["cookies", "terms", "privacy"]) {
       assert.equal(policies[lang][kind].length, 3);
     }

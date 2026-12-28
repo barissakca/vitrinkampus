@@ -78,8 +78,8 @@ create table public.team(
  slot smallint primary key check(slot between 1 and 3), name text not null check(length(name) between 2 and 80),
  department text not null check(length(department) between 2 and 100), role text not null check(length(role) between 2 and 100)
 );
-insert into public.team values(1,'Barış Ali AKÇA','Ön-Yüz Yazılım Geliştirme','Ön-Yüz Yazılım Geliştirme'),
- (2,'Burak Göktuğ OKSUN','Ön-Yüz Yazılım Geliştirme','Ön-Yüz Yazılım Geliştirme'),(3,'Ahmet Behiç YAĞCI','Ön-Yüz Yazılım Geliştirme','Ön-Yüz Yazılım Geliştirme');
+insert into public.team values(1,'Barış Ali AKÇA','Bölüm','Ön-Yüz Yazılım Geliştirme'),
+ (2,'Burak Göktuğ OKSUN','Bölüm','Ön-Yüz Yazılım Geliştirme'),(3,'Ahmet Behiç YAĞCI','Bölüm','Ön-Yüz Yazılım Geliştirme');
 
 -- No client DML. Only the server may execute the transaction function.
 do $$ declare n text; begin

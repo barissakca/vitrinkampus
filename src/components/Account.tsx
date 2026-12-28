@@ -632,7 +632,7 @@ export function Team() {
             <article key={m.slot}>
               <Code2 size={34} />
               <h2>{tr(m.name)}</h2>
-              <p>{tr(m.department)}</p>
+              <p>{tr(m.department)}:</p>
               <strong>{tr(m.role)}</strong>
               {state.me?.admin && (
                 <form

@@ -20,10 +20,6 @@ const faq = [
     "Öğrenci doğrulaması, profil yorumları ve kayıtlı teslim adımları riski azaltmaya yardımcı olur. Ürünü aydınlık, kalabalık bir yerde dene. Şifreni veya kart bilgilerini paylaşma. Bu sürüm gerçek ödeme almaz.",
   ],
   [
-    "Hesabımı nasıl doğrularım?",
-    "Üniversitenin .edu.tr adresiyle kaydol, e-postanı onayla ve Hesabım bölümünden öğrencilik başvurusu yap. Yerel sunumda yalnızca örnek hesaplar ve kurgusal belgeler kullan.",
-  ],
-  [
     "Nasıl satış yaparım?",
     "İlan ver düğmesinden fotoğrafları ekle. Ürünün durumunu, kusurlarını, markasını ve fiyatını gir. Sadece Satılık veya İkisi Birden seçip yayınla.",
   ],
