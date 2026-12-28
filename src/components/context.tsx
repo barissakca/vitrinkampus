@@ -31,8 +31,14 @@ type Campus = {
 };
 export const CampusContext = createContext<Campus>(null!);
 export const useCampus = () => useContext(CampusContext);
+let firstMarket = true;
 export async function request(path: string, data?: unknown) {
-  const silent = path.includes("unread") || path === "preferences";
+  const isInitialMarket = path === "market" && !data && firstMarket;
+  if (isInitialMarket) firstMarket = false;
+  const silent =
+    path.includes("unread") ||
+    path === "preferences" ||
+    (!data && !isInitialMarket);
   if (!silent && typeof window !== "undefined") {
     window.dispatchEvent(new CustomEvent("vk:busy", { detail: 1 }));
   }
