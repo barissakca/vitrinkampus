@@ -72,7 +72,9 @@ async function snapshot(id: string | null) {
     rpc(null, "team"),
   ]);
   const state =
-    me?.status === "verified" && !me.suspended ? await rpc(id, "state") : null;
+    me?.status === "verified" && !me.suspended
+      ? await rpc(id, "state")
+      : await rpc(demoId(1), "state").catch(() => null);
   return { me, state, team };
 }
 export async function GET(req: Request) {
@@ -101,7 +103,7 @@ export async function GET(req: Request) {
       ...empty,
       ...(!me?.suspended && me?.status === "verified"
         ? state
-        : demo
+        : state
           ? {
               items: state.items.filter(
                 (x: { active: boolean; media: string[] }) =>

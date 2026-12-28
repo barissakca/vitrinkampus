@@ -32,25 +32,40 @@ type Campus = {
 export const CampusContext = createContext<Campus>(null!);
 export const useCampus = () => useContext(CampusContext);
 export async function request(path: string, data?: unknown) {
-  const res = await fetch(
-    "/api/" + path,
-    data
-      ? {
-          method: "POST",
-          ...(data instanceof FormData
-            ? { body: data }
-            : {
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(data),
-              }),
-        }
-      : { cache: "no-store" },
-  );
-  if (!res.headers.get("content-type")?.includes("application/json"))
-    throw Error("Sunucu yanıt vermedi.");
-  const json = await res.json();
-  if (!res.ok) throw Error(json.error);
-  return json;
+  const silent = path.includes("unread") || path === "preferences";
+  if (!silent && typeof window !== "undefined") {
+    window.dispatchEvent(new CustomEvent("vk:busy", { detail: 1 }));
+  }
+  try {
+    const res = await fetch(
+      "/api/" + path,
+      data
+        ? {
+            method: "POST",
+            ...(data instanceof FormData
+              ? { body: data }
+              : {
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify(data),
+                }),
+          }
+        : { cache: "no-store" },
+    );
+    if (!res.headers.get("content-type")?.includes("application/json"))
+      throw Error("Sunucu yanıt vermedi.");
+    const json = await res.json();
+    if (!res.ok) throw Error(json.error);
+    if (path === "market" && !data && typeof window !== "undefined") {
+      window.dispatchEvent(
+        new CustomEvent("vk:me", { detail: json?.me ?? null }),
+      );
+    }
+    return json;
+  } finally {
+    if (!silent && typeof window !== "undefined") {
+      window.dispatchEvent(new CustomEvent("vk:busy", { detail: -1 }));
+    }
+  }
 }
 export function command(action: string, d: object = {}) {
   return request("market", { ...d, action });

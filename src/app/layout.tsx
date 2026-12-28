@@ -5,9 +5,11 @@ import "./appearance.css";
 import "./storefront.css";
 import "./cobalt.css";
 import "./discovery.css";
+import "./assist.css";
 import { cookies } from "next/headers";
 import { PreferenceProvider } from "@/i18n/Preferences";
 import { languageTag, validLocale } from "@/i18n/locales";
+import { SiteAssist } from "@/components/SiteAssist";
 export const metadata = {
   title: "Vitrin Kampüs | Öğrenciden öğrenciye",
   description: "Üniversitelilere özel ikinci el satış ve kiralama pazarı.",
@@ -25,6 +27,7 @@ export default async function RootLayout({
       <body>
         <PreferenceProvider initialLang={lang} initialTheme={theme}>
           {children}
+          <SiteAssist />
         </PreferenceProvider>
       </body>
     </html>

@@ -1,0 +1,166 @@
+.vkLoader {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(2px);
+  pointer-events: none;
+  animation: vkFadeIn 0.14s ease-out;
+}
+[data-theme="dark"] .vkLoader {
+  background: rgba(11, 17, 32, 0.56);
+}
+.vkSpinner {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3.5px solid rgba(37, 99, 235, 0.2);
+  border-top-color: var(--accent, #2563eb);
+  animation: vkSpin 0.72s linear infinite;
+}
+@keyframes vkSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes vkFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.vkMascotWrap {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 95;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.vkTourCard {
+  width: min(310px, calc(100vw - 32px));
+  background: #ffffff;
+  color: var(--ink, #0f172a);
+  border: 1px solid var(--line, #e6e6e8);
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+  animation: vkFadeIn 0.18s ease-out;
+}
+[data-theme="dark"] .vkTourCard {
+  background: #131c2e;
+  color: #f1f5f9;
+  border-color: #26334d;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+.vkTourHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.vkTourHead strong {
+  font-size: 14px;
+  font-weight: 800;
+}
+.vkTourClose {
+  border: 0;
+  background: transparent;
+  color: var(--gray, #696c75);
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  line-height: 1;
+}
+.vkTourClose:hover {
+  background: rgba(148, 163, 184, 0.16);
+}
+.vkTourCard p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gray, #525866);
+}
+[data-theme="dark"] .vkTourCard p {
+  color: #cbd5e1;
+}
+.vkTourFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.vkTourStep {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray, #696c75);
+}
+.vkTourBtns {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.vkTourBtns button {
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--line, #e6e6e8);
+  background: transparent;
+  color: inherit;
+}
+.vkTourBtns button.vkPrimary {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+.vkMascotBtn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: var(--accent, #2563eb);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.35);
+  animation: vkFloat 3.2s ease-in-out infinite;
+}
+[data-theme="dark"] .vkMascotBtn {
+  border-color: #1e293b;
+}
+.vkMascotBtn:hover {
+  transform: translateY(-2px) scale(1.04);
+}
+@keyframes vkFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+@media (max-width: 640px) {
+  .vkMascotWrap {
+    right: 14px;
+    bottom: 14px;
+  }
+  .vkMascotBtn {
+    width: 50px;
+    height: 50px;
+  }
+}
