@@ -106,8 +106,7 @@ export async function GET(req: Request) {
         : state
           ? {
               items: state.items.filter(
-                (x: { active: boolean; media: string[] }) =>
-                  x.active && x.media[0].startsWith("/"),
+                (x: { active: boolean }) => x.active,
               ),
               busy: state.busy,
               sellers: state.sellers.map((s: object) => ({

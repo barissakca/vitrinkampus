@@ -1,4 +1,5 @@
 import {
+  actor,
   demo,
   files,
   handle,
@@ -57,14 +58,38 @@ export async function POST(req: Request) {
 export async function GET(req: Request) {
   return handle(req, async () => {
     const q = new URL(req.url).searchParams,
-      id = await member(),
       bucket = buckets.parse(q.get("bucket")),
       path = q.get("path") || "";
-    if (
-      !/^[a-f0-9-]{36}\/[a-f0-9-]{36}\.(jpg|mp4)$/.test(path) ||
-      !(await rpc(id, "access", { bucket, path }))
-    )
+    if (!/^[a-f0-9-]{36}\/[a-f0-9-]{36}\.(jpg|mp4)$/.test(path))
       throw new Problem("Dosya erişimi reddedildi.");
+    const id = await actor();
+    if (id) {
+      if (!(await rpc(id, "access", { bucket, path })))
+        throw new Problem("Dosya erişimi reddedildi.");
+    } else if (bucket === "market-media") {
+      let allowed = false;
+      if (demo) {
+        const res = await (
+          await local()
+        ).query(
+          "select 1 from listings where active and not hidden and $1 = any(media) limit 1",
+          [path],
+        );
+        allowed = res.rows.length > 0;
+      } else {
+        const { data } = await service()
+          .from("listings")
+          .select("id")
+          .eq("active", true)
+          .eq("hidden", false)
+          .contains("media", [path])
+          .limit(1);
+        allowed = !!(data && data.length > 0);
+      }
+      if (!allowed) throw new Problem("Dosya erişimi reddedildi.");
+    } else {
+      throw new Problem("Önce giriş yapın.");
+    }
     const body = await download(bucket, path);
     const headers: Record<string, string> = {
       "Content-Type": path.endsWith(".mp4") ? "video/mp4" : "image/jpeg",
